@@ -1,97 +1,2599 @@
-- word: "bāla"
+- id: "w0380"
+  word: "agar"
+  pos: "conjunction"
+  meanings:
+    - id: "m0848"
+      meaning_en: "if"
+      meaning_he: "אם"
+    - id: "m0849"
+      meaning_en: "but"
+      meaning_he: "אבל"
+
+- id: "w0394"
+  word: "ahla"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "ahle"
+    construct: "ahl"
+  meanings:
+    - id: "m0863"
+      meaning_en: "family"
+      meaning_he: "משפחה"
+
+- id: "w0061"
+  word: "ajib"
+  pos: "adjective"
+  meanings:
+    - id: "m0513"
+      meaning_en: "strange, odd, puzzling"
+      meaning_he: "תמוה"
+
+- id: "w0326"
+  word: "alpa"
+  pos: "numeral"
+  forms:
+    plural: "alpe"
+  meanings:
+    - id: "m0790"
+      meaning_en: "thousand (1000)"
+      meaning_he: "אלף"
+
+- id: "w0343"
+  word: "amra"
   pos: "noun"
   gender: "masculine"
+  countability: "mass"
+  forms:
+    construct: "amr"
+  meanings:
+    - id: "m0808"
+      meaning_en: "wool"
+      meaning_he: "צמר"
+
+- id: "w0385"
+  word: "āna"
+  pos: "pronoun"
+  forms:
+    plural:
+      - "axnan"
+      - "axni"
+  meanings:
+    - id: "m0854"
+      meaning_en: "I"
+      meaning_he: "אני"
+
+- id: "w0017"
+  word: "anti"
+  pos: "preposition"
+  meanings:
+    - id: "m0467"
+      meaning_en: "until, up to"
+      meaning_he: "עד"
+
+- id: "w0327"
+  word: "aqla"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    construct: "aql"
+  meanings:
+    - id: "m0791"
+      meaning_en: "mind, intellect, wits"
+      meaning_he: "שכל"
+  idioms:
+    - lishan_didan: "aqla_k-POSS_i qll_k"
+      meanings:
+        - transitivity: "intransitive"
+          telicity: "telic"
+          meaning_en: "to be dim-witted, foolish, simple-minded"
+          meaning_he: "להיות רפה שכל"
+
+- id: "w0293"
+  word: "arba"
+  pos: "numeral"
+  meanings:
+    - id: "m0757"
+      meaning_en: "four (4)"
+      meaning_he: "ארבע"
+  derived:
+    - lishan_didan: "arbi"
+      pos: "numeral"
+      meanings:
+        - meaning_en: "forty (40)"
+          meaning_he: "ארבעים"
+
+- id: "w0257"
+  word: "arbúšeb"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    construct: "arbúšeb"
+  meanings:
+    - id: "m0719"
+      meaning_en: "Wednesday"
+      meaning_he: "יום רביעי"
+
+- id: "w0283"
+  word: "arġaman"
+  pos: "adjective"
+  meanings:
+    - id: "m0747"
+      meaning_en: "royal purple"
+      meaning_he: "ארגמן"
+
+- id: "w0259"
+  word: "arota"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    construct: "arot"
+  meanings:
+    - id: "m0721"
+      meaning_en: "Friday"
+      meaning_he: "יום שישי"
+
+- id: "w0277"
+  word: "aruqa"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "aruqe"
+    construct: "aruq"
+  meanings:
+    - id: "m0741"
+      meaning_en: "patty, fritter, meatball"
+      meaning_he: "קציצה"
+
+- id: "w0116"
+  word: "arya"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "arye"
+    construct: "ary"
+  meanings:
+    - id: "m0570"
+      meaning_en: "lion"
+      meaning_he: "אריה"
+
+- id: "w0269"
+  word: "askar"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "askare"
+    construct: "askar"
+  meanings:
+    - id: "m0732"
+      meaning_en: "army"
+      meaning_he: "צבא"
+
+- id: "w0270"
+  word: "askara"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "askare"
+    construct: "askar"
+  meanings:
+    - id: "m0733"
+      meaning_en: "soldier"
+      meaning_he: "חייל"
+
+- id: "w0344"
+  word: "áskara"
+  pos: "adjective"
+  meanings:
+    - id: "m0809"
+      meaning_en: "known, evident, right"
+      meaning_he: "ידוע, נכון"
+
+- id: "w0119"
+  word: "aṣᵊr"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "aṣre"
+    construct: "aṣr"
+  meanings:
+    - id: "m0573"
+      meaning_en: "evening"
+      meaning_he: "ערב"
+
+- id: "w0378"
+  word: "at"
+  pos: "pronoun"
+  forms:
+    plural: "ətxun"
+  meanings:
+    - id: "m0846"
+      meaning_en: "you"
+      meaning_he: "אתה, את"
+
+- id: "w0253"
+  word: "ata"
+  pos: "adverb"
+  meanings:
+    - id: "m0715"
+      meaning_en: "now"
+      meaning_he: "עכשיו"
+
+- id: "w0364"
+  word: "attat"
+  pos: "preposition"
+  meanings:
+    - id: "m0831"
+      meaning_en: "until"
+      meaning_he: "עד"
+
+- id: "w0352"
+  word: "axa"
+  pos: "adverb"
+  meanings:
+    - id: "m0818"
+      meaning_en: "thus, like this, so"
+      meaning_he: "ככה"
+
+- id: "w0171"
+  word: "áxči"
+  pos: "adverb"
+  meanings:
+    - id: "m0632"
+      meaning_en: "how much (when the quantity is big)"
+      meaning_he: "כמה (על כמות גדולה)"
+
+- id: "w0375"
+  word: "axərta"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "axərte"
+    construct: "axərt"
+  meanings:
+    - id: "m0843"
+      meaning_en: "end"
+      meaning_he: "סוף"
+
+- id: "w0236"
+  word: "axona"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "axonawe"
+    construct: "axon"
+  meanings:
+    - id: "m0698"
+      meaning_en: "brother"
+      meaning_he: "אח"
+
+- id: "w0447"
+  word: "b"
+  pos: "preposition"
+  forms:
+    suffixed: "əbb"
+  meanings:
+    - id: "m0937"
+      meaning_en: "in, at, with, by"
+      meaning_he: "ב-"
+
+- id: "w0196"
+  word: "ba"
+  pos: "preposition"
+  forms:
+    suffixed: "ba"
+  meanings:
+    - id: "m0658"
+      meaning_en: "for"
+      meaning_he: "בשביל, כדי"
+
+- id: "w0001"
+  word: "bāla"
+  pos: "noun"
+  gender: "masculine"
+  usage: "archaic"
   forms:
     plural: "bāle"
     construct: "bāl"
   meanings:
-    - meaning_en: "memory"
-      meaning_he: "זיכרון"
+    - id: "m0447"
+      meaning_en: "brain"
+      meaning_he: "מוח"
+  cf:
+    - id: "w0359"
+      relation: "synonym"
+
+- id: "w0098"
+  word: "bálki"
+  pos: "adverb"
+  meanings:
+    - id: "m0551"
+      meaning_en: "maybe, perhaps"
+      meaning_he: "אולי"
+
+- id: "w0379"
+  word: "báqata"
+  pos: "adverb"
+  meanings:
+    - id: "m0847"
+      meaning_en: "tomorrow"
+      meaning_he: "מחר"
+
+- id: "w0333"
+  word: "baqatyo"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "baqatye"
+    construct: "baqaty"
+  meanings:
+    - id: "m0798"
+      meaning_en: "morning"
+      meaning_he: "בוקר"
+
+- id: "w0084"
+  word: "bára"
+  pos: "adverb"
+  meanings:
+    - id: "m0537"
+      meaning_en: "backward, backwards"
+      meaning_he: "אחורה"
+    - id: "m0895"
+      meaning_en: "afterwards"
+      meaning_he: "אחר כך"
+
+- id: "w0075"
+  word: "baroxa"
+  pos: "noun"
+  gender: "masculine"
+  root: "r0019"
+  pattern: "CaCoCa"
+  forms:
+    feminine_singular: "baruxta"
+    plural: "baroxe"
+    construct: "barox"
+  meanings:
+    - id: "m0527"
+      meaning_en: "friend"
+      meaning_he: "חבר"
+
+- id: "w0136"
+  word: "barwāna"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "barwāne"
+    construct: "barwān"
+  meanings:
+    - id: "m0592"
+      meaning_en: "apron, pinafore"
+      meaning_he: "סינר"
+
+- id: "w0149"
+  word: "basīma"
+  pos: "adjective"
+  root: "r0021"
+  pattern: "CaCīCa"
+  forms:
+    feminine_singular: "basəmta"
+    plural: "basīme"
+  meanings:
+    - id: "m0607"
+      meaning_en: "pleasant, tasty"
+      meaning_he: "נעים, טעים"
+    - id: "m0608"
+      meaning_en: "healthy, well"
+      meaning_he: "בריא"
+
+- id: "w0164"
+  word: "baṣor"
+  pos: "adverb"
+  meanings:
+    - id: "m0625"
+      meaning_en: "less"
+      meaning_he: "פחות"
+
+- id: "w0047"
+  word: "batanya"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "batanye"
+    construct: "batany"
+  meanings:
+    - id: "m0499"
+      meaning_en: "blanket"
+      meaning_he: "שמיכה"
+
+- id: "w0240"
+  word: "baxta"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "baxte"
+    construct: "baxt"
+  meanings:
+    - id: "m0702"
+      meaning_en: "woman, wife"
+      meaning_he: "אישה"
+
+- id: "w0358"
+  word: "bēla"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "bēle"
+    construct: "bēl"
+  meanings:
+    - id: "m0824"
+      meaning_en: "house, home"
+      meaning_he: "בית"
+
+- id: "w0383"
+  word: "bema"
+  pos: "adverb"
+  meanings:
+    - id: "m0852"
+      meaning_en: "why"
+      meaning_he: "למה"
+
+- id: "w0200"
+  word: "bēna"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "bēne"
+    construct: "bēn"
+  meanings:
+    - id: "m0662"
+      meaning_en: "forehead"
+      meaning_he: "מצח"
+
+- id: "w0264"
+  word: "bēta"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "bēye"
+    construct: "bēt"
+  meanings:
+    - id: "m0727"
+      meaning_en: "egg"
+      meaning_he: "ביצה"
+  phrases:
+    - lishan_didan: "bēta dalama"
+      meaning_en: "soft-boiled egg"
+      meaning_he: "ביצה רכה"
+
+- id: "w0414"
+  word: "bəṣla"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "bəṣle"
+    construct: "bəṣl"
+  meanings:
+    - id: "m0884"
+      meaning_en: "onion"
+      meaning_he: "בצל"
+
+- id: "w0019"
+  word: "biš"
+  pos: "adverb"
+  meanings:
+    - id: "m0469"
+      meaning_en: "more (comparative marker)"
+      meaning_he: "יותר, עוד יותר"
+
+- id: "w0010"
+  word: "bohar"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "bohare"
+    construct: "bohar"
+  meanings:
+    - id: "m0459"
+      meaning_en: "Spring"
+      meaning_he: "אביב"
+
+- id: "w0239"
+  word: "brata"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "blane"
+    construct: "brat"
+  meanings:
+    - id: "m0701"
+      meaning_en: "daughter, girl"
+      meaning_he: "בת"
+
+- id: "w0238"
+  word: "brona"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "brone"
+    construct: "bron"
+  meanings:
+    - id: "m0700"
+      meaning_en: "son, boy"
+      meaning_he: "בן"
+
+- id: "w0430"
+  word: "būma"
+  pos: "noun"
+  gender: "masculine"
+  meanings:
+    - id: "m0904"
+      meaning_en: "owl"
+      meaning_he: "ינשוף"
+
+- id: "w0153"
+  word: "buxča"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "buxče"
+    construct: "baxč"
+  meanings:
+    - id: "m0612"
+      meaning_en: "garden"
+      meaning_he: "גינה"
+    - id: "m0613"
+      meaning_en: "flowerbed"
+      meaning_he: "ערוגה"
+
+- id: "w0138"
+  word: "čanga"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "čange"
+    construct: "čang"
+  meanings:
+    - id: "m0594"
+      meaning_en: "handful"
+      meaning_he: "חופן"
+
+- id: "w0118"
+  word: "čangal"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "čangale"
+    construct: "čangal"
+  meanings:
+    - id: "m0572"
+      meaning_en: "fork"
+      meaning_he: "מזלג"
+
+- id: "w0049"
+  word: "čarpāya"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "čarpāye"
+    construct: "čarpāy"
+  meanings:
+    - id: "m0501"
+      meaning_en: "bed"
+      meaning_he: "מיטה"
+
+- id: "w0140"
+  word: "čay"
+  pos: "noun"
+  gender: "masculine"
+  countability: "mass"
+  forms:
+    construct: "čāy"
+  meanings:
+    - id: "m0596"
+      meaning_en: "tea"
+      meaning_he: "תה"
+
+- id: "w0142"
+  word: "čayči"
+  pos: "noun"
+  gender: "masculine"
+  meanings:
+    - id: "m0598"
+      meaning_en: "tea vendor"
+      meaning_he: "מוכר תה"
+
+- id: "w0141"
+  word: "čayxāna"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "čayxāne"
+    construct: "čayxān"
+  meanings:
+    - id: "m0597"
+      meaning_en: "teashop, teahouse"
+      meaning_he: "בית תה"
+
+- id: "w0242"
+  word: "čəqya"
+  pos: "adjective"
+  root: "r0028"
+  pattern: "CCīCa"
+  forms:
+    feminine_singular: "čqīta"
+    plural: "čəqye"
+  meanings:
+    - id: "m0704"
+      meaning_en: "torn, ripped"
+      meaning_he: "קרוע"
+
+- id: "w0076"
+  word: "čōča"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "čōče"
+    construct: "čōč"
+  meanings:
+    - id: "m0528"
+      meaning_en: "cookie, biscuit"
+      meaning_he: "עוגייה"
+    - id: "m0529"
+      meaning_en: "pastry"
+      meaning_he: "מאפה"
+
+- id: "w0082"
+  word: "čōpa"
+  pos: "adverb"
+  meanings:
+    - id: "m0535"
+      meaning_en: "left, to the left"
+      meaning_he: "שמאלה"
+
+- id: "w0099"
+  word: "čópi"
+  pos: "noun"
+  gender: "masculine"
+  meanings:
+    - id: "m0552"
+      meaning_en: "chopi (traditional circle dance)"
+      meaning_he: "צ'ופי (ריקוד מעגל מסורתי)"
+
+- id: "w0115"
+  word: "čorake"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    construct: "čorak"
+  meanings:
+    - id: "m0569"
+      meaning_en: "story, tale"
+      meaning_he: "סיפור"
+
+- id: "w0287"
+  word: "čorayi"
+  pos: "adjective"
+  meanings:
+    - id: "m0751"
+      meaning_en: "pink"
+      meaning_he: "ורוד"
+
+- id: "w0036"
+  word: "čúnki"
+  pos: "conjunction"
+  meanings:
+    - id: "m0486"
+      meaning_en: "because"
+      meaning_he: "בגלל, כי"
+
+- id: "w0234"
+  word: "dāda"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "dāde"
+    construct: "dād"
+    vocative: "dáde"
+  meanings:
+    - id: "m0696"
+      meaning_en: "father"
+      meaning_he: "אבא"
+
+- id: "w0395"
+  word: "dālan"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "dālane"
+    construct: "dālan"
+  meanings:
+    - id: "m0864"
+      meaning_en: "neighborhood"
+      meaning_he: "שכונה"
+    - id: "m0865"
+      meaning_en: "area"
+      meaning_he: "איזור"
+
+- id: "w0275"
+  word: "damur"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "damure"
+    construct: "damur"
+  meanings:
+    - id: "m0739"
+      meaning_en: "iron, metal"
+      meaning_he: "ברזל, מתכת"
+
+- id: "w0346"
+  word: "daqīqa"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "daqīqe"
+    construct: "daqīq"
+  meanings:
+    - id: "m0811"
+      meaning_en: "minute"
+      meaning_he: "דקה"
+
+- id: "w0391"
+  word: "darda"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "darde"
+    construct: "dard"
+  meanings:
+    - id: "m0860"
+      meaning_en: "trouble"
+      meaning_he: "צרה"
+
+- id: "w0214"
+  word: "darmāna"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "darmāne"
+    construct: "darmān"
+  meanings:
+    - id: "m0676"
+      meaning_en: "medicine, drug"
+      meaning_he: "תרופה"
+
+- id: "w0101"
+  word: "dasta"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "daste"
+    construct: "dast"
+  meanings:
+    - id: "m0554"
+      meaning_en: "group, bunch, team"
+      meaning_he: "קבוצה"
+
+- id: "w0232"
+  word: "dāya"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "dāye"
+    construct: "dāh"
+    vocative: "dáhe"
+  meanings:
+    - id: "m0694"
+      meaning_en: "mother"
+      meaning_he: "אמא"
+
+- id: "w0054"
+  word: "dbənta"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "dbənye"
+    construct: "dbənt"
+  meanings:
+    - id: "m0506"
+      meaning_en: "heel"
+      meaning_he: "עקב"
+
+- id: "w0426"
+  word: "dehna"
+  pos: "noun"
+  gender: "masculine"
+  countability: "mass"
+  meanings:
+    - id: "m0900"
+      meaning_en: "oil"
+      meaning_he: "שמן"
+
+- id: "w0096"
+  word: "dehwa"
+  pos: "noun"
+  gender: "masculine"
+  countability: "mass"
+  forms:
+    construct: "dehw"
+  meanings:
+    - id: "m0549"
+      meaning_en: "gold"
+      meaning_he: "זהב"
+
+- id: "w0393"
+  word: "də́ġde"
+  pos: "pronoun"
+  invariable: true
+  forms:
+    suffixed: "də́ġd"
+  meanings:
+    - id: "m0862"
+      meaning_en: "each other, one another"
+      meaning_he: "זה את זה, אחד את השני"
   idioms:
-    - lishan_didan: "bāla_k-POSS_i ∅dy_k"
+    - lishan_didan: "găl də́ġd-POSS_i"
+      meanings:
+        - meaning_en: "together, with one another"
+          meaning_he: "יחד, זה עם זה"
+
+- id: "w0421"
+  word: "dəmma"
+  pos: "noun"
+  gender: "masculine"
+  countability: "mass"
+  forms:
+    construct: "dəmm"
+  meanings:
+    - id: "m0894"
+      meaning_en: "blood"
+      meaning_he: "דם"
+
+- id: "w0450"
+  word: "did"
+  pos: "particle"
+  forms:
+    suffixed: "dīd"
+  meanings:
+    - id: "m0942"
+      meaning_en: "independent genitive particle"
+      meaning_he: "של (מילת שייכות עצמאית)"
+  cf:
+    - id: "w0448"
+
+- id: "w0424"
+  word: "dōšag"
+  pos: "noun"
+  gender: "feminine"
+  meanings:
+    - id: "m0898"
+      meaning_en: "mattress"
+      meaning_he: "מזרון"
+
+- id: "w0436"
+  word: "drang"
+  pos: "adverb"
+  meanings:
+    - id: "m0910"
+      meaning_en: "late"
+      meaning_he: "מאוחר"
+
+- id: "w0193"
+  word: "dugma"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "dugme"
+    construct: "dugm"
+  meanings:
+    - id: "m0655"
+      meaning_en: "button"
+      meaning_he: "כפתור"
+
+- id: "w0067"
+  word: "dukāna"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "dukāne"
+    construct: "dukān"
+  meanings:
+    - id: "m0519"
+      meaning_en: "shop, store"
+      meaning_he: "חנות"
+
+- id: "w0425"
+  word: "dūša"
+  pos: "noun"
+  gender: "masculine"
+  countability: "mass"
+  meanings:
+    - id: "m0899"
+      meaning_en: "honey"
+      meaning_he: "דבש"
+
+- id: "w0434"
+  word: "duz"
+  pos: "adjective"
+  meanings:
+    - id: "m0908"
+      meaning_en: "straight"
+      meaning_he: "ישר"
+
+- id: "w0202"
+  word: "e"
+  pos: "particle"
+  meanings:
+    - id: "m0664"
+      meaning_en: "yes"
+      meaning_he: "כן"
+
+- id: "w0079"
+  word: "émi"
+  pos: "pronoun"
+  invariable: true
+  forms:
+    variant: "émini"
+  meanings:
+    - id: "m0532"
+      meaning_en: "which"
+      meaning_he: "איזה"
+
+- id: "w0133"
+  word: "ēna"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "ēne"
+    construct: "ēn"
+  meanings:
+    - id: "m0589"
+      meaning_en: "eye"
+      meaning_he: "עין"
+  idioms:
+    - lishan_didan: "ēna_k-POSS_i bhr_k"
       meanings:
         - transitivity: "intransitive"
           telicity: "telic"
-          meaning_en: "to recall"
-          meaning_he: "להיזכר"
-    - lishan_didan: "bāla-POSS_j mdy_i"
+          meaning_en: "to get blessed with good news and joy"
+          meaning_he: "להתברך בבשורות טובות ושמחה"
+    - lishan_didan: "ēna-POSS_j bhr_i"
       meanings:
         - transitivity: "transitive"
-          meaning_en: "to remind"
-          meaning_he: "להזכיר"
-    - lishan_didan: "əm-bāla-POSS_i ∅zl_k"
+          meaning_en: "to bless with good news and joy"
+          meaning_he: "לברך בבשורות טובות ושמחה"
+
+- id: "w0241"
+  word: "ēra"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "ēre"
+    construct: "ēr"
+  meanings:
+    - id: "m0703"
+      meaning_en: "penis"
+      meaning_he: "איבר מין זכרי"
+
+- id: "w0130"
+  word: "ēwa"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "ewanye"
+    construct: "ēw"
+  meanings:
+    - id: "m0586"
+      meaning_en: "cloud"
+      meaning_he: "ענן"
+
+- id: "w0365"
+  word: "ədyo"
+  pos: "adverb"
+  meanings:
+    - id: "m0832"
+      meaning_en: "today"
+      meaning_he: "היום"
+
+- id: "w0033"
+  word: "əfra"
+  pos: "noun"
+  gender: "masculine"
+  countability: "mass"
+  forms:
+    construct: "əfr"
+  meanings:
+    - id: "m0483"
+      meaning_en: "sand"
+      meaning_he: "חול"
+
+- id: "w0204"
+  word: "əl"
+  pos: "preposition"
+  forms:
+    suffixed: "əll"
+    prefix: "əl"
+  meanings:
+    - id: "m0666"
+      meaning_en: "to"
+      meaning_he: "ל-"
+
+- id: "w0440"
+  word: "əmbāla"
+  pos: "noun"
+  gender: "masculine"
+  countability: "mass"
+  from: "əm-bāla"
+  forms:
+    construct: "əmbāl"
+  meanings:
+    - id: "m0919"
+      meaning_en: "memory"
+      meaning_he: "זיכרון"
+  idioms:
+    - lishan_didan: "əmbāla-POSS_i ∅zl_k"
       meanings:
         - transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to forget"
           meaning_he: "לשכוח"
 
-- word: "ləbba"
+- id: "w0317"
+  word: "əmma"
+  pos: "numeral"
+  forms:
+    plural: "əmme"
+  meanings:
+    - id: "m0781"
+      meaning_en: "one hundred (100)"
+      meaning_he: "מאה"
+  derived:
+    - lishan_didan: "trémme"
+      pos: "numeral"
+      from: "tre əmme"
+      meanings:
+        - meaning_en: "two hundred (200)"
+          meaning_he: "מאתיים"
+    - lishan_didan: "tahámme"
+      pos: "numeral"
+      from: "taha əmme"
+      meanings:
+        - meaning_en: "three hundred (300)"
+          meaning_he: "שלוש מאות"
+    - lishan_didan: "arbámme"
+      pos: "numeral"
+      from: "arba əmme"
+      meanings:
+        - meaning_en: "four hundred (400)"
+          meaning_he: "ארבע מאות"
+    - lishan_didan: "xamšámme"
+      pos: "numeral"
+      from: "xamša əmme"
+      meanings:
+        - meaning_en: "five hundred (500)"
+          meaning_he: "חמש מאות"
+    - lishan_didan: "əštámme"
+      pos: "numeral"
+      from: "əšta əmme"
+      meanings:
+        - meaning_en: "six hundred (600)"
+          meaning_he: "שש מאות"
+    - lishan_didan: "əšwámme"
+      pos: "numeral"
+      from: "əšwa əmme"
+      meanings:
+        - meaning_en: "seven hundred (700)"
+          meaning_he: "שבע מאות"
+    - lishan_didan: "tmanyámme"
+      pos: "numeral"
+      from: "tmanya əmme"
+      meanings:
+        - meaning_en: "eight hundred (800)"
+          meaning_he: "שמונה מאות"
+    - lishan_didan: "ətšámme"
+      pos: "numeral"
+      from: "ətša əmme"
+      meanings:
+        - meaning_en: "nine hundred (900)"
+          meaning_he: "תשע מאות"
+
+- id: "w0299"
+  word: "əsra"
+  pos: "numeral"
+  meanings:
+    - id: "m0763"
+      meaning_en: "ten (10)"
+      meaning_he: "עשר"
+  derived:
+    - lishan_didan: "xessar"
+      pos: "numeral"
+      from: "xa əsra"
+      meanings:
+        - meaning_en: "eleven (11)"
+          meaning_he: "אחת עשרה"
+    - lishan_didan: "tressar"
+      pos: "numeral"
+      from: "tre əsra"
+      meanings:
+        - meaning_en: "twelve (12)"
+          meaning_he: "שתים עשרה"
+    - lishan_didan: "taltassar"
+      pos: "numeral"
+      from: "taha əsra"
+      meanings:
+        - meaning_en: "thirteen (13)"
+          meaning_he: "שלוש עשרה"
+    - lishan_didan: "arbassar"
+      pos: "numeral"
+      from: "arba əsra"
+      meanings:
+        - meaning_en: "fourteen (14)"
+          meaning_he: "ארבע עשרה"
+    - lishan_didan: "xamšassar"
+      pos: "numeral"
+      from: "xamša əsra"
+      meanings:
+        - meaning_en: "fifteen (15)"
+          meaning_he: "חמש עשרה"
+    - lishan_didan: "əštassar"
+      pos: "numeral"
+      from: "əšta əsra"
+      meanings:
+        - meaning_en: "sixteen (16)"
+          meaning_he: "שש עשרה"
+    - lishan_didan: "əšwassar"
+      pos: "numeral"
+      from: "əšwa əsra"
+      meanings:
+        - meaning_en: "seventeen (17)"
+          meaning_he: "שבע עשרה"
+    - lishan_didan: "tmanyassar"
+      pos: "numeral"
+      from: "tmanya əsra"
+      meanings:
+        - meaning_en: "eighteen (18)"
+          meaning_he: "שמונה עשרה"
+    - lishan_didan: "ətšassar"
+      pos: "numeral"
+      from: "ətša əsra"
+      meanings:
+        - meaning_en: "nineteen (19)"
+          meaning_he: "תשע עשרה"
+    - lishan_didan: "əsri"
+      pos: "numeral"
+      meanings:
+        - meaning_en: "twenty (20)"
+          meaning_he: "עשרים"
+
+- id: "w0295"
+  word: "əšta"
+  pos: "numeral"
+  meanings:
+    - id: "m0759"
+      meaning_en: "six (6)"
+      meaning_he: "שש"
+  derived:
+    - lishan_didan: "əšti"
+      pos: "numeral"
+      meanings:
+        - meaning_en: "sixty (60)"
+          meaning_he: "שישים"
+
+- id: "w0296"
+  word: "əšwa"
+  pos: "numeral"
+  meanings:
+    - id: "m0760"
+      meaning_en: "seven (7)"
+      meaning_he: "שבע"
+  derived:
+    - lishan_didan: "əšwi"
+      pos: "numeral"
+      meanings:
+        - meaning_en: "seventy (70)"
+          meaning_he: "שבעים"
+
+- id: "w0448"
+  word: "ət"
+  pos: "preposition"
+  forms:
+    prefix: "d"
+  meanings:
+    - id: "m0938"
+      meaning_en: "of, belonging to"
+      meaning_he: "של"
+
+- id: "w0298"
+  word: "ətša"
+  pos: "numeral"
+  meanings:
+    - id: "m0762"
+      meaning_en: "nine (9)"
+      meaning_he: "תשע"
+  derived:
+    - lishan_didan: "ətši"
+      pos: "numeral"
+      meanings:
+        - meaning_en: "ninety (90)"
+          meaning_he: "תשעים"
+
+- id: "w0445"
+  word: "faqīra"
+  pos: "adjective"
+  forms:
+    plural: "faqīre"
+    construct: "faqīr"
+  meanings:
+    - id: "m0924"
+      meaning_en: "poor"
+      meaning_he: "עני"
+
+- id: "w0134"
+  word: "fartxa"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "fartxe"
+    construct: "fartx"
+  meanings:
+    - id: "m0590"
+      meaning_en: "snot, nasal mucus"
+      meaning_he: "נזלת"
+
+- id: "w0249"
+  word: "fəkra"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "fəkre"
+    construct: "fəkr"
+  meanings:
+    - id: "m0711"
+      meaning_en: "thought"
+      meaning_he: "מחשבה"
+
+- id: "w0285"
+  word: "fruzayi"
+  pos: "adjective"
+  meanings:
+    - id: "m0749"
+      meaning_en: "turquoise"
+      meaning_he: "טורקיז"
+
+- id: "w0197"
+  word: "ga"
+  pos: "preposition"
+  forms:
+    suffixed: "ga"
+    prefix: "g"
+  meanings:
+    - id: "m0659"
+      meaning_en: "in, inside"
+      meaning_he: "ב-, בתוך"
+
+- id: "w0178"
+  word: "găl"
+  pos: "preposition"
+  forms:
+    suffixed: "găll"
+  meanings:
+    - id: "m0639"
+      meaning_en: "with, using"
+      meaning_he: "עם, בעזרת"
+
+- id: "w0441"
+  word: "gānasaġ"
+  pos: "noun"
+  gender: "feminine"
+  countability: "mass"
+  meanings:
+    - id: "m0920"
+      meaning_en: "health"
+      meaning_he: "בריאות"
+
+- id: "w0167"
+  word: "gāre"
+  pos: "noun"
+  number: "plurale_tantum"
+  forms:
+    construct: "gār"
+  meanings:
+    - id: "m0628"
+      meaning_en: "roof"
+      meaning_he: "גג"
+
+- id: "w0100"
+  word: "geb"
+  pos: "preposition"
+  forms:
+    suffixed: "gēb"
+  meanings:
+    - id: "m0553"
+      meaning_en: "at, by, with (someone)"
+      meaning_he: "אצל"
+
+- id: "w0018"
+  word: "géna"
+  pos: "adverb"
+  meanings:
+    - id: "m0468"
+      meaning_en: "again"
+      meaning_he: "שוב"
+
+- id: "w0435"
+  word: "gəlla"
+  pos: "noun"
+  gender: "masculine"
+  countability: "mass"
+  meanings:
+    - id: "m0909"
+      meaning_en: "grass, weeds"
+      meaning_he: "עשב, דשא"
+
+- id: "w0211"
+  word: "gərdol"
+  pos: "noun"
+  gender: "feminine"
+  countability: "mass"
+  forms:
+    construct: "gərdol"
+  meanings:
+    - id: "m0673"
+      meaning_en: "thick rice soup cooked with garlic butter and cheeses"
+      meaning_he: "גרדול (מרק אורז סמיך עם גבינות חמאה ושום)"
+
+- id: "w0422"
+  word: "gərgōma"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "gərgōme"
+  meanings:
+    - id: "m0896"
+      meaning_en: "thunder"
+      meaning_he: "רעם"
+
+- id: "w0432"
+  word: "gəzra"
+  pos: "noun"
+  gender: "masculine"
+  meanings:
+    - id: "m0906"
+      meaning_en: "carrot"
+      meaning_he: "גזר"
+
+- id: "w0216"
+  word: "glas"
+  pos: "noun"
+  gender: "masculine"
+  countability: "mass"
+  forms:
+    construct: "glās"
+  meanings:
+    - id: "m0678"
+      meaning_en: "glass"
+      meaning_he: "זכוכית"
+
+- id: "w0398"
+  word: "gočāna"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "gočāne"
+    construct: "gočān"
+  meanings:
+    - id: "m0868"
+      meaning_en: "walking stick"
+      meaning_he: "מקל הליכה"
+
+- id: "w0191"
+  word: "gōra"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "gōre"
+    construct: "gōr"
+  meanings:
+    - id: "m0653"
+      meaning_en: "man"
+      meaning_he: "איש"
+
+- id: "w0192"
+  word: "gōra"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "gōrye"
+    construct: "gōry"
+  meanings:
+    - id: "m0654"
+      meaning_en: "sock"
+      meaning_he: "גרב"
+
+- id: "w0438"
+  word: "gran"
+  pos: "adjective"
+  meanings:
+    - id: "m0912"
+      meaning_en: "expensive"
+      meaning_he: "יקר"
+
+- id: "w0186"
+  word: "gūda"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "gūdāne"
+    construct: "gūd"
+  meanings:
+    - id: "m0647"
+      meaning_en: "wall"
+      meaning_he: "קיר"
+
+- id: "w0247"
+  word: "gupta"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "gupte"
+    construct: "gupt"
+  meanings:
+    - id: "m0709"
+      meaning_en: "cheese"
+      meaning_he: "גבינה"
+
+- id: "w0090"
+  word: "hadīqa"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "hadīqe"
+    construct: "hadīq"
+  meanings:
+    - id: "m0543"
+      meaning_en: "playground"
+      meaning_he: "גינת משחקים"
+
+- id: "w0267"
+  word: "hāga"
+  pos: "noun"
+  gender: "masculine"
+  countability: "mass"
+  forms:
+    plural: "hāge"
+    construct: "hāg"
+  meanings:
+    - id: "m0730"
+      meaning_en: "awareness, attention"
+      meaning_he: "מודעות, תשומת לב, ערנות, זהירות"
+  idioms:
+    - lishan_didan: "hāga_k hwy_k-L_i"
+      meanings:
+        - transitivity: "intransitive"
+          telicity: "atelic"
+          meaning_en: "to be aware, to pay attention, to watch out"
+          meaning_he: "להיות מודע, לשים לב, להיזהר"
+    - lishan_didan: "hāga_k ət_k-əl-POSS_i"
+      meanings:
+        - transitivity: "intransitive"
+          telicity: "atelic"
+          meaning_en: "to be aware, to pay attention, to watch out"
+          meaning_he: "להיות מודע, לשים לב, להיזהר"
+    - lishan_didan: "hāga xdr_i"
+      meanings:
+        - transitivity: "intransitive"
+          telicity: "telic"
+          meaning_en: "to become aware"
+          meaning_he: "להפוך למודע, להפוך לזהיר, להפוך לערני"
+
+- id: "w0128"
+  word: "halfa"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "halfe"
+    construct: "half"
+  meanings:
+    - id: "m0584"
+      meaning_en: "letter (of the alphabet)"
+      meaning_he: "אות"
+
+- id: "w0437"
+  word: "harzan"
+  pos: "adjective"
+  meanings:
+    - id: "m0911"
+      meaning_en: "cheap"
+      meaning_he: "זול"
+
+- id: "w0091"
+  word: "hayat"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "hayte"
+    construct: "hayat"
+  meanings:
+    - id: "m0544"
+      meaning_en: "courtyard"
+      meaning_he: "חצר"
+
+- id: "w0427"
+  word: "hāyo"
+  pos: "adverb"
+  meanings:
+    - id: "m0901"
+      meaning_en: "early"
+      meaning_he: "מוקדם"
+
+- id: "w0416"
+  word: "hāzər"
+  pos: "adjective"
+  meanings:
+    - id: "m0886"
+      meaning_en: "ready, prepared"
+      meaning_he: "מוכן"
+
+- id: "w0372"
+  word: "hič"
+  pos: "particle"
+  meanings:
+    - id: "m0840"
+      meaning_en: "none, nothing, not at all"
+      meaning_he: "שום, כלום, בכלל לא"
+
+- id: "w0218"
+  word: "hol"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "hōle"
+    construct: "hōl"
+  meanings:
+    - id: "m0680"
+      meaning_en: "hall"
+      meaning_he: "אולם"
+
+- id: "w0279"
+  word: "īda"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "īde"
+    construct: "īd"
+  meanings:
+    - id: "m0743"
+      meaning_en: "hand"
+      meaning_he: "יד"
+
+- id: "w0274"
+  word: "ilāna"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "ilāne"
+    construct: "ilān"
+  meanings:
+    - id: "m0738"
+      meaning_en: "tree"
+      meaning_he: "עץ (שלם)"
+
+- id: "w0355"
+  word: "íman"
+  pos: "adverb"
+  meanings:
+    - id: "m0821"
+      meaning_en: "when"
+      meaning_he: "מתי"
+
+- id: "w0251"
+  word: "it"
+  pos: "particle"
+  forms:
+    suffixed: "ətt"
+    variant: "íta"
+  meanings:
+    - id: "m0713"
+      meaning_en: "there is, exists"
+      meaning_he: "יש"
+    - id: "m0939"
+      meaning_en: "to have (with suffix)"
+      meaning_he: "יש ל-"
+  idioms:
+    - lishan_didan: "ítwa lítwa"
+      meanings:
+        - meaning_en: "once upon a time"
+          meaning_he: "היו היה"
+
+- id: "w0373"
+  word: "ixāla"
+  pos: "noun"
+  gender: "masculine"
+  root: "r0008"
+  pattern: "CCāCa"
+  forms:
+    plural: "ixāle"
+    construct: "ixāl"
+  meanings:
+    - id: "m0841"
+      meaning_en: "food"
+      meaning_he: "אוכל"
+
+- id: "w0185"
+  word: "jāda"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "jāde"
+    construct: "jād"
+  meanings:
+    - id: "m0646"
+      meaning_en: "road"
+      meaning_he: "כביש"
+
+- id: "w0056"
+  word: "jāga"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "jāge"
+    construct: "jāg"
+  meanings:
+    - id: "m0508"
+      meaning_en: "ankle"
+      meaning_he: "קרסול"
+
+- id: "w0418"
+  word: "jan"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "jāne"
+    construct: "jān"
+  meanings:
+    - id: "m0889"
+      meaning_en: "soul"
+      meaning_he: "נשמה"
+    - id: "m0890"
+      usage: "endearment"
+      meaning_en: "soul"
+      meaning_he: "נשמה"
+
+- id: "w0158"
+  word: "jandag"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "jandage"
+    construct: "jandag"
+  meanings:
+    - id: "m0619"
+      meaning_en: "body"
+      meaning_he: "גוף"
+
+- id: "w0060"
+  word: "jūja"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "jūje"
+    construct: "jūj"
+  meanings:
+    - id: "m0512"
+      meaning_en: "chick, fledgling"
+      meaning_he: "גוזל"
+
+- id: "w0063"
+  word: "julla"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "julle"
+    construct: "jull"
+  meanings:
+    - id: "m0515"
+      meaning_en: "garment, piece of clothing"
+      meaning_he: "בגד"
+  derived:
+    - lishan_didan: "julle"
+      pos: "noun"
+      number: "plural"
+      meanings:
+        - meaning_en: "laundry"
+          meaning_he: "כביסה"
+
+- id: "w0052"
+  word: "jurta"
+  pos: "noun"
+  gender: "feminine"
+  root: "r0062"
+  pattern: "CuCCta"
+  forms:
+    plural: "jōre"
+    construct: "jurt"
+  meanings:
+    - id: "m0504"
+      meaning_en: "urine, pee"
+      meaning_he: "פיפי, שתן"
+
+- id: "w0088"
+  word: "jwan"
+  pos: "adjective"
+  forms:
+    feminine_singular: "jwanta"
+  meanings:
+    - id: "m0541"
+      meaning_en: "handsome, beautiful"
+      meaning_he: "נאה, יפה"
+
+- id: "w0078"
+  word: "kāka"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "kāke"
+    construct: "kāk"
+  meanings:
+    - id: "m0531"
+      meaning_en: "tooth"
+      meaning_he: "שן"
+
+- id: "w0262"
+  word: "kalabab"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "kalababe"
+    construct: "kalabab"
+  meanings:
+    - id: "m0724"
+      meaning_en: "rooster, cock"
+      meaning_he: "תרנגול"
+
+- id: "w0222"
+  word: "kalam"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "kalame"
+    construct: "kalam"
+  meanings:
+    - id: "m0684"
+      meaning_en: "cabbage"
+      meaning_he: "כרוב"
+
+- id: "w0268"
+  word: "kalba"
+  pos: "noun"
+  gender: "common"
+  forms:
+    plural: "kalbe"
+    construct: "kalba"
+  meanings:
+    - id: "m0731"
+      meaning_en: "dog, bitch"
+      meaning_he: "כלב, כלבה"
+
+- id: "w0350"
+  word: "kalma"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "kalme"
+    construct: "kalm"
+  meanings:
+    - id: "m0816"
+      meaning_en: "word"
+      meaning_he: "מילה"
+
+- id: "w0399"
+  word: "kapōre"
+  pos: "adjective"
+  meanings:
+    - id: "m0869"
+      meaning_en: "terrible, cruel"
+      meaning_he: "איום, נורא"
+
+- id: "w0103"
+  word: "kara"
+  pos: "noun"
+  gender: "masculine"
+  countability: "mass"
+  forms:
+    construct: "kar"
+  meanings:
+    - id: "m0556"
+      meaning_en: "butter"
+      meaning_he: "חמאה"
+
+- id: "w0132"
+  word: "kartopita"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "kartopye"
+    construct: "kartopy"
+  meanings:
+    - id: "m0588"
+      meaning_en: "potato"
+      meaning_he: "תפוח אדמה"
+
+- id: "w0025"
+  word: "kaxta"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "kaxte"
+    construct: "kaxt"
+  meanings:
+    - id: "m0475"
+      meaning_en: "paper"
+      meaning_he: "נייר"
+
+- id: "w0053"
+  word: "kčulta"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "kčulye"
+    construct: "kčult"
+  meanings:
+    - id: "m0505"
+      meaning_en: "kidney"
+      meaning_he: "כליה"
+
+- id: "w0335"
+  word: "kéle"
+  pos: "adverb"
+  meanings:
+    - id: "m0800"
+      meaning_en: "where"
+      meaning_he: "איפה"
+
+- id: "w0184"
+  word: "kēpa"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "kēpe"
+    construct: "kēp"
+  meanings:
+    - id: "m0645"
+      meaning_en: "stone, rock"
+      meaning_he: "אבן"
+
+- id: "w0330"
+  word: "kíčri"
+  pos: "noun"
+  gender: "masculine"
+  countability: "mass"
+  meanings:
+    - id: "m0794"
+      meaning_en: "Khichdi (dish of rice with red lentils)"
+      meaning_he: "קיצ'רי (תבשיל אורז עם עדשים אדומים)"
+
+- id: "w0097"
+  word: "klēlta"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "kəlle"
+    construct: "klēly"
+  meanings:
+    - id: "m0550"
+      meaning_en: "hen, chicken"
+      meaning_he: "תרנגולת, עוף"
+
+- id: "w0066"
+  word: "knəšta"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "knəšye"
+    construct: "knəšt"
+  meanings:
+    - id: "m0518"
+      meaning_en: "synagogue"
+      meaning_he: "בית כנסת"
+
+- id: "w0012"
+  word: "kōda"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "kōde"
+    construct: "kōd"
+  meanings:
+    - id: "m0461"
+      meaning_en: "liver"
+      meaning_he: "כבד"
+
+- id: "w0244"
+  word: "kōma"
+  pos: "adjective"
+  root: "r0064"
+  forms:
+    feminine_singular: "komta"
+    plural: "kōme"
+  meanings:
+    - id: "m0706"
+      meaning_en: "black"
+      meaning_he: "שחור"
+
+- id: "w0175"
+  word: "kor"
+  pos: "adjective"
+  meanings:
+    - id: "m0636"
+      meaning_en: "blind"
+      meaning_he: "עיוור"
+
+- id: "w0065"
+  word: "korpi"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    construct: "korpi"
+  meanings:
+    - id: "m0517"
+      meaning_en: "bridge"
+      meaning_he: "גשר"
+
+- id: "w0108"
+  word: "kotra"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "kotre"
+    construct: "kotr"
+  meanings:
+    - id: "m0561"
+      meaning_en: "pigeon, dove"
+      meaning_he: "יונה"
+
+- id: "w0030"
+  word: "kpāna"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "kpāne"
+    construct: "kpān"
+  meanings:
+    - id: "m0480"
+      meaning_en: "shoulder"
+      meaning_he: "כתף"
+
+- id: "w0212"
+  word: "kpīna"
+  pos: "adjective"
+  root: "r0065"
+  pattern: "CCīCa"
+  forms:
+    feminine_singular: "kpənta"
+    plural: "kpīne"
+  meanings:
+    - id: "m0674"
+      meaning_en: "hungry"
+      meaning_he: "רעב"
+
+- id: "w0266"
+  word: "ksīla"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "kəsye"
+    construct: "ksīl"
+  meanings:
+    - id: "m0729"
+      meaning_en: "hat"
+      meaning_he: "כובע"
+
+- id: "w0070"
+  word: "kūča"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "kūče"
+    construct: "kūč"
+  meanings:
+    - id: "m0522"
+      meaning_en: "street"
+      meaning_he: "רחוב"
+
+- id: "w0177"
+  word: "kud"
+  pos: "quantifier"
+  forms:
+    suffixed: "kŭll"
+    prefix: "kud"
+  meanings:
+    - id: "m0638"
+      meaning_en: "whole, all; (prefixed) every, each"
+      meaning_he: "כל, שלם; (כקידומת) כל אחד"
+
+- id: "w0224"
+  word: "kursi"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    construct: "kursi"
+  meanings:
+    - id: "m0686"
+      meaning_en: "chair"
+      meaning_he: "כיסא"
+
+- id: "w0114"
+  word: "kwārča"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "kwārče"
+    construct: "kwārč"
+  meanings:
+    - id: "m0568"
+      meaning_en: "mushroom"
+      meaning_he: "פטרייה"
+
+- id: "w0201"
+  word: "la"
+  pos: "particle"
+  meanings:
+    - id: "m0663"
+      meaning_en: "no, not"
+      meaning_he: "לא"
+
+- id: "w0013"
+  word: "lāra"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "lāre"
+    construct: "lār"
+  meanings:
+    - id: "m0462"
+      meaning_en: "lung"
+      meaning_he: "ריאה"
+
+- id: "w0157"
+  word: "lasta"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "laste"
+    construct: "last"
+  meanings:
+    - id: "m0618"
+      meaning_en: "pleasure"
+      meaning_he: "תענוג"
+
+- id: "w0271"
+  word: "laškarta"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "laškarte"
+    construct: "laškart"
+  meanings:
+    - id: "m0734"
+      meaning_en: "female soldier"
+      meaning_he: "חיילת"
+
+- id: "w0024"
+  word: "láxa"
+  pos: "adverb"
+  meanings:
+    - id: "m0474"
+      meaning_en: "here"
+      meaning_he: "פה"
+
+- id: "w0022"
+  word: "lēfa"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "lēfe"
+    construct: "lēf"
+  meanings:
+    - id: "m0472"
+      meaning_en: "duvet"
+      meaning_he: "שמיכת פוך"
+
+- id: "w0351"
+  word: "léka"
+  pos: "adverb"
+  meanings:
+    - id: "m0817"
+      meaning_en: "to where"
+      meaning_he: "לאן"
+
+- id: "w0050"
+  word: "lēša"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "lēše"
+    construct: "lēš"
+  meanings:
+    - id: "m0502"
+      meaning_en: "corpse, dead body"
+      meaning_he: "גופה"
+
+- id: "w0002"
+  word: "ləbba"
   pos: "noun"
   gender: "masculine"
   forms:
     plural: "ləbbe"
     construct: "ləbb"
   meanings:
-    - meaning_en: "heart"
+    - id: "m0448"
+      meaning_en: "heart"
       meaning_he: "לב"
-  idioms:
-    - lishan_didan: "ləbba-POSS_j bsm_i"
-      meanings:
-        - transitivity: "transitive"
-          meaning_en: "to comfort"
-          meaning_he: "לנחם"
-    - lishan_didan: "ləbba_k-POSS_i bsm_k"
-      meanings:
-        - transitivity: "intransitive"
-          telicity: "telic"
-          meaning_en: "to be comforted"
-          meaning_he: "להתנחם"
 
-- word: "rēša"
+- id: "w0382"
+  word: "lə́lya"
+  pos: "adverb"
+  meanings:
+    - id: "m0851"
+      meaning_en: "up"
+      meaning_he: "למעלה"
+
+- id: "w0331"
+  word: "lišāna"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "lišāne"
+    construct: "lišān"
+  meanings:
+    - id: "m0795"
+      meaning_en: "language"
+      meaning_he: "שפה"
+    - id: "m0796"
+      meaning_en: "tongue"
+      meaning_he: "לשון"
+
+- id: "w0252"
+  word: "lit"
+  pos: "particle"
+  forms:
+    suffixed: "lətt"
+    variant: "líta"
+  meanings:
+    - id: "m0714"
+      meaning_en: "there is not, does not exist"
+      meaning_he: "אין"
+    - id: "m0940"
+      meaning_en: "to not have (with suffix)"
+      meaning_he: "אין ל-"
+
+- id: "w0023"
+  word: "lóka"
+  pos: "adverb"
+  meanings:
+    - id: "m0473"
+      meaning_en: "there"
+      meaning_he: "שם"
+
+- id: "w0048"
+  word: "lōta"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "lōte"
+    construct: "lōt"
+  meanings:
+    - id: "m0500"
+      meaning_en: "chewing gum"
+      meaning_he: "מסטיק"
+
+- id: "w0360"
+  word: "ma"
+  pos: "pronoun"
+  meanings:
+    - id: "m0826"
+      meaning_en: "what"
+      meaning_he: "מה"
+  idioms:
+    - lishan_didan: "ma ət ma let?"
+      meanings:
+        - meaning_en: "what's new? (lit. what is there, what isn't there?)"
+          meaning_he: "מה חדש? (מילולי: מה יש מה אין?)"
+
+- id: "w0396"
+  word: "maajun"
+  pos: "noun"
+  gender: "masculine"
+  countability: "mass"
+  forms:
+    construct: "maajun"
+  meanings:
+    - id: "m0866"
+      meaning_en: "tomato paste"
+      meaning_he: "רסק עגבניות"
+
+- id: "w0420"
+  word: "madrasa"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "madrase"
+    construct: "madras"
+  meanings:
+    - id: "m0893"
+      meaning_en: "school"
+      meaning_he: "בית ספר"
+
+- id: "w0046"
+  word: "mafraš"
   pos: "noun"
   gender: "masculine"
   forms:
-    plural: "rēše"
-    construct: "rēš"
+    plural: "mafraše"
+    construct: "mafraš"
   meanings:
-    - meaning_en: "head"
-      meaning_he: "ראש"
-    - meaning_en: "top"
-      meaning_he: "חלק עליון"
-  idioms:
-    - lishan_didan: "rēša-POSS_j bzy_i"
-      meanings:
-        - transitivity: "transitive"
-          meaning_en: "to nag"
-          meaning_he: "לעשות חור בראש, לחפור, לנדנד"
+    - id: "m0498"
+      meaning_en: "bedsheet"
+      meaning_he: "סדין"
 
-- word: "rēša"
+- id: "w0367"
+  word: "magon"
+  pos: "preposition"
+  meanings:
+    - id: "m0834"
+      meaning_en: "like, as"
+      meaning_he: "כמו"
+
+- id: "w0374"
+  word: "máko"
+  pos: "adverb"
+  meanings:
+    - id: "m0842"
+      meaning_en: "how"
+      meaning_he: "איך"
+
+- id: "w0408"
+  word: "malax"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "malaxe"
+    construct: "malax"
+  meanings:
+    - id: "m0878"
+      meaning_en: "angel"
+      meaning_he: "מלאך"
+
+- id: "w0187"
+  word: "málle"
+  pos: "interjection"
+  meanings:
+    - id: "m0648"
+      meaning_en: "enough, that's it"
+      meaning_he: "מספיק, זהו"
+
+- id: "w0400"
+  word: "mandare"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    construct: "mandar"
+  meanings:
+    - id: "m0870"
+      meaning_en: "eyeglasses"
+      meaning_he: "משקפיים"
+
+- id: "w0227"
+  word: "măni"
+  pos: "pronoun"
+  meanings:
+    - id: "m0689"
+      meaning_en: "who"
+      meaning_he: "מי"
+
+- id: "w0389"
+  word: "marwāna"
+  pos: "noun"
+  gender: "masculine"
+  root: "r0255"
+  pattern: "CaCCāna"
+  forms:
+    feminine_singular: "marwanta"
+    plural: "marwāne"
+    construct: "marwān"
+  meanings:
+    - id: "m0858"
+      meaning_en: "mixer, troublemaker, instigator"
+      meaning_he: "סכסכן"
+
+- id: "w0210"
+  word: "masalan"
+  pos: "adverb"
+  meanings:
+    - id: "m0672"
+      meaning_en: "for example"
+      meaning_he: "לדוגמה"
+
+- id: "w0068"
+  word: "māsita"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "māsye"
+    construct: "māsy"
+  meanings:
+    - id: "m0520"
+      meaning_en: "fish"
+      meaning_he: "דג"
+
+- id: "w0349"
+  word: "mašīna"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "mašīne"
+    construct: "mašīn"
+  meanings:
+    - id: "m0815"
+      meaning_en: "car"
+      meaning_he: "מכונית"
+
+- id: "w0402"
+  word: "māšita"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "māše"
+    construct: "māšit"
+  meanings:
+    - id: "m0872"
+      meaning_en: "bean"
+      meaning_he: "שעועית"
+
+- id: "w0282"
+  word: "māwi"
+  pos: "adjective"
+  meanings:
+    - id: "m0746"
+      meaning_en: "blue"
+      meaning_he: "כחול"
+
+- id: "w0219"
+  word: "māye"
+  pos: "noun"
+  number: "plurale_tantum"
+  forms:
+    construct: "māy"
+  meanings:
+    - id: "m0681"
+      meaning_en: "water"
+      meaning_he: "מים"
+
+- id: "w0073"
+  word: "mewāna"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    feminine_singular: "mewanta"
+    plural: "mewāne"
+    construct: "mewān"
+  meanings:
+    - id: "m0525"
+      meaning_en: "guest"
+      meaning_he: "אורח"
+
+- id: "w0221"
+  word: "mēza"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "mēze"
+    construct: "mēz"
+  meanings:
+    - id: "m0683"
+      meaning_en: "table"
+      meaning_he: "שולחן"
+
+- id: "w0411"
+  word: "məlxa"
+  pos: "noun"
+  gender: "masculine"
+  countability: "mass"
+  root: "r0077"
+  forms:
+    construct: "məlx"
+  meanings:
+    - id: "m0881"
+      meaning_en: "salt"
+      meaning_he: "מלח"
+
+- id: "w0194"
+  word: "mə̆n"
   pos: "preposition"
   forms:
-    construct: "rēš"
+    suffixed: "mə̆nn"
+    prefix: "əm"
   meanings:
-    - meaning_en: "on"
-      meaning_he: "על"
-    - meaning_en: "above"
-      meaning_he: "מעל"
-    - meaning_en: "about"
-      meaning_he: "על, בנושא"
-  idioms:
-    - lishan_didan: "rēša-POSS_j fry_i"
-      meanings:
-        - transitivity: "intransitive"
-          telicity: "atelic"
-          meaning_en: "to hype about, to be into"
-          meaning_he: "לעוף על משהו, להתלהב מאוד מ-, להידלק על"
+    - id: "m0656"
+      meaning_en: "from"
+      meaning_he: "מ-"
 
-- word: "nōša"
+- id: "w0334"
+  word: "məndix"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "məndixāne"
+    construct: "məndixān"
+  meanings:
+    - id: "m0799"
+      meaning_en: "thing, object, something"
+      meaning_he: "דבר, חפץ, משהו"
+
+- id: "w0156"
+  word: "mənšīla"
+  pos: "adjective"
+  root: "III r0102"
+  pattern: "CCīCa"
+  forms:
+    feminine_singular: "mənšəlta"
+    plural: "mənšīle"
+  meanings:
+    - id: "m0617"
+      meaning_en: "chilled"
+      meaning_he: "מצונן"
+
+- id: "w0123"
+  word: "məšxa"
+  pos: "noun"
+  gender: "masculine"
+  countability: "mass"
+  root: "r0084"
+  pattern: "CəCCa"
+  forms:
+    plural: "məšxe"
+    construct: "məšx"
+  meanings:
+    - id: "m0578"
+      meaning_en: "ointment, salve, spread"
+      meaning_he: "משחה, תכשיר למריחה"
+
+- id: "w0359"
+  word: "mōxa"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "mōxe"
+    construct: "mōx"
+  meanings:
+    - id: "m0825"
+      meaning_en: "brain"
+      meaning_he: "מוח"
+
+- id: "w0045"
+  word: "mtāxa"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "mtāxe"
+    construct: "mtāx"
+  meanings:
+    - id: "m0497"
+      meaning_en: "decorative cushion, throw pillow"
+      meaning_he: "כרית נוי"
+
+- id: "w0059"
+  word: "muxta"
+  pos: "noun"
+  gender: "feminine"
+  countability: "mass"
+  forms:
+    construct: "muxt"
+  meanings:
+    - id: "m0511"
+      meaning_en: "snot, nasal mucus"
+      meaning_he: "נזלת"
+
+- id: "w0032"
+  word: "nafas"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "nafase"
+    construct: "nafas"
+  meanings:
+    - id: "m0482"
+      meaning_en: "breath"
+      meaning_he: "נשימה"
+
+- id: "w0371"
+  word: "nāmus"
+  pos: "noun"
+  gender: "masculine"
+  countability: "mass"
+  forms:
+    construct: "nāmus"
+  meanings:
+    - id: "m0839"
+      meaning_en: "honor, respect"
+      meaning_he: "כבוד"
+  idioms:
+    - lishan_didan: "əm-nāmus-POSS_i"
+      meanings:
+        - meaning_en: "please (lit. from one's honor)"
+          meaning_he: "בבקשה (מכבודך)"
+
+- id: "w0230"
+  word: "nāna"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "nāne"
+    construct: "nān"
+    vocative: "náne"
+  meanings:
+    - id: "m0692"
+      meaning_en: "grandmother"
+      meaning_he: "סבתא"
+
+- id: "w0403"
+  word: "nasax"
+  pos: "adjective"
+  invariable: true
+  meanings:
+    - id: "m0873"
+      meaning_en: "sick, ill"
+      meaning_he: "חולה"
+
+- id: "w0384"
+  word: "nāša"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "nāše"
+    construct: "nāš"
+  meanings:
+    - id: "m0853"
+      meaning_en: "person"
+      meaning_he: "איש, אדם"
+
+- id: "w0011"
+  word: "naxoš"
+  pos: "adjective"
+  meanings:
+    - id: "m0460"
+      meaning_en: "unpleasant"
+      meaning_he: "לא נעים"
+    - id: "m0945"
+      meaning_en: "unwell, sick"
+      meaning_he: "מרגיש לא בטוב, חולה"
+    - id: "m0946"
+      meaning_en: "improper, unwell"
+      meaning_he: "לא כהלכה, לא טוב"
+
+- id: "w0336"
+  word: "nəbya"
+  pos: "noun"
+  gender: "masculine"
+  root: "r0090"
+  forms:
+    feminine_singular: "nbīta"
+    plural: "nəbye"
+    construct: "nəby"
+  meanings:
+    - id: "m0801"
+      meaning_en: "prophet"
+      meaning_he: "נביא"
+
+- id: "w0005"
+  word: "nōša"
   pos: "noun"
   gender: "masculine"
   forms:
     construct: "nōš"
   meanings:
-    - meaning_en: "oneself"
+    - id: "m0454"
+      meaning_en: "oneself"
       meaning_he: "עצמי"
   idioms:
     - lishan_didan: "nōša-POSS_i fry_i"
@@ -118,41 +2620,2076 @@
           meaning_en: "to think highly of someone, to regard someone"
           meaning_he: "לחשוב מישהו"
 
-- word: "sər"
+- id: "w0366"
+  word: "nošijan"
+  pos: "interjection"
+  meanings:
+    - id: "m0833"
+      meaning_en: "bon appétit, to your health"
+      meaning_he: "לבריאות, בתיאבון"
+
+- id: "w0347"
+  word: "nuqta"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "nuqte"
+    construct: "nuqt"
+  meanings:
+    - id: "m0812"
+      meaning_en: "drop"
+      meaning_he: "טיפה"
+    - id: "m0813"
+      meaning_en: "point, dot"
+      meaning_he: "נקודה"
+
+- id: "w0189"
+  word: "nūra"
+  pos: "noun"
+  gender: "masculine"
+  countability: "mass"
+  forms:
+    construct: "nūr"
+  meanings:
+    - id: "m0650"
+      meaning_en: "light"
+      meaning_he: "אור"
+    - id: "m0651"
+      meaning_en: "electricity"
+      meaning_he: "חשמל"
+
+- id: "w0406"
+  word: "o"
+  pos: "pronoun"
+  forms:
+    plural: "oyne"
+  meanings:
+    - id: "m0876"
+      meaning_en: "he, she; that"
+      meaning_he: "הוא, היא; ההוא, ההיא"
+
+- id: "w0044"
+  word: "ōda"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "ōde"
+    construct: "ōd"
+  meanings:
+    - id: "m0496"
+      meaning_en: "room"
+      meaning_he: "חדר"
+
+- id: "w0085"
+  word: "pahalawan"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "pahlawane"
+    construct: "pahlawan"
+  meanings:
+    - id: "m0538"
+      meaning_en: "hero"
+      meaning_he: "גיבור"
+
+- id: "w0152"
+  word: "palaštin nəmrod"
+  pos: "expression"
+  meanings:
+    - id: "m0611"
+      meaning_en: "rascal, mischievous or silly person"
+      meaning_he: "שובב, שטותי"
+
+- id: "w0026"
+  word: "panjara"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "panjare"
+    construct: "panjar"
+  meanings:
+    - id: "m0476"
+      meaning_en: "window"
+      meaning_he: "חלון"
+
+- id: "w0433"
+  word: "pánšta"
+  pos: "interjection"
+  meanings:
+    - id: "m0907"
+      meaning_en: "hamsa (warding off the evil eye)"
+      meaning_he: "חמסה, בלי עין הרע"
+
+- id: "w0038"
+  word: "pantron"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "pantrone"
+    construct: "pantron"
+  meanings:
+    - id: "m0488"
+      meaning_en: "European-style baggy trousers"
+      meaning_he: "מכנסיים בסגנון אירופאי מנופחים"
+    - id: "m0489"
+      meaning_en: "trousers, pants"
+      meaning_he: "מכנסיים"
+
+- id: "w0015"
+  word: "parda"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "parde"
+    construct: "pard"
+  meanings:
+    - id: "m0465"
+      meaning_en: "curtain"
+      meaning_he: "וילון"
+
+- id: "w0404"
+  word: "pardesol"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "pardesole"
+    construct: "pardesol"
+  meanings:
+    - id: "m0874"
+      meaning_en: "sweater"
+      meaning_he: "סוודר"
+
+- id: "w0169"
+  word: "parqa"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "parqe"
+    construct: "parq"
+  meanings:
+    - id: "m0630"
+      meaning_en: "bread crumbs"
+      meaning_he: "פירורי לחם"
+
+- id: "w0265"
+  word: "pelakāna"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "pelakāne"
+    construct: "pelakān"
+  meanings:
+    - id: "m0728"
+      meaning_en: "step, stair"
+      meaning_he: "מדרגה"
+
+- id: "w0042"
+  word: "pəlga"
+  pos: "noun"
+  gender: "masculine"
+  pattern: "CəCCa"
+  forms:
+    plural: "pəlge"
+    construct: "pəlg"
+  meanings:
+    - id: "m0493"
+      meaning_en: "half"
+      meaning_he: "חצי"
+    - id: "m0494"
+      meaning_en: "middle"
+      meaning_he: "אמצע"
+
+- id: "w0276"
+  word: "pəlya"
+  pos: "adjective"
+  root: "r0115"
+  pattern: "CCīCa"
+  forms:
+    feminine_singular: "plīta"
+    plural: "pəlye"
+  meanings:
+    - id: "m0740"
+      meaning_en: "divided"
+      meaning_he: "מחולק"
+
+- id: "w0328"
+  word: "pənna"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "pənne"
+    construct: "pənn"
+  meanings:
+    - id: "m0792"
+      meaning_en: "mouth"
+      meaning_he: "פה"
+  idioms:
+    - lishan_didan: "pənna_k-POSS_i xale_k"
+      meanings:
+        - meaning_en: "may your mouth be sweet (expression of appreciation for kind words)"
+          meaning_he: "שהפה שלך יהיה מתוק (ביטוי הערכה לדברים טובים)"
+
+- id: "w0137"
+  word: "pərčīqa"
+  pos: "adjective"
+  root: "Q-I r0117"
+  pattern: "CCīCa"
+  forms:
+    feminine_singular: "pərčəqta"
+    plural: "pərčīqe"
+  meanings:
+    - id: "m0593"
+      meaning_en: "broken into pieces (bread)"
+      meaning_he: "מופרד לחתיכות (לחם)"
+
+- id: "w0135"
+  word: "pərčqa"
+  pos: "noun"
+  gender: "masculine"
+  root: "Q-I r0117"
+  pattern: "CəCCa"
+  forms:
+    plural: "pərčqe"
+  meanings:
+    - id: "m0591"
+      meaning_en: "piece of bread"
+      meaning_he: "חתיכת לחם"
+
+- id: "w0106"
+  word: "pīṣa"
+  pos: "adjective"
+  root: "I r0134"
+  pattern: "CCīCa"
+  forms:
+    feminine_singular: "pəṣta"
+    plural: "pīṣe"
+  meanings:
+    - id: "m0559"
+      meaning_en: "leper"
+      meaning_he: "מצורע"
+
+- id: "w0444"
+  word: "pišq"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "pəšqe"
+    construct: "pəšq"
+  meanings:
+    - id: "m0923"
+      meaning_en: "lottery, raffle"
+      meaning_he: "הגרלה"
+
+- id: "w0155"
+  word: "plīta"
+  pos: "noun"
+  gender: "masculine"
+  root: "r0113"
+  forms:
+    feminine_singular: "plətta"
+    plural: "plīte"
+  meanings:
+    - id: "m0615"
+      meaning_en: "taken out"
+      meaning_he: "מוצא"
+    - id: "m0616"
+      meaning_en: "sticks out"
+      meaning_he: "יוצא, בולט"
+
+- id: "w0127"
+  word: "pōqa"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "pōqe"
+    construct: "pōq"
+  meanings:
+    - id: "m0583"
+      meaning_en: "nose"
+      meaning_he: "אף"
+
+- id: "w0124"
+  word: "portqal"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "portqale"
+    construct: "portqal"
+  meanings:
+    - id: "m0579"
+      meaning_en: "orange (fruit)"
+      meaning_he: "תפוז"
+    - id: "m0580"
+      pos: "adjective"
+      meaning_en: "orange (color)"
+      meaning_he: "כתום"
+
+- id: "w0111"
+  word: "pōxa"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "pōxe"
+    construct: "pōx"
+  meanings:
+    - id: "m0564"
+      meaning_en: "wind"
+      meaning_he: "רוח"
+
+- id: "w0113"
+  word: "ptīxa"
+  pos: "adjective"
+  root: "I r0131"
+  pattern: "CCīCa"
+  forms:
+    feminine_singular: "ptəxta"
+    plural: "ptīxe"
+  meanings:
+    - id: "m0566"
+      meaning_en: "wide"
+      meaning_he: "רחב"
+    - id: "m0567"
+      meaning_en: "broad"
+      meaning_he: "רחב"
+
+- id: "w0429"
+  word: "qādəm"
+  pos: "adjective"
+  forms:
+    feminine_singular: "qadəmta"
+    plural: "qadīme"
+  meanings:
+    - id: "m0903"
+      meaning_en: "old, ancient"
+      meaning_he: "ישן, קדום, עתיק"
+
+- id: "w0143"
+  word: "qahwa"
+  pos: "noun"
+  gender: "masculine"
+  countability: "mass"
+  forms:
+    construct: "qahw"
+  meanings:
+    - id: "m0599"
+      meaning_en: "coffee"
+      meaning_he: "קפה"
+
+- id: "w0145"
+  word: "qahwači"
+  pos: "noun"
+  gender: "masculine"
+  meanings:
+    - id: "m0601"
+      meaning_en: "coffee vendor"
+      meaning_he: "מוכר קפה"
+
+- id: "w0144"
+  word: "qahwaxāna"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "qahwaxāne"
+    construct: "qahwaxān"
+  meanings:
+    - id: "m0600"
+      meaning_en: "coffee shop, coffeehouse"
+      meaning_he: "בית קפה"
+
+- id: "w0286"
+  word: "qahwayi"
   pos: "adjective"
   meanings:
-    - meaning_en: "surprised, stunned"
+    - id: "m0750"
+      meaning_en: "brown"
+      meaning_he: "חום"
+
+- id: "w0356"
+  word: "qala"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "qale"
+    construct: "qal"
+  meanings:
+    - id: "m0822"
+      meaning_en: "voice, sound"
+      meaning_he: "קול"
+
+- id: "w0223"
+  word: "qalam"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "qalame"
+    construct: "qalam"
+  meanings:
+    - id: "m0685"
+      meaning_en: "pen, pencil"
+      meaning_he: "עט, עיפרון"
+
+- id: "w0121"
+  word: "qalīla"
+  pos: "adjective"
+  root: "r0137"
+  pattern: "CaCīCa"
+  forms:
+    feminine_singular: "qaləlta"
+    plural: "qalīle"
+  meanings:
+    - id: "m0575"
+      meaning_en: "light"
+      meaning_he: "קל"
+    - id: "m0576"
+      meaning_en: "easy"
+      meaning_he: "קל"
+
+- id: "w0020"
+  word: "qam"
+  pos: "preposition"
+  forms:
+    suffixed: "qām"
+  meanings:
+    - id: "m0470"
+      meaning_en: "in front of, opposite, facing"
+      meaning_he: "מול"
+
+- id: "w0083"
+  word: "qáma"
+  pos: "adverb"
+  meanings:
+    - id: "m0536"
+      meaning_en: "forward, ahead"
+      meaning_he: "קדימה"
+
+- id: "w0069"
+  word: "qanušta"
+  pos: "noun"
+  gender: "feminine"
+  root: "r0142"
+  pattern: "CaCuCta"
+  forms:
+    plural: "qanušye"
+    construct: "qanušt"
+  meanings:
+    - id: "m0521"
+      meaning_en: "broom"
+      meaning_he: "מטאטא"
+
+- id: "w0451"
+  word: "qarīla"
+  pos: "adjective"
+  forms:
+    feminine_singular: "qarəlta"
+    plural: "qarīle"
+  meanings:
+    - id: "m0947"
+      meaning_en: "cold"
+      meaning_he: "קר"
+
+- id: "w0110"
+  word: "qaṣāba"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    feminine_singular: "qaṣabta"
+    plural: "qaṣābe"
+    construct: "qaṣāb"
+  meanings:
+    - id: "m0563"
+      meaning_en: "butcher"
+      meaning_he: "קצב"
+
+- id: "w0401"
+  word: "qāša"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "qāše"
+    construct: "qāš"
+  meanings:
+    - id: "m0871"
+      meaning_en: "eyebrow"
+      meaning_he: "גבה"
+
+- id: "w0415"
+  word: "qāšəq"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "qašqe"
+    construct: "qašq"
+  meanings:
+    - id: "m0885"
+      meaning_en: "spoon, teaspoon"
+      meaning_he: "כף, כפית"
+
+- id: "w0089"
+  word: "qātəx"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "qatxe"
+    construct: "qatx"
+  meanings:
+    - id: "m0542"
+      meaning_en: "pot cheese"
+      meaning_he: "גבינה רכה"
+
+- id: "w0173"
+  word: "qatūla"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "qatwe"
+    construct: "qatūl"
+  meanings:
+    - id: "m0634"
+      meaning_en: "cat"
+      meaning_he: "חתול"
+
+- id: "w0064"
+  word: "qayči"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    construct: "qayči"
+  meanings:
+    - id: "m0516"
+      meaning_en: "scissors"
+      meaning_he: "מספריים"
+
+- id: "w0095"
+  word: "qaymax"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "qaymaxe"
+    construct: "qaymax"
+  meanings:
+    - id: "m0548"
+      meaning_en: "clotted cream, kaymak"
+      meaning_he: "שמנת מוקרמת, קיימק"
+
+- id: "w0074"
+  word: "qazya"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "qazye"
+    construct: "qazy"
+  meanings:
+    - id: "m0526"
+      meaning_en: "trouble, misfortune"
+      meaning_he: "צרה"
+
+- id: "w0077"
+  word: "qēqa"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "qēqe"
+    construct: "qēq"
+  meanings:
+    - id: "m0530"
+      meaning_en: "cake"
+      meaning_he: "עוגה"
+
+- id: "w0179"
+  word: "qə̆bal"
+  pos: "preposition"
+  forms:
+    suffixed: "qbə̆ll"
+  meanings:
+    - id: "m0640"
+      meaning_en: "before (time)"
+      meaning_he: "לפני (זמן)"
+
+- id: "w0072"
+  word: "qəfla"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "qəfle"
+    construct: "qəfl"
+  meanings:
+    - id: "m0524"
+      meaning_en: "lock"
+      meaning_he: "מנעול"
+
+- id: "w0263"
+  word: "qəfta"
+  pos: "noun"
+  gender: "feminine"
+  countability: "mass"
+  forms:
+    construct: "qəft"
+  meanings:
+    - id: "m0725"
+      meaning_en: "strength, power, force"
+      meaning_he: "כוח"
+    - id: "m0726"
+      meaning_en: "energy"
+      meaning_he: "אנרגיה"
+
+- id: "w0150"
+  word: "qənya"
+  pos: "adjective"
+  root: "I r0143"
+  pattern: "CCīCa"
+  forms:
+    feminine_singular: "qnīta"
+    plural: "qənye"
+  meanings:
+    - id: "m0609"
+      meaning_en: "green"
+      meaning_he: "ירוק"
+
+- id: "w0037"
+  word: "qətya"
+  pos: "adjective"
+  root: "r0147"
+  pattern: "CCīCa"
+  forms:
+    feminine_singular: "qtīta"
+    plural: "qətye"
+  meanings:
+    - id: "m0487"
+      meaning_en: "cut"
+      meaning_he: "חתוך"
+
+- id: "w0122"
+  word: "qəwya"
+  pos: "adjective"
+  root: "I r0149"
+  pattern: "CCīCa"
+  forms:
+    feminine_singular: "qwīta"
+    plural: "qəwye"
+  meanings:
+    - id: "m0577"
+      meaning_en: "heavy"
+      meaning_he: "כבד"
+
+- id: "w0183"
+  word: "qmal"
+  pos: "preposition"
+  forms:
+    suffixed: "qmāl"
+  meanings:
+    - id: "m0644"
+      meaning_en: "before, ahead of (in space/order, e.g. in line)"
+      meaning_he: "לפני, קודם (במרחב, בתור)"
+
+- id: "w0168"
+  word: "qrāwa"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "qrāwe"
+    construct: "qrāw"
+  meanings:
+    - id: "m0629"
+      meaning_en: "war, fight"
+      meaning_he: "מלחמה, קרב"
+
+- id: "w0428"
+  word: "quš"
+  pos: "noun"
+  gender: "feminine"
+  meanings:
+    - id: "m0902"
+      meaning_en: "bird"
+      meaning_he: "ציפור"
+
+- id: "w0131"
+  word: "qūta"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "qūte"
+    construct: "qūt"
+  meanings:
+    - id: "m0587"
+      meaning_en: "vulva, female genitalia"
+      meaning_he: "איבר מין נשי"
+
+- id: "w0107"
+  word: "qutra"
+  pos: "noun"
+  gender: "masculine"
+  root: "r0146"
+  pattern: "CuCCa"
+  forms:
+    plural: "qutre"
+    construct: "qutr"
+  meanings:
+    - id: "m0560"
+      meaning_en: "knot (in a string or rope)"
+      meaning_he: "קשר (בחוט או בחבל)"
+
+- id: "w0370"
+  word: "rába"
+  pos: "adverb"
+  meanings:
+    - id: "m0837"
+      meaning_en: "many"
+      meaning_he: "הרבה"
+    - id: "m0838"
+      meaning_en: "a lot"
+      meaning_he: "מאוד"
+
+- id: "w0243"
+  word: "rang"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "rānge"
+    construct: "rang"
+  meanings:
+    - id: "m0705"
+      meaning_en: "color"
+      meaning_he: "צבע"
+
+- id: "w0081"
+  word: "rasta"
+  pos: "adverb"
+  meanings:
+    - id: "m0534"
+      meaning_en: "right, to the right"
+      meaning_he: "ימינה"
+
+- id: "w0109"
+  word: "rāzi"
+  pos: "adjective"
+  meanings:
+    - id: "m0562"
+      meaning_en: "satisfied, pleased"
+      meaning_he: "מרוצה, שבע רצון"
+  idioms:
+    - lishan_didan: "rāzi xdr_i"
+      meanings:
+        - transitivity: "intransitive"
+          telicity: "telic"
+          meaning_en: "to get satisfied"
+          meaning_he: "להתרצות, להיות שבע רצון"
+
+- id: "w0003"
+  word: "rēša"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "rēše"
+    construct: "rēš"
+    prefix: "reš"
+  meanings:
+    - id: "m0449"
+      meaning_en: "head"
+      meaning_he: "ראש"
+    - id: "m0450"
+      meaning_en: "top"
+      meaning_he: "חלק עליון"
+    - id: "m0451"
+      pos: "preposition"
+      meaning_en: "on"
+      meaning_he: "על"
+    - id: "m0452"
+      pos: "preposition"
+      meaning_en: "above"
+      meaning_he: "מעל"
+    - id: "m0453"
+      pos: "preposition"
+      meaning_en: "about"
+      meaning_he: "על, בנושא"
+  idioms:
+    - lishan_didan: "rēša-POSS_j bzy_i"
+      meanings:
+        - transitivity: "transitive"
+          meaning_en: "to nag"
+          meaning_he: "לעשות חור בראש, לחפור, לנדנד"
+    - lishan_didan: "rēša-POSS_j fry_i"
+      meanings:
+        - transitivity: "intransitive"
+          telicity: "atelic"
+          meaning_en: "to hype about, to be into"
+          meaning_he: "לעוף על משהו, להתלהב מאוד מ-, להידלק על"
+
+- id: "w0392"
+  word: "rəmužna"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    feminine_singular: "rəmužənta"
+    plural: "rəmužne"
+    construct: "rəmužn"
+  meanings:
+    - id: "m0861"
+      meaning_en: "person from Urmia, Urmian"
+      meaning_he: "מישהו מאורמיה"
+
+- id: "w0332"
+  word: "rəzza"
+  pos: "noun"
+  gender: "masculine"
+  countability: "mass"
+  forms:
+    construct: "rəzz"
+  meanings:
+    - id: "m0797"
+      meaning_en: "rice"
+      meaning_he: "אורז"
+
+- id: "w0388"
+  word: "rīma"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "rīme"
+    construct: "rīm"
+  meanings:
+    - id: "m0857"
+      meaning_en: "pus"
+      meaning_he: "מוגלה"
+
+- id: "w0147"
+  word: "rōla"
+  pos: "noun"
+  gender: "masculine"
+  usage: "endearment"
+  forms:
+    feminine_singular: "rolta"
+    plural: "rōle"
+    construct: "rōl"
+  meanings:
+    - id: "m0605"
+      meaning_en: "dear, darling"
+      meaning_he: "יקר, חביב"
+
+- id: "w0055"
+  word: "rōqa"
+  pos: "noun"
+  gender: "masculine"
+  countability: "mass"
+  root: "r0163"
+  pattern: "CoCa"
+  forms:
+    construct: "rōq"
+  meanings:
+    - id: "m0507"
+      meaning_en: "saliva, spit"
+      meaning_he: "רוק"
+
+- id: "w0162"
+  word: "roštahin"
+  pos: "noun"
+  number: "plurale_tantum"
+  forms:
+    construct: "roštahin"
+  meanings:
+    - id: "m0623"
+      meaning_en: "noodles"
+      meaning_he: "אטריות"
+
+- id: "w0154"
+  word: "rūba"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "rūbe"
+    construct: "rūb"
+  meanings:
+    - id: "m0614"
+      meaning_en: "quarter"
+      meaning_he: "רבע"
+
+- id: "w0159"
+  word: "rubba"
+  pos: "adjective"
+  root: "r0154"
+  pattern: "CuCCa"
+  forms:
+    feminine_singular: "rubta"
+    plural: "rubbe"
+  meanings:
+    - id: "m0620"
+      meaning_en: "great, large (in number or quantity)"
+      meaning_he: "רב, גדול (גודל מספרי)"
+
+- id: "w0160"
+  word: "ruppa"
+  pos: "adjective"
+  root: "r0154"
+  pattern: "CuCCa"
+  forms:
+    feminine_singular: "rupta"
+    plural: "ruppe"
+  meanings:
+    - id: "m0621"
+      meaning_en: "big, large (in physical size)"
+      meaning_he: "גדול (גודל פיזי)"
+
+- id: "w0161"
+  word: "ruwwa"
+  pos: "adjective"
+  root: "r0162"
+  pattern: "CuCCa"
+  forms:
+    feminine_singular: "ruwta"
+    plural: "ruwwe"
+  meanings:
+    - id: "m0622"
+      meaning_en: "adult, mature, grown-up"
+      meaning_he: "בוגר"
+
+- id: "w0029"
+  word: "sabadīla"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "sabadīle"
+    construct: "sabadīl"
+  meanings:
+    - id: "m0479"
+      meaning_en: "pillow"
+      meaning_he: "כרית"
+
+- id: "w0439"
+  word: "sahat"
+  pos: "noun"
+  gender: "feminine"
+  meanings:
+    - id: "m0913"
+      meaning_en: "clock, watch"
+      meaning_he: "שעון"
+
+- id: "w0102"
+  word: "sahna"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "sahne"
+    construct: "sahn"
+  meanings:
+    - id: "m0555"
+      meaning_en: "plate"
+      meaning_he: "צלחת"
+
+- id: "w0376"
+  word: "sāta"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "šāte"
+    construct: "sāt"
+  meanings:
+    - id: "m0844"
+      meaning_en: "hour"
+      meaning_he: "שעה"
+
+- id: "w0094"
+  word: "saxtači"
+  pos: "adjective"
+  meanings:
+    - id: "m0547"
+      meaning_en: "swindler, cheater, fraud, liar"
+      meaning_he: "נוכל, רמאי, שקרן"
+
+- id: "w0431"
+  word: "səlqa"
+  pos: "noun"
+  gender: "masculine"
+  meanings:
+    - id: "m0905"
+      meaning_en: "beet"
+      meaning_he: "סלק"
+
+- id: "w0363"
+  word: "sənyanula"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "sənyanule"
+    construct: "sənyanul"
+  meanings:
+    - id: "m0829"
+      meaning_en: "ugliness"
+      meaning_he: "כיעור"
+    - id: "m0830"
+      meaning_en: "hatred"
+      meaning_he: "שנאה"
+
+- id: "w0006"
+  word: "sər"
+  pos: "adjective"
+  meanings:
+    - id: "m0455"
+      meaning_en: "surprised, stunned"
       meaning_he: "מופתע"
   idioms:
-    - lishan_didan: "sər pyš"
+    - lishan_didan: "sər pyš_i"
       meanings:
         - transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to be stunned"
           meaning_he: "להידהם"
 
-- word: "xēla"
+- id: "w0125"
+  word: "sərr"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "sərre"
+    construct: "sərr"
+  meanings:
+    - id: "m0581"
+      meaning_en: "secret"
+      meaning_he: "סוד"
+
+- id: "w0217"
+  word: "skan"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "skane"
+    construct: "skān"
+  meanings:
+    - id: "m0679"
+      meaning_en: "cup, drinking glass"
+      meaning_he: "כוס"
+
+- id: "w0281"
+  word: "smōqa"
+  pos: "adjective"
+  root: "r0172"
+  pattern: "CCōCa"
+  forms:
+    feminine_singular: "smoqta"
+    plural: "smōqe"
+  meanings:
+    - id: "m0745"
+      meaning_en: "red"
+      meaning_he: "אדום"
+
+- id: "w0228"
+  word: "sōna"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "sōnawe"
+    construct: "sōn"
+    vocative: "sóne"
+  meanings:
+    - id: "m0690"
+      meaning_en: "grandfather"
+      meaning_he: "סבא"
+
+- id: "w0058"
+  word: "spəlta"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "spəlye"
+    construct: "spəlt"
+  meanings:
+    - id: "m0510"
+      meaning_en: "lip"
+      meaning_he: "שפה"
+
+- id: "w0181"
+  word: "sūla"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "sūle"
+    construct: "sūl"
+  meanings:
+    - id: "m0642"
+      meaning_en: "work, job"
+      meaning_he: "עבודה"
+
+- id: "w0387"
+  word: "sultāna"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "sultāne"
+    construct: "sultān"
+  meanings:
+    - id: "m0856"
+      meaning_en: "king, sultan"
+      meaning_he: "מלך"
+
+- id: "w0071"
+  word: "syāma"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "syāme"
+    construct: "syām"
+  meanings:
+    - id: "m0523"
+      meaning_en: "shoe"
+      meaning_he: "נעל"
+
+- id: "w0410"
+  word: "syot"
+  pos: "noun"
+  gender: "masculine"
+  countability: "mass"
+  forms:
+    construct: "syot"
+  meanings:
+    - id: "m0880"
+      meaning_en: "black pepper"
+      meaning_he: "פלפל שחור"
+
+- id: "w0104"
+  word: "ṣalme"
+  pos: "noun"
+  number: "plurale_tantum"
+  forms:
+    construct: "ṣalm"
+  meanings:
+    - id: "m0557"
+      meaning_en: "face"
+      meaning_he: "פנים"
+
+- id: "w0289"
+  word: "ṣə́fər"
+  pos: "numeral"
+  meanings:
+    - id: "m0753"
+      meaning_en: "zero (0)"
+      meaning_he: "אפס"
+
+- id: "w0273"
+  word: "ṣīwa"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "ṣīwe"
+    construct: "ṣīw"
+  meanings:
+    - id: "m0737"
+      meaning_en: "wood, piece of cut wood, timber, firewood"
+      meaning_he: "עץ (חתוך/חומר גלם), חתיכת עץ, קרש"
+
+- id: "w0062"
+  word: "ṣurta"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "ṣurye"
+    construct: "ṣurt"
+  meanings:
+    - id: "m0514"
+      meaning_en: "facial expression"
+      meaning_he: "הבעת פנים"
+
+- id: "w0260"
+  word: "šabat"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    construct: "šabat"
+  meanings:
+    - id: "m0722"
+      meaning_en: "Saturday, Shabbat"
+      meaning_he: "שבת"
+
+- id: "w0442"
+  word: "šakar"
+  pos: "noun"
+  gender: "masculine"
+  countability: "mass"
+  meanings:
+    - id: "m0921"
+      meaning_en: "sugar"
+      meaning_he: "סוכר"
+
+- id: "w0248"
+  word: "šəkla"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "šəkle"
+    construct: "šəkl"
+  meanings:
+    - id: "m0710"
+      meaning_en: "picture, image, photo"
+      meaning_he: "תמונה"
+
+- id: "w0021"
+  word: "šəmāla"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "šəmāle"
+    construct: "šəmāl"
+  meanings:
+    - id: "m0471"
+      meaning_en: "candle"
+      meaning_he: "נר"
+
+- id: "w0353"
+  word: "šəmma"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "šəmme"
+    construct: "šəmm"
+  meanings:
+    - id: "m0819"
+      meaning_en: "name"
+      meaning_he: "שם"
+
+- id: "w0129"
+  word: "šəmme"
+  pos: "noun"
+  number: "plurale_tantum"
+  forms:
+    construct: "šəmm"
+  meanings:
+    - id: "m0585"
+      meaning_en: "sky, heaven"
+      meaning_he: "שמיים"
+
+- id: "w0409"
+  word: "šəmša"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "šəmše"
+    construct: "šəmš"
+  meanings:
+    - id: "m0879"
+      meaning_en: "sun"
+      meaning_he: "שמש"
+
+- id: "w0354"
+  word: "šənda"
+  pos: "noun"
+  gender: "feminine"
+  countability: "mass"
+  forms:
+    construct: "šənd"
+  meanings:
+    - id: "m0820"
+      meaning_en: "sleep"
+      meaning_he: "שינה"
+
+- id: "w0220"
+  word: "šīra"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "šīre"
+    construct: "šīr"
+  meanings:
+    - id: "m0682"
+      meaning_en: "juice, smoothie"
+      meaning_he: "מיץ, שייק, תרכיז"
+
+- id: "w0207"
+  word: "šmantfar"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "šmantfare"
+    construct: "šmantfar"
+  meanings:
+    - id: "m0669"
+      meaning_en: "train"
+      meaning_he: "רכבת"
+
+- id: "w0016"
+  word: "šōba"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "šōbe"
+    construct: "šōb"
+  meanings:
+    - id: "m0466"
+      meaning_en: "cough"
+      meaning_he: "שיעול"
+  idioms:
+    - lishan_didan: "šōba ∅wd_i"
+      meanings:
+        - transitivity: "intransitive"
+          telicity: "atelic"
+          meaning_en: "to cough"
+          meaning_he: "להשתעל"
+
+- id: "w0407"
+  word: "špīra"
+  pos: "adjective"
+  root: "š-p-r"
+  pattern: "CCīCa"
+  forms:
+    feminine_singular: "šapərta"
+    plural: "špīre"
+  meanings:
+    - id: "m0877"
+      meaning_en: "good, well"
+      meaning_he: "טוב"
+
+- id: "w0182"
+  word: "šru"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    construct: "šru"
+  meanings:
+    - id: "m0643"
+      meaning_en: "beginning, start"
+      meaning_he: "התחלה"
+  idioms:
+    - lishan_didan: "šru ∅wd_i"
+      meanings:
+        - transitivity: "transitive"
+          meaning_en: "to begin, to start"
+          meaning_he: "להתחיל"
+
+- id: "w0126"
+  word: "šūqa"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "šūqe"
+    construct: "šūq"
+  meanings:
+    - id: "m0582"
+      meaning_en: "market"
+      meaning_he: "שוק"
+
+- id: "w0215"
+  word: "šūša"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "šūše"
+    construct: "šūš"
+  meanings:
+    - id: "m0677"
+      meaning_en: "bottle"
+      meaning_he: "בקבוק"
+
+- id: "w0174"
+  word: "tafənga"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "tafənge"
+    construct: "tafəng"
+  meanings:
+    - id: "m0635"
+      meaning_en: "nostril"
+      meaning_he: "נחיר"
+
+- id: "w0292"
+  word: "taha"
+  pos: "numeral"
+  meanings:
+    - id: "m0756"
+      meaning_en: "three (3)"
+      meaning_he: "שלוש"
+  derived:
+    - lishan_didan: "tāhi"
+      pos: "numeral"
+      meanings:
+        - meaning_en: "thirty (30)"
+          meaning_he: "שלושים"
+
+- id: "w0256"
+  word: "tahúšeb"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    construct: "tahúšeb"
+  meanings:
+    - id: "m0718"
+      meaning_en: "Tuesday"
+      meaning_he: "יום שלישי"
+
+- id: "w0341"
+  word: "talāja"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "talāje"
+    construct: "talāj"
+  meanings:
+    - id: "m0806"
+      meaning_en: "refrigerator, fridge"
+      meaning_he: "מקרר"
+
+- id: "w0031"
+  word: "talasuk"
+  pos: "adjective"
+  meanings:
+    - id: "m0481"
+      meaning_en: "busy, in a hurry, in a rush"
+      meaning_he: "עסוק, ממהר"
+
+- id: "w0338"
+  word: "talga"
+  pos: "noun"
+  gender: "masculine"
+  countability: "mass"
+  forms:
+    construct: "talg"
+  meanings:
+    - id: "m0803"
+      meaning_en: "snow"
+      meaning_he: "שלג"
+
+- id: "w0112"
+  word: "talīla"
+  pos: "adjective"
+  root: "r0211"
+  pattern: "CaCīCa"
+  forms:
+    feminine_singular: "taləlta"
+    plural: "talīle"
+  meanings:
+    - id: "m0565"
+      meaning_en: "wet"
+      meaning_he: "רטוב"
+
+- id: "w0166"
+  word: "talpāna"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "talpāne"
+    construct: "talpān"
+  meanings:
+    - id: "m0627"
+      meaning_en: "telephone, phone"
+      meaning_he: "טלפון"
+
+- id: "w0423"
+  word: "tanūra"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "tanūɾe"
+  meanings:
+    - id: "m0897"
+      meaning_en: "oven"
+      meaning_he: "תנור"
+
+- id: "w0039"
+  word: "tāra"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "tāre"
+    construct: "tār"
+  meanings:
+    - id: "m0490"
+      meaning_en: "door"
+      meaning_he: "דלת"
+
+- id: "w0043"
+  word: "tāwa"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "tāwe"
+    construct: "tāw"
+  meanings:
+    - id: "m0495"
+      meaning_en: "frying pan, skillet"
+      meaning_he: "מחבת"
+
+- id: "w0272"
+  word: "taxta"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "taxte"
+    construct: "taxt"
+  meanings:
+    - id: "m0735"
+      meaning_en: "bench, stool, board for sitting"
+      meaning_he: "ספסל, שרפרף, קרש לישיבה"
+    - id: "m0736"
+      meaning_en: "cutting board"
+      meaning_he: "קרש חיתוך"
+
+- id: "w0165"
+  word: "tayāra"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "tayāre"
+    construct: "tayār"
+  meanings:
+    - id: "m0626"
+      meaning_en: "airplane, plane"
+      meaning_he: "מטוס"
+
+- id: "w0041"
+  word: "tēma"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "tēme"
+    construct: "tēm"
+  meanings:
+    - id: "m0492"
+      meaning_en: "taste, flavor"
+      meaning_he: "טעם"
+
+- id: "w0014"
+  word: "tes"
+  pos: "adjective"
+  meanings:
+    - id: "m0463"
+      meaning_en: "quick, fast"
+      meaning_he: "מהיר"
+    - id: "m0464"
+      pos: "adverb"
+      meaning_en: "quickly, fast"
+      meaning_he: "מהר"
+
+- id: "w0261"
+  word: "təltə́mmal"
+  pos: "adverb"
+  meanings:
+    - id: "m0723"
+      meaning_en: "the day before yesterday"
+      meaning_he: "שלשום"
+
+- id: "w0417"
+  word: "təmma"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "təmme"
+    construct: "təmm"
+  meanings:
+    - id: "m0887"
+      meaning_en: "taste, flavor"
+      meaning_he: "טעם"
+
+- id: "w0246"
+  word: "tə́mmal"
+  pos: "adverb"
+  meanings:
+    - id: "m0708"
+      meaning_en: "yesterday"
+      meaning_he: "אתמול"
+
+- id: "w0381"
+  word: "tə́xya"
+  pos: "adverb"
+  meanings:
+    - id: "m0850"
+      meaning_en: "down"
+      meaning_he: "למטה"
+
+- id: "w0080"
+  word: "tka"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    construct: "tk"
+  meanings:
+    - id: "m0533"
+      meaning_en: "place"
+      meaning_he: "מקום"
+
+- id: "w0297"
+  word: "tmanya"
+  pos: "numeral"
+  meanings:
+    - id: "m0761"
+      meaning_en: "eight (8)"
+      meaning_he: "שמונה"
+  derived:
+    - lishan_didan: "tmanyi"
+      pos: "numeral"
+      meanings:
+        - meaning_en: "eighty (80)"
+          meaning_he: "שמונים"
+
+- id: "w0170"
+  word: "to"
+  pos: "adjective"
+  meanings:
+    - id: "m0631"
+      meaning_en: "good"
+      meaning_he: "טוב"
+  idioms:
+    - lishan_didan: "biš to"
+      meanings:
+        - meaning_en: "better"
+          meaning_he: "יותר טוב"
+
+- id: "w0278"
+  word: "torba"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "torbe"
+    construct: "torb"
+  meanings:
+    - id: "m0742"
+      meaning_en: "bag, plastic bag"
+      meaning_he: "שקית"
+
+- id: "w0028"
+  word: "tōsi"
+  pos: "noun"
+  gender: "feminine"
+  countability: "mass"
+  meanings:
+    - id: "m0478"
+      meaning_en: "dust"
+      meaning_he: "אבק"
+
+- id: "w0291"
+  word: "tre"
+  pos: "numeral"
+  meanings:
+    - id: "m0755"
+      meaning_en: "two (2)"
+      meaning_he: "שתיים"
+
+- id: "w0348"
+  word: "trombel"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "trombele"
+    construct: "trombel"
+  meanings:
+    - id: "m0814"
+      meaning_en: "bus"
+      meaning_he: "אוטובוס"
+
+- id: "w0255"
+  word: "trúšeb"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    construct: "trúšeb"
+  meanings:
+    - id: "m0717"
+      meaning_en: "Monday"
+      meaning_he: "יום שני"
+
+- id: "w0413"
+  word: "tūma"
+  pos: "noun"
+  gender: "masculine"
+  countability: "mass"
+  forms:
+    construct: "tūm"
+  meanings:
+    - id: "m0883"
+      meaning_en: "garlic"
+      meaning_he: "שום"
+
+- id: "w0342"
+  word: "tūra"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "tūre"
+    construct: "tūr"
+  meanings:
+    - id: "m0807"
+      meaning_en: "mountain"
+      meaning_he: "הר"
+
+- id: "w0446"
+  word: "wa"
+  pos: "conjunction"
+  forms:
+    prefix: "w"
+  meanings:
+    - id: "m0936"
+      meaning_en: "and"
+      meaning_he: "ו-"
+
+- id: "w0180"
+  word: "wāda"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "wāde"
+    construct: "wād"
+  meanings:
+    - id: "m0641"
+      meaning_en: "time"
+      meaning_he: "זמן"
+
+- id: "w0051"
+  word: "wərta"
+  pos: "noun"
+  gender: "feminine"
+  root: "r0224"
+  pattern: "CəCCa"
+  forms:
+    plural: "wərte"
+    construct: "wərt"
+  meanings:
+    - id: "m0503"
+      meaning_en: "fart"
+      meaning_he: "פלוץ"
+
+- id: "w0386"
+  word: "wərxa"
+  pos: "noun"
+  gender: "feminine"
+  root: "r0225"
+  forms:
+    plural: "wərxe"
+    construct: "wərx"
+  meanings:
+    - id: "m0855"
+      meaning_en: "way, road, path"
+      meaning_he: "דרך"
+  idioms:
+    - lishan_didan: "reš-wərxət sultāna"
+      meanings:
+        - meaning_en: "on the king's highway"
+          meaning_he: "על דרך המלך"
+
+- id: "w0290"
+  word: "xa"
+  pos: "numeral"
+  meanings:
+    - id: "m0754"
+      meaning_en: "one (1)"
+      meaning_he: "אחד"
+
+- id: "w0368"
+  word: "xabra"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "xabre"
+    construct: "xabr"
+  meanings:
+    - id: "m0835"
+      meaning_en: "sentence, phrase, word, matter"
+      meaning_he: "משפט, ביטוי, מילה"
+
+- id: "w0237"
+  word: "xalunta"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "xalunye"
+    construct: "xalunt"
+  meanings:
+    - id: "m0699"
+      meaning_en: "sister"
+      meaning_he: "אחות"
+
+- id: "w0205"
+  word: "xamnoša"
+  pos: "adverb"
+  from: "xa əm-nōša"
+  forms:
+    construct: "xamnoš"
+  meanings:
+    - id: "m0667"
+      meaning_en: "alone, by oneself"
+      meaning_he: "לבד"
+
+- id: "w0209"
+  word: "xamra"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "xamre"
+    construct: "xamr"
+  meanings:
+    - id: "m0671"
+      meaning_en: "wine"
+      meaning_he: "יין"
+
+- id: "w0294"
+  word: "xamša"
+  pos: "numeral"
+  meanings:
+    - id: "m0758"
+      meaning_en: "five (5)"
+      meaning_he: "חמש"
+  derived:
+    - lishan_didan: "xamši"
+      pos: "numeral"
+      meanings:
+        - meaning_en: "fifty (50)"
+          meaning_he: "חמישים"
+
+- id: "w0258"
+  word: "xamšúšeb"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    construct: "xamšúšeb"
+  meanings:
+    - id: "m0720"
+      meaning_en: "Thursday"
+      meaning_he: "יום חמישי"
+
+- id: "w0412"
+  word: "xamūṣa"
+  pos: "adjective"
+  root: "x-m-ṣ"
+  pattern: "CaCūCa"
+  forms:
+    feminine_singular: "xamuṣta"
+    plural: "xamūṣe"
+  meanings:
+    - id: "m0882"
+      meaning_en: "sour"
+      meaning_he: "חמוץ"
+
+- id: "w0345"
+  word: "xánči"
+  pos: "adverb"
+  meanings:
+    - id: "m0810"
+      meaning_en: "a little, a bit"
+      meaning_he: "קצת, מעט"
+  idioms:
+    - lishan_didan: "xanči xet"
+      meanings:
+        - meaning_en: "in a little while, soon"
+          meaning_he: "עוד מעט"
+
+- id: "w0086"
+  word: "xānəm"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "xanme"
+    construct: "xanm"
+  meanings:
+    - id: "m0539"
+      meaning_en: "lady, Mrs."
+      meaning_he: "גברת"
+
+- id: "w0226"
+  word: "xawli"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "xawlye"
+    construct: "xawli"
+  meanings:
+    - id: "m0688"
+      meaning_en: "towel"
+      meaning_he: "מגבת"
+
+- id: "w0206"
+  word: "xaxet"
+  pos: "adjective"
+  from: "xa xet"
+  meanings:
+    - id: "m0668"
+      meaning_en: "different"
+      meaning_he: "שונה, אחר"
+
+- id: "w0225"
+  word: "xāye"
+  pos: "noun"
+  number: "plurale_tantum"
+  root: "r0246"
+  forms:
+    construct: "xāy"
+  meanings:
+    - id: "m0687"
+      meaning_en: "life"
+      meaning_he: "חיים"
+
+- id: "w0007"
+  word: "xēla"
   pos: "preposition"
   forms:
     construct: "xēl"
   meanings:
-    - meaning_en: "below, under"
+    - id: "m0456"
+      meaning_en: "below, under"
       meaning_he: "מתחת, למטה"
 
-- word: "xoš"
-  pos: "adjective"
+- id: "w0208"
+  word: "xet"
+  pos: "adverb"
   meanings:
-    - meaning_en: "fun, enjoyable, pleasant"
-      meaning_he: "כיף, מהנה"
+    - id: "m0670"
+      meaning_en: "more"
+      meaning_he: "עוד"
 
-- word: "xōša"
+- id: "w0040"
+  word: "xədya"
   pos: "noun"
   gender: "masculine"
   forms:
+    plural: "xədye"
+    construct: "xədy"
+  meanings:
+    - id: "m0491"
+      meaning_en: "breast"
+      meaning_he: "שד"
+
+- id: "w0329"
+  word: "xəlya"
+  pos: "adjective"
+  root: "r0233"
+  pattern: "CCīCa"
+  forms:
+    feminine_singular: "xlīta"
+    plural: "xəlye"
+  meanings:
+    - id: "m0793"
+      meaning_en: "sweet"
+      meaning_he: "מתוק"
+
+- id: "w0057"
+  word: "xərxra"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "xərxre"
+    construct: "xərxr"
+  meanings:
+    - id: "m0509"
+      meaning_en: "Adam's apple, windpipe"
+      meaning_he: "גרוגרת"
+
+- id: "w0190"
+  word: "xəška"
+  pos: "noun"
+  gender: "masculine"
+  countability: "mass"
+  forms:
+    construct: "xəšk"
+  meanings:
+    - id: "m0652"
+      meaning_en: "darkness"
+      meaning_he: "חושך"
+
+- id: "w0027"
+  word: "xiz"
+  pos: "noun"
+  gender: "feminine"
+  countability: "mass"
+  forms:
+    construct: "xiz"
+  meanings:
+    - id: "m0477"
+      meaning_en: "gravel"
+      meaning_he: "חצץ"
+
+- id: "w0151"
+  word: "xlīma"
+  pos: "adjective"
+  root: "I r0230"
+  pattern: "CCīCa"
+  forms:
+    feminine_singular: "xləmta"
+    plural: "xlīme"
+  meanings:
+    - id: "m0610"
+      meaning_en: "embarrassed"
+      meaning_he: "נבוך"
+
+- id: "w0087"
+  word: "xmāra"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    feminine_singular: "xmarta"
+    plural: "xmāre"
+    construct: "xmār"
+  meanings:
+    - id: "m0540"
+      meaning_en: "donkey"
+      meaning_he: "חמור"
+
+- id: "w0035"
+  word: "xmāta"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "xmāye"
+    construct: "xmāt"
+  meanings:
+    - id: "m0485"
+      meaning_en: "needle"
+      meaning_he: "מחט"
+
+- id: "w0443"
+  word: "xmīre"
+  pos: "noun"
+  number: "plurale_tantum"
+  root: "r0272"
+  forms:
+    construct: "xmīr"
+  meanings:
+    - id: "m0922"
+      meaning_en: "yeast"
+      meaning_he: "שמרים"
+
+- id: "w0093"
+  word: "xmurta"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "xmurye"
+    construct: "xmury"
+  meanings:
+    - id: "m0546"
+      meaning_en: "bead"
+      meaning_he: "חרוז"
+
+- id: "w0034"
+  word: "xōla"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "xōle"
+    construct: "xōl"
+  meanings:
+    - id: "m0484"
+      meaning_en: "rope"
+      meaning_he: "חבל"
+
+- id: "w0008"
+  word: "xoš"
+  pos: "adjective"
+  invariable: true
+  meanings:
+    - id: "m0457"
+      meaning_en: "pleasant"
+      meaning_he: "נעים"
+    - id: "m0943"
+      meaning_en: "well, healthy"
+      meaning_he: "מרגיש טוב, בריא"
+    - id: "m0944"
+      meaning_en: "proper, well"
+      meaning_he: "כהלכה, טוב"
+
+- id: "w0009"
+  word: "xōša"
+  pos: "noun"
+  gender: "masculine"
+  countability: "mass"
+  forms:
     construct: "xōš"
   meanings:
-    - meaning_en: "fun, enjoyment, pleasure"
-      meaning_he: "כיף, הנאה"
+    - id: "m0458"
+      meaning_en: "feeling, enjoyment"
+      meaning_he: "תחושה, הנאה"
   idioms:
     - lishan_didan: "xōša_k-POSS_i ∅dy_k"
       meanings:
@@ -166,1540 +4703,269 @@
           meaning_en: "to make want, to bring back appetite"
           meaning_he: "להחזיר תיאבון, לגרום לרצות"
 
-- word: "bohar"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "bohare"
-    construct: "bohar"
-  meanings:
-    - meaning_en: "Spring"
-      meaning_he: "אביב"
-
-- word: "naxoš"
-  pos: "adjective"
-  meanings:
-    - meaning_en: "unfun, unenjoyable, unpleasant"
-      meaning_he: "לא כיף, לא מהנה"
-
-- word: "kōda"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "kōd"
-    plural: "kōde"
-  meanings:
-    - meaning_en: "liver"
-      meaning_he: "כבד"
-
-- word: "lāra"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "lār"
-    plural: "lāre"
-  meanings:
-    - meaning_en: "lung"
-      meaning_he: "ריאה"
-
-- word: "tes"
-  pos: "adjective"
-  meanings:
-    - meaning_en: "quick, fast"
-      meaning_he: "מהיר"
-    - pos: "adverb"
-      meaning_en: "quickly, fast"
-      meaning_he: "מהר"
-
-- word: "parda"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "parde"
-    construct: "pard"
-  meanings:
-    - meaning_en: "curtain"
-      meaning_he: "וילון"
-
-- word: "šōba"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "šōb"
-    plural: "šōbe"
-  meanings:
-    - meaning_en: "cough"
-      meaning_he: "שיעול"
-  idioms:
-    - lishan_didan: "šōba ∅wd"
-      meanings:
-        - transitivity: "intransitive"
-          telicity: "atelic"
-          meaning_en: "to cough"
-          meaning_he: "להשתעל"
-
-- word: "anti"
-  pos: "preposition"
-  meanings:
-    - meaning_en: "until, up to"
-      meaning_he: "עד"
-
-- word: "géna"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "again"
-      meaning_he: "שוב"
-
-- word: "biš"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "more (comparative marker)"
-      meaning_he: "יותר, עוד יותר"
-
-- word: "qam"
-  pos: "preposition"
-  forms:
-    construct: "qām"
-  meanings:
-    - meaning_en: "in front of, opposite, facing"
-      meaning_he: "מול"
-
-- word: "šəmāla"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "šəmāle"
-    construct: "šəmāl"
-  meanings:
-    - meaning_en: "candle"
-      meaning_he: "נר"
-
-- word: "lēfa"
+- id: "w0254"
+  word: "xošaba"
   pos: "noun"
   gender: "masculine"
   forms:
-    construct: "lēf"
-    plural: "lēfe"
+    construct: "xošab"
   meanings:
-    - meaning_en: "duvet"
-      meaning_he: "שמיכת פוך"
+    - id: "m0716"
+      meaning_en: "Sunday"
+      meaning_he: "יום ראשון"
 
-- word: "lóka"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "there"
-      meaning_he: "שם"
-
-- word: "láxa"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "here"
-      meaning_he: "פה"
-
-- word: "kaxta"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "kaxt"
-    plural: "kaxte"
-  meanings:
-    - meaning_en: "paper"
-      meaning_he: "נייר"
-
-- word: "panjara"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "panjar"
-    plural: "panjare"
-  meanings:
-    - meaning_en: "window"
-      meaning_he: "חלון"
-
-- word: "xiz"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "xiz"
-  meanings:
-    - meaning_en: "gravel"
-      meaning_he: "חצץ"
-
-- word: "tōsi"
-  pos: "noun"
-  gender: "feminine"
-  meanings:
-    - meaning_en: "dust"
-      meaning_he: "אבק"
-
-- word: "sabadīla"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "sabadīl"
-    plural: "sabadīle"
-  meanings:
-    - meaning_en: "pillow"
-      meaning_he: "כרית"
-
-- word: "kpāna"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "kpān"
-    plural: "kpāne"
-  meanings:
-    - meaning_en: "shoulder"
-      meaning_he: "כתף"
-
-- word: "talasuk"
-  pos: "adjective"
-  meanings:
-    - meaning_en: "busy, in a hurry, in a rush"
-      meaning_he: "עסוק, ממהר"
-
-- word: "nafas"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "nafas"
-    plural: "nafase"
-  meanings:
-    - meaning_en: "breath"
-      meaning_he: "נשימה"
-
-- word: "əfra"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "əfr"
-  meanings:
-    - meaning_en: "sand"
-      meaning_he: "חול"
-
-- word: "xōla"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "xōl"
-    plural: "xōle"
-  meanings:
-    - meaning_en: "rope"
-      meaning_he: "חבל"
-
-- word: "xmāta"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "xmāt"
-    plural: "xmāye"
-  meanings:
-    - meaning_en: "needle"
-      meaning_he: "מחט"
-
-- word: "čúnki"
-  pos: "conjunction"
-  meanings:
-    - meaning_en: "because"
-      meaning_he: "בגלל, כי"
-
-- word: "qətya"
-  pos: "adjective"
-  root: "I q-t-y"
-  pattern: "CCīCa"
-  forms:
-    plural: "qətye"
-    feminine_singular: "qtīta"
-  meanings:
-    - meaning_en: "cut"
-      meaning_he: "חתוך"
-
-- word: "pantron"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "pantron"
-    plural: "pantrone"
-  meanings:
-    - meaning_en: "European-style baggy trousers"
-      meaning_he: "מכנסיים בסגנון אירופאי מנופחים"
-    - meaning_en: "trousers, pants"
-      meaning_he: "מכנסיים"
-
-- word: "tāra"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "tār"
-    plural: "tāre"
-  meanings:
-    - meaning_en: "door"
-      meaning_he: "דלת"
-
-- word: "xədya"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "xədye"
-    construct: "xədy"
-  meanings:
-    - meaning_en: "breast"
-      meaning_he: "שד"
-
-- word: "tēma"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "tēm"
-    plural: "tēme"
-  meanings:
-    - meaning_en: "taste, flavor"
-      meaning_he: "טעם"
-
-- word: "pəlga"
-  pos: "noun"
-  gender: "masculine"
-  root: "p-l-g"
-  pattern: "CəCCa"
-  forms:
-    construct: "pəlg"
-    plural: "pəlge"
-  meanings:
-    - meaning_en: "half"
-      meaning_he: "חצי"
-    - meaning_en: "middle"
-      meaning_he: "אמצע"
-
-- word: "tāwa"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "tāw"
-    plural: "tāwe"
-  meanings:
-    - meaning_en: "frying pan, skillet"
-      meaning_he: "מחבת"
-
-- word: "ōda"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "ōd"
-    plural: "ōde"
-  meanings:
-    - meaning_en: "room"
-      meaning_he: "חדר"
-
-- word: "mtāxa"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "mtāx"
-    plural: "mtāxe"
-  meanings:
-    - meaning_en: "decorative cushion, throw pillow"
-      meaning_he: "כרית נוי"
-
-- word: "mafraš"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "mafraš"
-    plural: "mafraše"
-  meanings:
-    - meaning_en: "bedsheet"
-      meaning_he: "סדין"
-
-- word: "batanya"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "batany"
-    plural: "batanye"
-  meanings:
-    - meaning_en: "blanket"
-      meaning_he: "שמיכה"
-
-- word: "lōta"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "lōt"
-    plural: "lōte"
-  meanings:
-    - meaning_en: "chewing gum"
-      meaning_he: "מסטיק"
-
-- word: "čarpāya"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "čarpāy"
-    plural: "čarpāye"
-  meanings:
-    - meaning_en: "bed"
-      meaning_he: "מיטה"
-
-- word: "lēša"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "lēš"
-    plural: "lēše"
-  meanings:
-    - meaning_en: "corpse, dead body"
-      meaning_he: "גופה"
-
-- word: "wərta"
-  pos: "noun"
-  gender: "feminine"
-  root: "w-r-t"
-  pattern: "CəCCa"
-  forms:
-    construct: "wərt"
-    plural: "wərte"
-  meanings:
-    - meaning_en: "fart"
-      meaning_he: "פלוץ"
-
-- word: "jurta"
-  pos: "noun"
-  gender: "feminine"
-  root: "j-y-r"
-  pattern: "CuCCta"
-  forms:
-    plural: "jōre"
-    construct: "jurt"
-  meanings:
-    - meaning_en: "urine, pee"
-      meaning_he: "פיפי, שתן"
-
-- word: "kčulta"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "kčult"
-    plural: "kčulye"
-  meanings:
-    - meaning_en: "kidney"
-      meaning_he: "כליה"
-
-- word: "dbənta"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "dbənt"
-    plural: "dbənye"
-  meanings:
-    - meaning_en: "heel"
-      meaning_he: "עקב"
-
-- word: "rōqa"
-  pos: "noun"
-  gender: "masculine"
-  root: "r-y-q"
-  pattern: "CoCa"
-  forms:
-    construct: "rōq"
-  meanings:
-    - meaning_en: "saliva, spit"
-      meaning_he: "רוק"
-
-- word: "jāga"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "jāg"
-    plural: "jāge"
-  meanings:
-    - meaning_en: "ankle"
-      meaning_he: "קרסול"
-
-- word: "xərxra"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "xərxr"
-    plural: "xərxre"
-  meanings:
-    - meaning_en: "Adam's apple, windpipe"
-      meaning_he: "גרוגרת"
-
-- word: "spəlta"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "spəlye"
-    construct: "spəlt"
-  meanings:
-    - meaning_en: "lip"
-      meaning_he: "שפה"
-
-- word: "muxta"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "muxt"
-  meanings:
-    - meaning_en: "snot, nasal mucus"
-      meaning_he: "נזלת"
-
-- word: "jūja"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "jūj"
-    plural: "jūje"
-  meanings:
-    - meaning_en: "chick, fledgling"
-      meaning_he: "גוזל"
-
-- word: "ajib"
-  pos: "adjective"
-  meanings:
-    - meaning_en: "strange, odd, puzzling"
-      meaning_he: "תמוה"
-
-- word: "ṣurta"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "ṣurt"
-    plural: "ṣurte"
-  meanings:
-    - meaning_en: "facial expression"
-      meaning_he: "הבעת פנים"
-
-- word: "julla"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "jull"
-    plural: "julle"
-  meanings:
-    - meaning_en: "garment, piece of clothing"
-      meaning_he: "בגד"
-  derived:
-    - lishan_didan: "julle"
-      pos: "noun"
-      number: "plural"
-      meanings:
-        - meaning_en: "laundry"
-          meaning_he: "כביסה"
-
-- word: "qayči"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "qayči"
-  meanings:
-    - meaning_en: "scissors"
-      meaning_he: "מספריים"
-
-- word: "korpi"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "korpi"
-  meanings:
-    - meaning_en: "bridge"
-      meaning_he: "גשר"
-
-- word: "knəšta"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "knəšt"
-    plural: "knəšye"
-  meanings:
-    - meaning_en: "synagogue"
-      meaning_he: "בית כנסת"
-
-- word: "dukāna"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "dukān"
-    plural: "dukāne"
-  meanings:
-    - meaning_en: "shop, store"
-      meaning_he: "חנות"
-
-- word: "māsita"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "māsye"
-    construct: "māsy"
-  meanings:
-    - meaning_en: "fish"
-      meaning_he: "דג"
-
-- word: "qanušta"
-  pos: "noun"
-  gender: "feminine"
-  root: "q-n-š"
-  pattern: "CaCuCta"
-  forms:
-    construct: "qanušt"
-    plural: "qanušye"
-  meanings:
-    - meaning_en: "broom"
-      meaning_he: "מטאטא"
-
-- word: "kūča"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "kūč"
-    plural: "kūče"
-  meanings:
-    - meaning_en: "street"
-      meaning_he: "רחוב"
-
-- word: "syāma"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "syām"
-    plural: "syāme"
-  meanings:
-    - meaning_en: "shoe"
-      meaning_he: "נעל"
-
-- word: "qəfla"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "qəfl"
-    plural: "qəfle"
-  meanings:
-    - meaning_en: "lock"
-      meaning_he: "מנעול"
-
-- word: "mewāna"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "mewāne"
-    feminine_singular: "mewanta"
-    construct: "mewān"
-  meanings:
-    - meaning_en: "guest"
-      meaning_he: "אורח"
-
-- word: "qazya"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "qazye"
-    construct: "qazy"
-  meanings:
-    - meaning_en: "trouble, misfortune"
-      meaning_he: "צרה"
-
-- word: "baroxa"
-  pos: "noun"
-  gender: "masculine"
-  root: "b-r-x"
-  pattern: "CaCoCa"
-  forms:
-    feminine_singular: "baruxta"
-    plural: "baroxe"
-    construct: "barox"
-  meanings:
-    - meaning_en: "friend"
-      meaning_he: "חבר"
-
-- word: "čōča"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "čōč"
-    plural: "čōče"
-  meanings:
-    - meaning_en: "cookie, biscuit"
-      meaning_he: "עוגייה"
-    - meaning_en: "pastry"
-      meaning_he: "מאפה"
-
-- word: "qēqa"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "qēq"
-    plural: "qēqe"
-  meanings:
-    - meaning_en: "cake"
-      meaning_he: "עוגה"
-
-- word: "kāka"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "kāk"
-    plural: "kāke"
-  meanings:
-    - meaning_en: "tooth"
-      meaning_he: "שן"
-
-- word: "emi"
-  pos: "pronoun"
-  meanings:
-    - meaning_en: "which"
-      meaning_he: "איזה"
-
-- word: "tka"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "tk"
-  meanings:
-    - meaning_en: "place"
-      meaning_he: "מקום"
-
-- word: "rasta"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "right, to the right"
-      meaning_he: "ימינה"
-
-- word: "čōpa"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "left, to the left"
-      meaning_he: "שמאלה"
-
-- word: "qáma"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "forward, ahead"
-      meaning_he: "קדימה"
-
-- word: "bára"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "backward, back"
-      meaning_he: "אחורה"
-
-- word: "pahalawan"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "pahlawan"
-    plural: "pahlawane"
-  meanings:
-    - meaning_en: "hero"
-      meaning_he: "גיבור"
-
-- word: "xānəm"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "xanm"
-    plural: "xanme"
-  meanings:
-    - meaning_en: "lady, Mrs."
-      meaning_he: "גברת"
-
-- word: "xmāra"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "xmār"
-    plural: "xmāre"
-    feminine_singular: "xmarta"
-  meanings:
-    - meaning_en: "donkey"
-      meaning_he: "חמור"
-
-- word: "jwan"
-  pos: "adjective"
-  forms:
-    feminine_singular: "jwanta"
-  meanings:
-    - meaning_en: "handsome, beautiful"
-      meaning_he: "נאה, יפה"
-
-- word: "qātəx"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "qatx"
-    plural: "qatxe"
-  meanings:
-    - meaning_en: "pot cheese"
-      meaning_he: "גבינה רכה"
-
-- word: "hadīqa"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "hadīqe"
-    construct: "hadīq"
-  meanings:
-    - meaning_en: "playground"
-      meaning_he: "גינת משחקים"
-
-- word: "hayat"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "hayat"
-    plural: "hayte"
-  meanings:
-    - meaning_en: "courtyard"
-      meaning_he: "חצר"
-
-- word: "xurma"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "xurm"
-    plural: "xurme"
-  meanings:
-    - meaning_en: "date"
-      meaning_he: "תמר"
-
-- word: "xmurta"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "xmury"
-    plural: "xmurye"
-  meanings:
-    - meaning_en: "bead"
-      meaning_he: "חרוז"
-
-- word: "saxtči"
-  pos: "adjective"
-  meanings:
-    - meaning_en: "swindler, cheater, fraud, liar"
-      meaning_he: "נוכל, רמאי, שקרן"
-
-- word: "qaymax"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "qaymax"
-    plural: "qaymaxe"
-  meanings:
-    - meaning_en: "clotted cream, kaymak"
-      meaning_he: "שמנת מוקרמת, קיימק"
-
-- word: "dehwa"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "dehw"
-  meanings:
-    - meaning_en: "gold"
-      meaning_he: "זהב"
-
-- word: "klēlta"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "klēly"
-    plural: "kəlle"
-  meanings:
-    - meaning_en: "hen, chicken"
-      meaning_he: "תרנגולת, עוף"
-
-- word: "bálki"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "maybe, perhaps"
-      meaning_he: "אולי"
-
-- word: "čópi"
-  pos: "noun"
-  gender: "masculine"
-  meanings:
-    - meaning_en: "chopi (traditional circle dance)"
-      meaning_he: "צ'ופי (ריקוד מעגל מסורתי)"
-
-- word: "geb"
-  pos: "preposition"
-  forms:
-    construct: "gēb"
-  meanings:
-    - meaning_en: "at, by, with (someone)"
-      meaning_he: "אצל"
-
-- word: "dasta"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "dast"
-    plural: "daste"
-  meanings:
-    - meaning_en: "group, bunch, team"
-      meaning_he: "קבוצה"
-
-- word: "sahna"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "sahne"
-    construct: "sahn"
-  meanings:
-    - meaning_en: "plate"
-      meaning_he: "צלחת"
-
-- word: "kara"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "kar"
-  meanings:
-    - meaning_en: "butter"
-      meaning_he: "חמאה"
-
-- word: "ṣalme"
-  pos: "noun"
-  number: "plural"
-  forms:
-    construct: "ṣalm"
-  meanings:
-    - meaning_en: "face"
-      meaning_he: "פנים"
-
-- word: "zaqra"
-  pos: "noun"
-  gender: "masculine"
-  root: "z-q-r (i)"
-  pattern: "CaCCa"
-  forms:
-    plural: "zaqre"
-    construct: "zaqr"
-  meanings:
-    - meaning_en: "spider"
-      meaning_he: "עכביש"
-
-- word: "pīṣa"
-  pos: "adjective"
-  root: "I p-y-ṣ"
-  pattern: "CCīCa"
-  forms:
-    plural: "pīṣe"
-    feminine_singular: "pəṣta"
-  meanings:
-    - meaning_en: "leper"
-      meaning_he: "מצורע"
-
-- word: "qutra"
-  pos: "noun"
-  gender: "masculine"
-  root: "q-t-r"
-  pattern: "CuCCa"
-  forms:
-    plural: "qutre"
-    construct: "qutr"
-  meanings:
-    - meaning_en: "knot (in a string or rope)"
-      meaning_he: "קשר (בחוט או בחבל)"
-
-- word: "kotra"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "kotre"
-    construct: "kotr"
-  meanings:
-    - meaning_en: "pigeon, dove"
-      meaning_he: "יונה"
-
-- word: "rāzi"
-  pos: "adjective"
-  meanings:
-    - meaning_en: "satisfied, pleased"
-      meaning_he: "מרוצה, שבע רצון"
-  idioms:
-    - lishan_didan: "rāzi xdr"
-      meanings:
-        - transitivity: "intransitive"
-          telicity: "telic"
-          meaning_en: "to get satisfied"
-          meaning_he: "להתרצות, להיות שבע רצון"
-
-- word: "hāzər"
-  pos: "adjective"
-  meanings:
-    - meaning_en: "ready, prepared"
-      meaning_he: "מוכן"
-
-- word: "qaṣāba"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "qaṣābe"
-    construct: "qaṣāb"
-    feminine_singular: "qaṣabta"
-  meanings:
-    - meaning_en: "butcher"
-      meaning_he: "קצב"
-
-- word: "pōxa"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "pōxe"
-    construct: "pōx"
-  meanings:
-    - meaning_en: "wind"
-      meaning_he: "רוח"
-
-- word: "talīla"
-  pos: "adjective"
-  root: "t-l-l"
-  pattern: "CaCīCa"
-  forms:
-    plural: "talīle"
-    feminine_singular: "taləlta"
-  meanings:
-    - meaning_en: "wet"
-      meaning_he: "רטוב"
-
-- word: "ptīxa"
-  pos: "adjective"
-  root: "I p-t-x"
-  pattern: "CCīCa"
-  forms:
-    feminine_singular: "ptəxta"
-    plural: "ptīxe"
-  meanings:
-    - meaning_en: "wide"
-      meaning_he: "רחב"
-    - meaning_en: "broad"
-      meaning_he: "רחב"
-
-- word: "kwārča"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "kwārče"
-    construct: "kwārč"
-  meanings:
-    - meaning_en: "mushroom"
-      meaning_he: "פטרייה"
-
-- word: "čorake"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "čorak"
-  meanings:
-    - meaning_en: "story, tale"
-      meaning_he: "סיפור"
-
-- word: "arya"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "ary"
-    plural: "arye"
-  meanings:
-    - meaning_en: "lion"
-      meaning_he: "אריה"
-
-- word: "žāži"
-  pos: "noun"
-  gender: "masculine"
-  meanings:
-    - meaning_en: "herbed cheese dish (cheese with dill and garlic or onion)"
-      meaning_he: "מאכל גבינה עם שמיר ושום או בצל"
-
-- word: "čangal"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "čangal"
-    plural: "čangale"
-  meanings:
-    - meaning_en: "fork"
-      meaning_he: "מזלג"
-
-- word: "áṣər"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "aṣr"
-    plural: "aṣre"
-  meanings:
-    - meaning_en: "evening"
-      meaning_he: "ערב"
-
-- word: "žang"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "žang"
-  meanings:
-    - meaning_en: "rust"
-      meaning_he: "חלודה"
-
-- word: "qalīla"
-  pos: "adjective"
-  root: "q-l-l"
-  pattern: "CaCīCa"
-  forms:
-    plural: "qalīle"
-    feminine_singular: "qaləlta"
-  meanings:
-    - meaning_en: "light"
-      meaning_he: "קל"
-    - meaning_en: "easy"
-      meaning_he: "קל"
-
-- word: "qəwya"
-  pos: "adjective"
-  root: "I q-w-y"
-  pattern: "CCīCa"
-  forms:
-    plural: "qəwye"
-    feminine_singular: "qwīta"
-  meanings:
-    - meaning_en: "heavy"
-      meaning_he: "כבד"
-
-- word: "məšxa"
-  pos: "noun"
-  gender: "masculine"
-  root: "m-š-x (i)"
-  pattern: "CəCCa"
-  forms:
-    construct: "məšx"
-    plural: "məšxe"
-  meanings:
-    - meaning_en: "oil"
-      meaning_he: "שמן"
-  idioms:
-    - lishan_didan: "məšxa mrw"
-      meanings:
-        - transitivity: "intransitive"
-          telicity: "atelic"
-          meaning_en: "to stir up trouble, to instigate conflict (lit. to mix oil)"
-          meaning_he: "לסכסך, לחרחר ריב (מילולית: לערבב שמן)"
-
-- word: "portqal"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "portqal"
-    plural: "portqale"
-  meanings:
-    - meaning_en: "orange (fruit)"
-      meaning_he: "תפוז"
-    - pos: "adjective"
-      meaning_en: "orange (color)"
-      meaning_he: "כתום"
-
-- word: "sərr"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "sərr"
-    plural: "sərre"
-  meanings:
-    - meaning_en: "secret"
-      meaning_he: "סוד"
-
-- word: "šūqa"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "šūq"
-    plural: "šūqe"
-  meanings:
-    - meaning_en: "market"
-      meaning_he: "שוק"
-
-- word: "pōqa"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "pōq"
-    plural: "pōqe"
-  meanings:
-    - meaning_en: "nose"
-      meaning_he: "אף"
-
-- word: "halfa"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "half"
-    plural: "halfe"
-  meanings:
-    - meaning_en: "letter (of the alphabet)"
-      meaning_he: "אות"
-
-- word: "šəmme"
-  pos: "noun"
-  number: "plural"
-  forms:
-    construct: "šəmm"
-  meanings:
-    - meaning_en: "sky, heaven"
-      meaning_he: "שמיים"
-
-- word: "ēwa"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "ēw"
-    plural: "ewanye"
-  meanings:
-    - meaning_en: "cloud"
-      meaning_he: "ענן"
-
-- word: "qūta"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "qūt"
-    plural: "qūte"
-  meanings:
-    - meaning_en: "vulva, female genitalia"
-      meaning_he: "איבר מין נשי"
-
-- word: "kartopita"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "kartopy"
-    plural: "kartopye"
-  meanings:
-    - meaning_en: "potato"
-      meaning_he: "תפוח אדמה"
-
-- word: "ēna"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "ēne"
-    construct: "ēn"
-  meanings:
-    - meaning_en: "eye"
-      meaning_he: "עין"
-  idioms:
-    - lishan_didan: "ēna_k-POSS_i bhr_k"
-      meanings:
-        - transitivity: "intransitive"
-          telicity: "telic"
-          meaning_en: "to get blessed with good news and joy"
-          meaning_he: "להתברך בבשורות טובות ושמחה"
-    - lishan_didan: "ēna-POSS_j bhr_i"
-      meanings:
-        - transitivity: "transitive"
-          meaning_en: "to bless with good news and joy"
-          meaning_he: "לברך בבשורות טובות ושמחה"
-
-- word: "fartxa"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "fartx"
-    plural: "fartxe"
-  meanings:
-    - meaning_en: "snot, nasal mucus"
-      meaning_he: "נזלת"
-
-- word: "pərčqa"
-  pos: "noun"
-  gender: "masculine"
-  root: "Q-I p-rč-q"
-  pattern: "CəCCa"
-  forms:
-    plural: "pərčqe"
-  meanings:
-    - meaning_en: "piece of bread"
-      meaning_he: "חתיכת לחם"
-
-- word: "barwāna"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "barwān"
-    plural: "barwāne"
-  meanings:
-    - meaning_en: "apron, pinafore"
-      meaning_he: "סינר"
-
-- word: "pərčīqa"
-  pos: "adjective"
-  root: "Q-I p-rč-q"
-  pattern: "CCīCa"
-  forms:
-    plural: "pərčīqe"
-    feminine_singular: "pərčəqta"
-  meanings:
-    - meaning_en: "broken into pieces (bread)"
-      meaning_he: "מופרד לחתיכות (לחם)"
-
-- word: "čanga"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "čange"
-    construct: "čang"
-  meanings:
-    - meaning_en: "handful"
-      meaning_he: "חופן"
-
-- word: "xurda"
+- id: "w0139"
+  word: "xurda"
   pos: "noun"
   gender: "masculine"
   forms:
     plural: "xurde"
     construct: "xurd"
   meanings:
-    - meaning_en: "change (money)"
+    - id: "m0595"
+      meaning_en: "change (money)"
       meaning_he: "עודף"
 
-- word: "čay"
+- id: "w0092"
+  word: "xurma"
   pos: "noun"
   gender: "masculine"
   forms:
-    construct: "čāy"
+    plural: "xurme"
+    construct: "xurm"
   meanings:
-    - meaning_en: "tea"
-      meaning_he: "תה"
+    - id: "m0545"
+      meaning_en: "date"
+      meaning_he: "תמר"
 
-- word: "čayxāna"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "čayxāne"
-    construct: "čayxān"
-  meanings:
-    - meaning_en: "teashop, teahouse"
-      meaning_he: "בית תה"
-
-- word: "čayči"
-  pos: "noun"
-  gender: "masculine"
-  meanings:
-    - meaning_en: "tea vendor"
-      meaning_he: "מוכר תה"
-
-- word: "qahwa"
+- id: "w0213"
+  word: "xūya"
   pos: "noun"
   gender: "masculine"
   forms:
-    construct: "qahw"
+    plural: "xūye"
+    construct: "xūy"
   meanings:
-    - meaning_en: "coffee"
-      meaning_he: "קפה"
+    - id: "m0675"
+      meaning_en: "snake"
+      meaning_he: "נחש"
 
-- word: "qahwaxāna"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "qahwaxāne"
-    construct: "qahwaxān"
-  meanings:
-    - meaning_en: "coffee shop, coffeehouse"
-      meaning_he: "בית קפה"
-
-- word: "qahwači"
-  pos: "noun"
-  gender: "masculine"
-  meanings:
-    - meaning_en: "coffee vendor"
-      meaning_he: "מוכר קפה"
-
-- word: "yaqūra"
+- id: "w0245"
+  word: "xwāra"
   pos: "adjective"
-  root: "y-q-r"
+  root: "r0241"
+  forms:
+    feminine_singular: "xwarta"
+    plural: "xwāre"
+  meanings:
+    - id: "m0707"
+      meaning_en: "white"
+      meaning_he: "לבן"
+
+- id: "w0288"
+  word: "xwarayi"
+  pos: "adjective"
+  meanings:
+    - id: "m0752"
+      meaning_en: "gray, grey"
+      meaning_he: "אפור"
+
+- id: "w0377"
+  word: "ya"
+  pos: "conjunction"
+  meanings:
+    - id: "m0845"
+      meaning_en: "or"
+      meaning_he: "או"
+
+- id: "w0449"
+  word: "ya"
+  pos: "pronoun"
+  forms:
+    plural: "yayne"
+    annexed:
+      - "d-ay"
+      - "d-ayne"
+  meanings:
+    - id: "m0941"
+      meaning_en: "this"
+      meaning_he: "זה, זאת"
+
+- id: "w0188"
+  word: "yāla"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    feminine_singular: "yalta"
+    plural: "yāle"
+    construct: "yāl"
+  meanings:
+    - id: "m0649"
+      meaning_en: "child, boy"
+      meaning_he: "ילד"
+
+- id: "w0203"
+  word: "yan"
+  pos: "preposition"
+  forms:
+    suffixed: "yān"
+  meanings:
+    - id: "m0665"
+      meaning_en: "next to, beside"
+      meaning_he: "על יד"
+
+- id: "w0146"
+  word: "yaqūra"
+  pos: "adjective"
+  root: "r0251"
   pattern: "CaCūCa"
   forms:
-    plural: "yaqūre"
     feminine_singular: "yaqurta"
+    plural: "yaqūre"
   meanings:
-    - meaning_en: "heavy"
+    - id: "m0602"
+      meaning_en: "heavy"
       meaning_he: "כבד"
-    - meaning_en: "difficult"
+    - id: "m0603"
+      meaning_en: "difficult"
       meaning_he: "קשה"
-    - meaning_en: "hard"
+    - id: "m0604"
+      meaning_en: "hard"
       meaning_he: "קשה"
 
-- word: "rōla"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "rōl"
-    plural: "rōle"
-    feminine_singular: "rolta"
-  meanings:
-    - meaning_en: "dear, darling (term of endearment)"
-      meaning_he: "יקר, חביב (כינוי חיבה)"
-
-- word: "yarīxa"
+- id: "w0148"
+  word: "yarīxa"
   pos: "adjective"
-  root: "y-r-x"
+  root: "r0256"
   pattern: "CaCīCa"
   forms:
     feminine_singular: "yarəxta"
     plural: "yarīxe"
   meanings:
-    - meaning_en: "long"
+    - id: "m0606"
+      meaning_en: "long"
       meaning_he: "ארוך"
 
-- word: "basīma"
-  pos: "adjective"
-  root: "b-s-m"
-  pattern: "CaCīCa"
-  forms:
-    feminine_singular: "basəmta"
-    plural: "basīme"
-  meanings:
-    - meaning_en: "pleasant, tasty"
-      meaning_he: "נעים, טעים"
-    - meaning_en: "healthy, well"
-      meaning_he: "בריא"
-
-- word: "qənya"
-  pos: "adjective"
-  root: "I q-n-y"
-  pattern: "CCīCa"
-  forms:
-    plural: "qənye"
-    feminine_singular: "qnīta"
-  meanings:
-    - meaning_en: "green"
-      meaning_he: "ירוק"
-
-- word: "xlīma"
-  pos: "adjective"
-  root: "I x-l-m"
-  pattern: "CCīCa"
-  forms:
-    plural: "xlīme"
-    feminine_singular: "xləmta"
-  meanings:
-    - meaning_en: "embarrassed"
-      meaning_he: "נבוך"
-
-- word: "palaštin nəmrod"
-  pos: "expression"
-  meanings:
-    - meaning_en: "rascal, mischievous or silly person"
-      meaning_he: "שובב, שטותי"
-
-- word: "buxča"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "buxče"
-    construct: "baxč"
-  meanings:
-    - meaning_en: "garden"
-      meaning_he: "גינה"
-    - meaning_en: "flowerbed"
-      meaning_he: "ערוגה"
-
-- word: "rūba"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "rūbe"
-    construct: "rūb"
-  meanings:
-    - meaning_en: "quarter"
-      meaning_he: "רבע"
-
-- word: "plīta"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "plīte"
-    feminine_singular: "plətta"
-  meanings:
-    - meaning_en: "taken out"
-      meaning_he: "מוצא"
-    - meaning_en: "sticks out"
-      meaning_he: "יוצא, בולט"
-
-- word: "mənšīla"
-  pos: "adjective"
-  root: "III n-š-l"
-  pattern: "CCīCa"
-  forms:
-    plural: "mənšīle"
-    feminine_singular: "mənšəlta"
-  meanings:
-    - meaning_en: "chilled"
-      meaning_he: "מצונן"
-
-- word: "lasta"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "last"
-    plural: "laste"
-  meanings:
-    - meaning_en: "pleasure, delight, enjoyment"
-      meaning_he: "תענוג"
-
-- word: "jandag"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "jandag"
-    plural: "jandage"
-  meanings:
-    - meaning_en: "body"
-      meaning_he: "גוף"
-
-- word: "rubba"
-  pos: "adjective"
-  root: "r-b-y"
-  pattern: "CuCCa"
-  forms:
-    plural: "rubbe"
-    feminine_singular: "rubta"
-  meanings:
-    - meaning_en: "great, large (in number or quantity)"
-      meaning_he: "רב, גדול (גודל מספרי)"
-
-- word: "ruppa"
-  pos: "adjective"
-  root: "r-b-y"
-  pattern: "CuCCa"
-  forms:
-    plural: "ruppe"
-    feminine_singular: "rupta"
-  meanings:
-    - meaning_en: "big, large (in physical size)"
-      meaning_he: "גדול (גודל פיזי)"
-
-- word: "ruwwa"
-  pos: "adjective"
-  root: "r-w-y"
-  pattern: "CuCCa"
-  forms:
-    plural: "ruwwe"
-    feminine_singular: "ruwta"
-  meanings:
-    - meaning_en: "adult, mature, grown-up"
-      meaning_he: "בוגר"
-
-- word: "roštahin"
-  pos: "noun"
-  number: "plural"
-  forms:
-    construct: "roštahin"
-    plural: "roštahin"
-  meanings:
-    - meaning_en: "noodles"
-      meaning_he: "אטריות"
-
-- word: "zóda"
+- id: "w0369"
+  word: "yawaš"
   pos: "adverb"
   meanings:
-    - meaning_en: "more"
+    - id: "m0836"
+      meaning_en: "slowly"
+      meaning_he: "לאט"
+
+- id: "w0339"
+  word: "yax"
+  pos: "noun"
+  gender: "masculine"
+  countability: "mass"
+  forms:
+    construct: "yax"
+  meanings:
+    - id: "m0804"
+      meaning_en: "ice"
+      meaning_he: "קרח"
+
+- id: "w0340"
+  word: "yaxčal"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "yaxčale"
+    construct: "yaxčal"
+  meanings:
+    - id: "m0805"
+      meaning_en: "refrigerator, fridge"
+      meaning_he: "מקרר"
+
+- id: "w0419"
+  word: "yōma"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "yōme"
+    construct: "yōm"
+  meanings:
+    - id: "m0892"
+      meaning_en: "day"
+      meaning_he: "יום"
+
+- id: "w0176"
+  word: "zāda"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "zāde"
+    construct: "zād"
+  meanings:
+    - id: "m0637"
+      meaning_en: "time, instance, occasion"
+      meaning_he: "פעם"
+
+- id: "w0250"
+  word: "zang"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "zange"
+    construct: "zang"
+  meanings:
+    - id: "m0712"
+      meaning_en: "tunnel"
+      meaning_he: "מנהרה"
+
+- id: "w0105"
+  word: "zaqra"
+  pos: "noun"
+  gender: "masculine"
+  root: "r0263"
+  pattern: "CaCCa"
+  forms:
+    plural: "zaqre"
+    construct: "zaqr"
+  meanings:
+    - id: "m0558"
+      meaning_en: "spider"
+      meaning_he: "עכביש"
+
+- id: "w0280"
+  word: "zarde"
+  pos: "adjective"
+  meanings:
+    - id: "m0744"
+      meaning_en: "yellow"
+      meaning_he: "צהוב"
+
+- id: "w0397"
+  word: "zbun"
+  pos: "noun"
+  gender: "masculine"
+  forms:
+    plural: "zbune"
+    construct: "zbun"
+  meanings:
+    - id: "m0867"
+      meaning_en: "slip, petticoat"
+      meaning_he: "תחתונית, קומבניזון"
+
+- id: "w0172"
+  word: "zlobita"
+  pos: "noun"
+  gender: "feminine"
+  forms:
+    plural: "zlōbye"
+    construct: "zlōby"
+  meanings:
+    - id: "m0633"
+      meaning_en: "fritter"
+      meaning_he: "לביבה"
+
+- id: "w0163"
+  word: "zóda"
+  pos: "adverb"
+  meanings:
+    - id: "m0624"
+      meaning_en: "more"
       meaning_he: "יותר"
   idioms:
     - lishan_didan: "biš zóda"
@@ -1707,2238 +4973,38 @@
         - meaning_en: "even more"
           meaning_he: "עוד יותר"
 
-- word: "baṣor"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "less"
-      meaning_he: "פחות"
-
-- word: "tayāra"
+- id: "w0337"
+  word: "zor"
   pos: "noun"
   gender: "feminine"
   forms:
-    construct: "tayār"
-    plural: "tayāre"
-  meanings:
-    - meaning_en: "airplane, plane"
-      meaning_he: "מטוס"
-
-- word: "talpāna"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "talpān"
-    plural: "talpāne"
-  meanings:
-    - meaning_en: "telephone, phone"
-      meaning_he: "טלפון"
-
-- word: "gāre"
-  pos: "noun"
-  number: "plural"
-  forms:
-    construct: "gār"
-  meanings:
-    - meaning_en: "roof"
-      meaning_he: "גג"
-
-- word: "qrāwa"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "qrāw"
-    plural: "qrāwe"
-  meanings:
-    - meaning_en: "war, fight"
-      meaning_he: "מלחמה, קרב"
-
-- word: "parqa"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "parq"
-    plural: "parqe"
-  meanings:
-    - meaning_en: "bread crumbs"
-      meaning_he: "פירורי לחם"
-
-- word: "to"
-  pos: "adjective"
-  meanings:
-    - meaning_en: "good"
-      meaning_he: "טוב"
-  idioms:
-    - lishan_didan: "biš to"
-      meanings:
-        - meaning_en: "better"
-          meaning_he: "יותר טוב"
-
-- word: "áxči"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "how much (when the quantity is big)"
-      meaning_he: "כמה (על כמות גדולה)"
-
-- word: "zlobita"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "zlōby"
-    plural: "zlōbye"
-  meanings:
-    - meaning_en: "fritter"
-      meaning_he: "לביבה"
-
-- word: "qatūla"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "qatwe"
-    construct: "qatūl"
-  meanings:
-    - meaning_en: "cat"
-      meaning_he: "חתול"
-
-- word: "tafənga"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "tafəng"
-    plural: "tafənge"
-  meanings:
-    - meaning_en: "nostril"
-      meaning_he: "נחיר"
-
-- word: "kor"
-  pos: "adjective"
-  meanings:
-    - meaning_en: "blind"
-      meaning_he: "עיוור"
-
-- word: "zāda"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "zāde"
-    construct: "zād"
-  meanings:
-    - meaning_en: "time, instance, occasion"
-      meaning_he: "פעם"
-
-- word: "kŭl"
-  pos: "quantifier"
-  forms:
-    construct: "kŭll"
-  meanings:
-    - meaning_en: "all, every"
-      meaning_he: "כל"
-
-- word: "găl"
-  pos: "preposition"
-  forms:
-    construct: "găll"
-  meanings:
-    - meaning_en: "with"
-      meaning_he: "עם"
-
-- word: "qə̆bal"
-  pos: "preposition"
-  forms:
-    construct: "qbə̆ll"
-  meanings:
-    - meaning_en: "before (time)"
-      meaning_he: "לפני (זמן)"
-
-- word: "wāda"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "wāde"
-    construct: "wād"
-  meanings:
-    - meaning_en: "time"
-      meaning_he: "זמן"
-
-- word: "sūla"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "sūle"
-    construct: "sūl"
-  meanings:
-    - meaning_en: "work, job"
-      meaning_he: "עבודה"
-
-- word: "šru"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "šru"
-  meanings:
-    - meaning_en: "beginning, start"
-      meaning_he: "התחלה"
-  idioms:
-    - lishan_didan: "šru ∅wd"
-      meanings:
-        - transitivity: "transitive"
-          meaning_en: "to begin, to start"
-          meaning_he: "להתחיל"
-
-- word: "qmal"
-  pos: "preposition"
-  forms:
-    construct: "qmāl"
-  meanings:
-    - meaning_en: "before, ahead of (in space/order, e.g. in line)"
-      meaning_he: "לפני, קודם (במרחב, בתור)"
-
-- word: "kēpa"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "kēpe"
-    construct: "kēp"
-  meanings:
-    - meaning_en: "stone, rock"
-      meaning_he: "אבן"
-
-- word: "jāda"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "jāde"
-    construct: "jād"
-  meanings:
-    - meaning_en: "road"
-      meaning_he: "כביש"
-
-- word: "gūda"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "gūdāne"
-    construct: "gūd"
-  meanings:
-    - meaning_en: "wall"
-      meaning_he: "קיר"
-
-- word: "málle"
-  pos: "interjection"
-  meanings:
-    - meaning_en: "enough, that's it"
-      meaning_he: "מספיק, זהו"
-
-- word: "yāla"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "yāle"
-    construct: "yāl"
-  meanings:
-    - meaning_en: "child, boy"
-      meaning_he: "ילד"
-
-- word: "nūra"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "nūr"
-  meanings:
-    - meaning_en: "light"
-      meaning_he: "אור"
-    - meaning_en: "electricity"
-      meaning_he: "חשמל"
-
-- word: "xəška"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "xəšk"
-  meanings:
-    - meaning_en: "darkness"
-      meaning_he: "חושך"
-
-- word: "gōra"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "gōre"
-    construct: "gōr"
-  meanings:
-    - meaning_en: "man"
-      meaning_he: "איש"
-
-- word: "gōra"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "gōrye"
-    construct: "gōry"
-  meanings:
-    - meaning_en: "sock"
-      meaning_he: "גרב"
-
-- word: "dugma"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "dugme"
-    construct: "dugm"
-  meanings:
-    - meaning_en: "button"
-      meaning_he: "כפתור"
-
-- word: "mə̆n"
-  pos: "preposition"
-  forms:
-    construct: "mə̆nn"
-  meanings:
-    - meaning_en: "from"
-      meaning_he: "מ-"
-
-- word: "əm"
-  pos: "preposition"
-  meanings:
-    - meaning_en: "from"
-      meaning_he: "מ-"
-
-- word: "ba"
-  pos: "preposition"
-  forms:
-    construct: "ba"
-  meanings:
-    - meaning_en: "for"
-      meaning_he: "בשביל, כדי"
-
-- word: "ga"
-  pos: "preposition"
-  forms:
-    construct: "ga"
-  meanings:
-    - meaning_en: "in, inside"
-      meaning_he: "בתוך"
-
-- word: "g"
-  pos: "preposition"
-  meanings:
-    - meaning_en: "in"
-      meaning_he: "ב-"
-
-- word: "w"
-  pos: "conjunction"
-  meanings:
-    - meaning_en: "and"
-      meaning_he: "ו-"
-
-- word: "bēna"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "bēne"
-    construct: "bēn"
-  meanings:
-    - meaning_en: "forehead"
-      meaning_he: "מצח"
-
-- word: "la"
-  pos: "particle"
-  meanings:
-    - meaning_en: "no, not"
-      meaning_he: "לא"
-
-- word: "e"
-  pos: "particle"
-  meanings:
-    - meaning_en: "yes"
-      meaning_he: "כן"
-
-- word: "yan"
-  pos: "preposition"
-  forms:
-    construct: "yān"
-  meanings:
-    - meaning_en: "next to, beside"
-      meaning_he: "על יד"
-
-- word: "əl"
-  pos: "preposition"
-  forms:
-    construct: "əl"
-  meanings:
-    - meaning_en: "to, for"
-      meaning_he: "ל-"
-
-- word: "xamnōša"
-  pos: "adverb"
-  from: "xa əm-nōša"
-  forms:
-    construct: "xamnōš"
-  meanings:
-    - meaning_en: "alone, by oneself"
-      meaning_he: "לבד"
-
-- word: "xaxet"
-  pos: "adjective"
-  from: "xa xet"
-  meanings:
-    - meaning_en: "different"
-      meaning_he: "שונה, אחר"
-
-- word: "šmantfar"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "šmantfare"
-    construct: "šmantfar"
-  meanings:
-    - meaning_en: "train"
-      meaning_he: "רכבת"
-
-- word: "xet"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "more"
-      meaning_he: "עוד"
-
-- word: "xamra"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "xamr"
-    plural: "xamre"
-  meanings:
-    - meaning_en: "wine"
-      meaning_he: "יין"
-
-- word: "masalan"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "for example"
-      meaning_he: "לדוגמה"
-
-- word: "gərdol"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "gərdol"
-  meanings:
-    - meaning_en: "thick rice soup cooked with garlic butter and cheeses"
-      meaning_he: "גרדול (מרק אורז סמיך עם גבינות חמאה ושום)"
-
-- word: "kpīna"
-  pos: "adjective"
-  root: "k-p-n"
-  pattern: "CCīCa"
-  forms:
-    plural: "kpīne"
-    feminine_singular: "kpənta"
-  meanings:
-    - meaning_en: "hungry"
-      meaning_he: "רעב"
-
-- word: "xūya"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "xūy"
-    plural: "xūye"
-  meanings:
-    - meaning_en: "snake"
-      meaning_he: "נחש"
-
-- word: "darmāna"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "darmān"
-    plural: "darmāne"
-  meanings:
-    - meaning_en: "medicine, drug"
-      meaning_he: "תרופה"
-
-- word: "šūša"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "šūš"
-    plural: "šūše"
-  meanings:
-    - meaning_en: "bottle"
-      meaning_he: "בקבוק"
-
-- word: "glas"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "glās"
-  meanings:
-    - meaning_en: "glass"
-      meaning_he: "זכוכית"
-
-- word: "skan"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "skane"
-    construct: "skān"
-  meanings:
-    - meaning_en: "cup, drinking glass"
-      meaning_he: "כוס"
-
-- word: "hol"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "hōle"
-    construct: "hōl"
-  meanings:
-    - meaning_en: "hall"
-      meaning_he: "אולם"
-
-- word: "māye"
-  pos: "noun"
-  number: "plural"
-  forms:
-    construct: "māy"
-  meanings:
-    - meaning_en: "water"
-      meaning_he: "מים"
-
-- word: "šīra"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "šīr"
-    plural: "šīre"
-  meanings:
-    - meaning_en: "juice, smoothie"
-      meaning_he: "מיץ, שייק, תרכיז"
-
-- word: "mēza"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "mēz"
-    plural: "mēze"
-  meanings:
-    - meaning_en: "table"
-      meaning_he: "שולחן"
-
-- word: "kalam"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "kalam"
-    plural: "kalame"
-  meanings:
-    - meaning_en: "cabbage"
-      meaning_he: "כרוב"
-
-- word: "qalam"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "qalam"
-    plural: "qalame"
-  meanings:
-    - meaning_en: "pen, pencil"
-      meaning_he: "עט, עיפרון"
-
-- word: "kursi"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "kursi"
-  meanings:
-    - meaning_en: "chair"
-      meaning_he: "כיסא"
-
-- word: "xāye"
-  pos: "noun"
-  number: "plural"
-  root: "x-y-y"
-  forms:
-    construct: "xāy"
-  meanings:
-    - meaning_en: "life"
-      meaning_he: "חיים"
-
-- word: "xawli"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "xawlye"
-    construct: "xawli"
-  meanings:
-    - meaning_en: "towel"
-      meaning_he: "מגבת"
-
-- word: "măni"
-  pos: "pronoun"
-  meanings:
-    - meaning_en: "who"
-      meaning_he: "מי"
-
-- word: "sōna"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "sōnawe"
-    construct: "sōn"
-  meanings:
-    - meaning_en: "grandfather"
-      meaning_he: "סבא"
-
-- word: "sóne"
-  pos: "noun"
-  gender: "masculine"
-  from: "sōna"
-  meanings:
-    - meaning_en: "grandpa (vocative)"
-      meaning_he: "סבאלה"
-
-- word: "nāna"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "nāne"
-    construct: "nān"
-  meanings:
-    - meaning_en: "grandmother"
-      meaning_he: "סבתא"
-
-- word: "náne"
-  pos: "noun"
-  gender: "feminine"
-  from: "nāna"
-  meanings:
-    - meaning_en: "grandma (vocative)"
-      meaning_he: "סבתאלה"
-
-- word: "dāya"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "dāye"
-    construct: "dāh"
-  meanings:
-    - meaning_en: "mother"
-      meaning_he: "אמא"
-
-- word: "dáhe"
-  pos: "noun"
-  gender: "feminine"
-  from: "dāya"
-  meanings:
-    - meaning_en: "mommy (vocative)"
-      meaning_he: "אמאלה"
-
-- word: "dāda"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "dāde"
-    construct: "dād"
-  meanings:
-    - meaning_en: "father"
-      meaning_he: "אבא"
-
-- word: "dáde"
-  pos: "noun"
-  gender: "masculine"
-  from: "dāda"
-  meanings:
-    - meaning_en: "daddy (vocative)"
-      meaning_he: "אבאלה"
-
-- word: "axona"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "axonawe"
-    construct: "axon"
-  meanings:
-    - meaning_en: "brother"
-      meaning_he: "אח"
-
-- word: "xalunta"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "xalunye"
-    construct: "xalunt"
-  meanings:
-    - meaning_en: "sister"
-      meaning_he: "אחות"
-
-- word: "brona"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "brone"
-    construct: "bron"
-  meanings:
-    - meaning_en: "son, boy"
-      meaning_he: "בן"
-
-- word: "brata"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "blane"
-    construct: "brat"
-  meanings:
-    - meaning_en: "daughter, girl"
-      meaning_he: "בת"
-
-- word: "baxta"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "baxte"
-    construct: "baxt"
-  meanings:
-    - meaning_en: "woman, wife"
-      meaning_he: "אישה"
-
-- word: "ēra"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "ēre"
-    construct: "ēr"
-  meanings:
-    - meaning_en: "penis"
-      meaning_he: "איבר מין זכרי"
-
-- word: "čəqya"
-  pos: "adjective"
-  root: "č-q-y"
-  pattern: "CCīCa"
-  forms:
-    plural: "čəqye"
-    feminine_singular: "čqīta"
-  meanings:
-    - meaning_en: "torn, ripped"
-      meaning_he: "קרוע"
-
-- word: "rang"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "rang"
-    plural: "rānge"
-  meanings:
-    - meaning_en: "color"
-      meaning_he: "צבע"
-
-- word: "kōma"
-  pos: "adjective"
-  root: "k-m-y"
-  forms:
-    plural: "kōme"
-    feminine_singular: "komta"
-  meanings:
-    - meaning_en: "black"
-      meaning_he: "שחור"
-
-- word: "xwāra"
-  pos: "adjective"
-  root: "x-w-r"
-  forms:
-    plural: "xwāre"
-    feminine_singular: "xwarta"
-  meanings:
-    - meaning_en: "white"
-      meaning_he: "לבן"
-
-- word: "tə́mmal"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "yesterday"
-      meaning_he: "אתמול"
-
-- word: "gupta"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "gupt"
-    plural: "gupte"
-  meanings:
-    - meaning_en: "cheese"
-      meaning_he: "גבינה"
-
-- word: "šəkla"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "šəkl"
-    plural: "šəkle"
-  meanings:
-    - meaning_en: "picture, image, photo"
-      meaning_he: "תמונה"
-
-- word: "fəkra"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "fəkr"
-    plural: "fəkre"
-  meanings:
-    - meaning_en: "thought"
-      meaning_he: "מחשבה"
-
-- word: "zang"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "zang"
-    plural: "zange"
-  meanings:
-    - meaning_en: "tunnel"
-      meaning_he: "מנהרה"
-
-- word: "ət"
-  pos: "particle"
-  forms:
-    feminine_singular: "ə́ta"
-    plural: "ə́tu"
-  meanings:
-    - meaning_en: "there is, exists"
-      meaning_he: "יש"
-  derived:
-    - lishan_didan: "ə́tt-POSS"
-      meanings:
-        - meaning_en: "to have"
-          meaning_he: "יש ל-"
-
-- word: "let"
-  pos: "particle"
-  forms:
-    feminine_singular: "léta"
-    plural: "létu"
-  meanings:
-    - meaning_en: "there is not, does not exist"
-      meaning_he: "אין"
-  derived:
-    - lishan_didan: "létt-POSS"
-      meanings:
-        - meaning_en: "to not have"
-          meaning_he: "אין ל-"
-
-- word: "ata"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "now"
-      meaning_he: "עכשיו"
-
-- word: "xošaba"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "xošab"
-  meanings:
-    - meaning_en: "Sunday"
-      meaning_he: "יום ראשון"
-
-- word: "trúšeb"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "trúšeb"
-  meanings:
-    - meaning_en: "Monday"
-      meaning_he: "יום שני"
-
-- word: "tahúšeb"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "tahúšeb"
-  meanings:
-    - meaning_en: "Tuesday"
-      meaning_he: "יום שלישי"
-
-- word: "arbúšeb"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "arbúšeb"
-  meanings:
-    - meaning_en: "Wednesday"
-      meaning_he: "יום רביעי"
-
-- word: "xamšúšeb"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "xamšúšeb"
-  meanings:
-    - meaning_en: "Thursday"
-      meaning_he: "יום חמישי"
-
-- word: "arota"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "arot"
-  meanings:
-    - meaning_en: "Friday"
-      meaning_he: "יום שישי"
-
-- word: "šabat"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "šabat"
-  meanings:
-    - meaning_en: "Saturday, Shabbat"
-      meaning_he: "שבת"
-
-- word: "təltə́mmal"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "the day before yesterday"
-      meaning_he: "שלשום"
-
-- word: "kalabab"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "kalababe"
-    construct: "kalabab"
-  meanings:
-    - meaning_en: "rooster, cock"
-      meaning_he: "תרנגול"
-
-- word: "qəfta"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "qəft"
-  meanings:
-    - meaning_en: "strength, power, force"
-      meaning_he: "כוח"
-    - meaning_en: "energy"
-      meaning_he: "אנרגיה"
-
-- word: "bēta"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "bēye"
-    construct: "bēt"
-  meanings:
-    - meaning_en: "egg"
-      meaning_he: "ביצה"
-  phrases:
-    - lishan_didan: "bēta dalama"
-      meaning_en: "soft-boiled egg"
-      meaning_he: "ביצה רכה"
-
-- word: "pelakāna"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "pelakāne"
-    construct: "pelakān"
-  meanings:
-    - meaning_en: "step, stair"
-      meaning_he: "מדרגה"
-
-- word: "ksīla"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "kəsye"
-    construct: "ksīl"
-  meanings:
-    - meaning_en: "hat"
-      meaning_he: "כובע"
-
-- word: "hāga"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "hāg"
-    plural: "hāge"
-  meanings:
-    - meaning_en: "awareness, attention"
-      meaning_he: "מודעות, תשומת לב, ערנות, זהירות"
-  idioms:
-    - lishan_didan: "hāga_k hwy_k-L_i"
-      meanings:
-        - transitivity: "intransitive"
-          telicity: "atelic"
-          meaning_en: "to be aware, to pay attention, to watch out"
-          meaning_he: "להיות מודע, לשים לב, להיזהר"
-    - lishan_didan: "hāga_k ət_k-əl-POSS_i"
-      meanings:
-        - transitivity: "intransitive"
-          telicity: "atelic"
-          meaning_en: "to be aware, to pay attention, to watch out"
-          meaning_he: "להיות מודע, לשים לב, להיזהר"
-    - lishan_didan: "hāga xdr"
-      meanings:
-        - transitivity: "intransitive"
-          telicity: "telic"
-          meaning_en: "to become aware"
-          meaning_he: "להפורך למודע, להפוך לזהיר, להפוך לערני"
-
-- word: "kalba"
-  pos: "noun"
-  forms:
-    plural: "kalbe"
-    construct: "kalba"
-  meanings:
-    - meaning_en: "dog, bitch"
-      meaning_he: "כלב, כלבה"
-
-- word: "askar"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "askare"
-    construct: "askar"
-  meanings:
-    - meaning_en: "army"
-      meaning_he: "צבא"
-
-- word: "askara"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "askar"
-    plural: "askare"
-  meanings:
-    - meaning_en: "soldier"
-      meaning_he: "חייל"
-
-- word: "laškarta"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "laškart"
-    plural: "laškarte"
-  meanings:
-    - meaning_en: "female soldier"
-      meaning_he: "חיילת"
-
-- word: "taxta"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "taxt"
-    plural: "taxte"
-  meanings:
-    - meaning_en: "bench, stool, board for sitting"
-      meaning_he: "ספסל, שרפרף, קרש לישיבה"
-    - meaning_en: "cutting board"
-      meaning_he: "קרש חיתוך"
-
-- word: "ṣīwa"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "ṣīwe"
-    construct: "ṣīw"
-  meanings:
-    - meaning_en: "wood, piece of cut wood, timber, firewood"
-      meaning_he: "עץ (חתוך/חומר גלם), חתיכת עץ, קרש"
-
-- word: "ilāna"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "ilāne"
-    construct: "ilān"
-  meanings:
-    - meaning_en: "tree"
-      meaning_he: "עץ (שלם)"
-
-- word: "damur"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "damure"
-    construct: "damur"
-  meanings:
-    - meaning_en: "iron, metal"
-      meaning_he: "ברזל, מתכת"
-
-- word: "pəlya"
-  pos: "adjective"
-  root: "p-l-y"
-  pattern: "CCīCa"
-  forms:
-    plural: "pəlye"
-    feminine_singular: "plīta"
-  meanings:
-    - meaning_en: "divided"
-      meaning_he: "מחולק"
-
-- word: "aruqa"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "aruqe"
-    construct: "aruq"
-  meanings:
-    - meaning_en: "patty, fritter, meatball"
-      meaning_he: "קציצה"
-
-- word: "torba"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "torb"
-    plural: "torbe"
-  meanings:
-    - meaning_en: "bag, plastic bag"
-      meaning_he: "שקית"
-
-- word: "īda"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "īde"
-    construct: "īd"
-  meanings:
-    - meaning_en: "hand"
-      meaning_he: "יד"
-
-- word: "zarde"
-  pos: "adjective"
-  meanings:
-    - meaning_en: "yellow"
-      meaning_he: "צהוב"
-
-- word: "smōqa"
-  pos: "adjective"
-  root: "s-m-q"
-  pattern: "CCōCa"
-  forms:
-    plural: "smōqe"
-    feminine_singular: "smoqta"
-  meanings:
-    - meaning_en: "red"
-      meaning_he: "אדום"
-
-- word: "māwi"
-  pos: "adjective"
-  meanings:
-    - meaning_en: "blue"
-      meaning_he: "כחול"
-
-- word: "arġaman"
-  pos: "adjective"
-  meanings:
-    - meaning_en: "royal purple"
-      meaning_he: "ארגמן"
-
-- word: "banaš"
-  pos: "adjective"
-  meanings:
-    - meaning_en: "purple"
-      meaning_he: "סגול"
-
-- word: "fruzayi"
-  pos: "adjective"
-  meanings:
-    - meaning_en: "turquoise"
-      meaning_he: "טורקיז"
-
-- word: "qahwayi"
-  pos: "adjective"
-  meanings:
-    - meaning_en: "brown"
-      meaning_he: "חום"
-
-- word: "čorayi"
-  pos: "adjective"
-  meanings:
-    - meaning_en: "pink"
-      meaning_he: "ורוד"
-
-- word: "xwarayi"
-  pos: "adjective"
-  meanings:
-    - meaning_en: "gray, grey"
-      meaning_he: "אפור"
-
-- word: "ṣə́fər"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "zero (0)"
-      meaning_he: "אפס"
-
-- word: "xa"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "one (1)"
-      meaning_he: "אחד"
-
-- word: "tre"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "two (2)"
-      meaning_he: "שתיים"
-
-- word: "taha"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "three (3)"
-      meaning_he: "שלוש"
-
-- word: "arba"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "four (4)"
-      meaning_he: "ארבע"
-
-- word: "xamša"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "five (5)"
-      meaning_he: "חמש"
-
-- word: "əšta"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "six (6)"
-      meaning_he: "שש"
-
-- word: "əšwa"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "seven (7)"
-      meaning_he: "שבע"
-
-- word: "tmanya"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "eight (8)"
-      meaning_he: "שמונה"
-
-- word: "ətša"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "nine (9)"
-      meaning_he: "תשע"
-
-- word: "əsra"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "ten (10)"
-      meaning_he: "עשר"
-
-- word: "xessar"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "eleven (11)"
-      meaning_he: "אחת עשרה"
-
-- word: "tressar"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "twelve (12)"
-      meaning_he: "שתים עשרה"
-
-- word: "taltassar"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "thirteen (13)"
-      meaning_he: "שלוש עשרה"
-
-- word: "arbassar"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "fourteen (14)"
-      meaning_he: "ארבע עשרה"
-
-- word: "xamšassar"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "fifteen (15)"
-      meaning_he: "חמש עשרה"
-
-- word: "əštassar"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "sixteen (16)"
-      meaning_he: "שש עשרה"
-
-- word: "əšwassar"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "seventeen (17)"
-      meaning_he: "שבע עשרה"
-
-- word: "tmanyassar"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "eighteen (18)"
-      meaning_he: "שמונה עשרה"
-
-- word: "ətšassar"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "nineteen (19)"
-      meaning_he: "תשע עשרה"
-
-- word: "əsri"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "twenty (20)"
-      meaning_he: "עשרים"
-
-- word: "tāhi"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "thirty (30)"
-      meaning_he: "שלושים"
-
-- word: "arbi"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "forty (40)"
-      meaning_he: "ארבעים"
-
-- word: "xamši"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "fifty (50)"
-      meaning_he: "חמישים"
-
-- word: "əšti"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "sixty (60)"
-      meaning_he: "שישים"
-
-- word: "əšwi"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "seventy (70)"
-      meaning_he: "שבעים"
-
-- word: "tmanyi"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "eighty (80)"
-      meaning_he: "שמונים"
-
-- word: "ətši"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "ninety (90)"
-      meaning_he: "תשעים"
-
-- word: "əmma"
-  pos: "numeral"
-  forms:
-    plural: "əmme"
-  meanings:
-    - meaning_en: "one hundred (100)"
-      meaning_he: "מאה"
-
-- word: "trémme"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "two hundred (200)"
-      meaning_he: "מאתיים"
-
-- word: "tahámme"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "three hundred (300)"
-      meaning_he: "שלוש מאות"
-
-- word: "arbámme"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "four hundred (400)"
-      meaning_he: "ארבע מאות"
-
-- word: "xamšámme"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "five hundred (500)"
-      meaning_he: "חמש מאות"
-
-- word: "əštámme"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "six hundred (600)"
-      meaning_he: "שש מאות"
-
-- word: "əšwámme"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "seven hundred (700)"
-      meaning_he: "שבע מאות"
-
-- word: "tmanyámme"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "eight hundred (800)"
-      meaning_he: "שמונה מאות"
-
-- word: "ətšámme"
-  pos: "numeral"
-  meanings:
-    - meaning_en: "nine hundred (900)"
-      meaning_he: "תשע מאות"
-
-- word: "alpa"
-  pos: "numeral"
-  forms:
-    plural: "alpe"
-  meanings:
-    - meaning_en: "thousand (1000)"
-      meaning_he: "אלף"
-
-- word: "aqla"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "aql"
-  meanings:
-    - meaning_en: "mind, intellect, wits"
-      meaning_he: "שכל"
-  idioms:
-    - lishan_didan: "aqla_k-POSS_i qll_k"
-      meanings:
-        - transitivity: "intransitive"
-          telicity: "telic"
-          meaning_en: "to be dim-witted, foolish, simple-minded"
-          meaning_he: "להיות רפה שכל"
-
-- word: "pənna"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "pənn"
-    plural: "pənne"
-  meanings:
-    - meaning_en: "mouth"
-      meaning_he: "פה"
-  idioms:
-    - lishan_didan: "pənna-POSS xale"
-      meanings:
-        - meaning_en: "may your mouth be sweet (expression of appreciation for kind words)"
-          meaning_he: "שהפה שלך יהיה מתוק (ביטוי הערכה לדברים טובים)"
-
-- word: "xəlya"
-  pos: "adjective"
-  root: "x-l-y"
-  pattern: "CCīCa"
-  forms:
-    plural: "xəlye"
-    feminine_singular: "xlīta"
-  meanings:
-    - meaning_en: "sweet"
-      meaning_he: "מתוק"
-
-- word: "kíčri"
-  pos: "noun"
-  gender: "masculine"
-  meanings:
-    - meaning_en: "Khichdi (dish of rice with red lentils)"
-      meaning_he: "קיצ'רי (תבשיל אורז עם עדשים אדומים)"
-
-- word: "lišāna"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "lišān"
-    plural: "lišāne"
-  meanings:
-    - meaning_en: "language"
-      meaning_he: "שפה"
-    - meaning_en: "tongue"
-      meaning_he: "לשון"
-
-- word: "rəzza"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "rəzz"
-  meanings:
-    - meaning_en: "rice"
-      meaning_he: "אורז"
-
-- word: "baqatyo"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "baqaty"
-    plural: "baqatye"
-  meanings:
-    - meaning_en: "morning"
-      meaning_he: "בוקר"
-
-- word: "məndix"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "məndixāne"
-    construct: "məndixān"
-  meanings:
-    - meaning_en: "thing, object, something"
-      meaning_he: "דבר, חפץ, משהו"
-
-- word: "kéle"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "where"
-      meaning_he: "איפה"
-
-- word: "nəbya"
-  pos: "noun"
-  gender: "masculine"
-  root: "n-b-y"
-  forms:
-    construct: "nəby"
-    plural: "nəbye"
-    feminine_singular: "nbīta"
-  meanings:
-    - meaning_en: "prophet"
-      meaning_he: "נביא"
-
-- word: "zor"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "zor"
     plural: "zore"
+    construct: "zor"
   meanings:
-    - meaning_en: "force, power, domination, violence"
+    - id: "m0802"
+      meaning_en: "force, power, domination, violence"
       meaning_he: "כוח, שתלטנות, אלימות"
 
-- word: "talga"
+- id: "w0120"
+  word: "žang"
   pos: "noun"
   gender: "masculine"
+  countability: "mass"
   forms:
-    construct: "talg"
+    construct: "žang"
   meanings:
-    - meaning_en: "snow"
-      meaning_he: "שלג"
+    - id: "m0574"
+      meaning_en: "rust"
+      meaning_he: "חלודה"
 
-- word: "yax"
+- id: "w0117"
+  word: "žāži"
   pos: "noun"
   gender: "masculine"
+  countability: "mass"
   forms:
-    construct: "yax"
-  meanings:
-    - meaning_en: "ice"
-      meaning_he: "קרח"
-    - pos: "adjective"
-      meaning_en: "frozen, ice-cold"
-      meaning_he: "קפוא"
-
-- word: "yaxčal"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "yaxčal"
-    plural: "yaxčale"
-  meanings:
-    - meaning_en: "refrigerator, fridge"
-      meaning_he: "מקרר"
-
-- word: "talāja"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "talāj"
-    plural: "talāje"
-  meanings:
-    - meaning_en: "refrigerator, fridge"
-      meaning_he: "מקרר"
-
-- word: "tūra"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "tūr"
-    plural: "tūre"
-  meanings:
-    - meaning_en: "mountain"
-      meaning_he: "הר"
-
-- word: "amra"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "amr"
-  meanings:
-    - meaning_en: "wool"
-      meaning_he: "צמר"
-
-- word: "áskara"
-  pos: "adjective"
-  meanings:
-    - meaning_en: "known, evident, right"
-      meaning_he: "ידוע, נכון"
-
-- word: "xanči"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "a little, a bit"
-      meaning_he: "קצת, מעט"
-  idioms:
-    - lishan_didan: "xanči xet"
-      meanings:
-        - meaning_en: "in a little while, soon"
-          meaning_he: "עוד מעט"
-
-- word: "daqīqa"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "daqīq"
-    plural: "daqīqe"
-  meanings:
-    - meaning_en: "minute"
-      meaning_he: "דקה"
-
-- word: "nuqta"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "nuqt"
-    plural: "nuqte"
-  meanings:
-    - meaning_en: "drop"
-      meaning_he: "טיפה"
-    - meaning_en: "point, dot"
-      meaning_he: "נקודה"
-
-- word: "trombel"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "trombel"
-    plural: "trombele"
-  meanings:
-    - meaning_en: "bus"
-      meaning_he: "אוטובוס"
-
-- word: "mašīna"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "mašīn"
-    plural: "mašīne"
-  meanings:
-    - meaning_en: "car"
-      meaning_he: "מכונית"
-
-- word: "kalma"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "kalm"
-    plural: "kalme"
-  meanings:
-    - meaning_en: "word"
-      meaning_he: "מילה"
-
-- word: "léka"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "where"
-      meaning_he: "איפה"
-
-- word: "axa"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "thus, like this, so"
-      meaning_he: "ככה"
-
-- word: "šəmma"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "šəmm"
-    plural: "šəmme"
-  meanings:
-    - meaning_en: "name"
-      meaning_he: "שם"
-
-- word: "šənda"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "šənd"
-  meanings:
-    - meaning_en: "sleep"
-      meaning_he: "שינה"
-
-- word: "íman"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "when"
-      meaning_he: "מתי"
-
-- word: "qāla"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "qāl"
-    plural: "qāle"
-  meanings:
-    - meaning_en: "voice, sound"
-      meaning_he: "קול"
-
-- word: "oyne"
-  pos: "pronoun"
-  meanings:
-    - meaning_en: "they"
-      meaning_he: "הם"
-
-- word: "bēla"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "bēl"
-    plural: "bēle"
-  meanings:
-    - meaning_en: "house, home"
-      meaning_he: "בית"
-
-- word: "mōxa"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "mōx"
-    plural: "mōxe"
-  meanings:
-    - meaning_en: "brain"
-      meaning_he: "מוח"
-
-- word: "ma"
-  pos: "pronoun"
-  meanings:
-    - meaning_en: "what"
-      meaning_he: "מה"
-  idioms:
-    - lishan_didan: "ma ət ma let?"
-      meanings:
-        - meaning_en: "what's new? (lit. what is there, what isn't there?)"
-          meaning_he: "מה חדש? (מילולי: מה יש מה אין?)"
-
-- word: "ə́twa"
-  pos: "particle"
-  meanings:
-    - meaning_en: "there was"
-      meaning_he: "היה"
-  idioms:
-    - lishan_didan: "ə́twa létwa"
-      meanings:
-        - meaning_en: "once upon a time"
-          meaning_he: "היו היה"
-
-- word: "létwa"
-  pos: "particle"
-  meanings:
-    - meaning_en: "there was not"
-      meaning_he: "לא היה"
-
-- word: "sənyanula"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "sənyanul"
-    plural: "sənyanule"
-  meanings:
-    - meaning_en: "ugliness"
-      meaning_he: "כיעור"
-    - meaning_en: "hatred"
-      meaning_he: "שנאה"
-
-- word: "attat"
-  pos: "preposition"
-  meanings:
-    - meaning_en: "until"
-      meaning_he: "עד"
-
-- word: "ədyo"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "today"
-      meaning_he: "היום"
-
-- word: "nošijan"
-  pos: "interjection"
-  meanings:
-    - meaning_en: "bon appétit, to your health"
-      meaning_he: "לבריאות, בתיאבון"
-
-- word: "magon"
-  pos: "preposition"
-  meanings:
-    - meaning_en: "like, as"
-      meaning_he: "כמו"
-
-- word: "xabra"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "xabre"
-    construct: "xabr"
-  meanings:
-    - meaning_en: "sentence, phrase, word, matter"
-      meaning_he: "משפט, ביטוי, מילה"
-
-- word: "yawaš"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "slowly"
-      meaning_he: "לאט"
-
-- word: "rába"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "many"
-      meaning_he: "הרבה"
-    - meaning_en: "a lot"
-      meaning_he: "מאוד"
-
-- word: "nāmus"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "nāmus"
-  meanings:
-    - meaning_en: "honor, respect"
-      meaning_he: "כבוד"
-  idioms:
-    - lishan_didan: "əm-nāmus-POSS"
-      meanings:
-        - meaning_en: "please (lit. from one's honor)"
-          meaning_he: "בבקשה (מכבודך)"
-
-- word: "hič"
-  pos: "particle"
-  meanings:
-    - meaning_en: "none, nothing, not at all"
-      meaning_he: "שום, כלום, בכלל לא"
-
-- word: "ixāla"
-  pos: "noun"
-  gender: "masculine"
-  root: "∅-x-l"
-  pattern: "CCāCa"
-  forms:
-    construct: "ixāl"
-    plural: "ixāle"
-  meanings:
-    - meaning_en: "food"
-      meaning_he: "אוכל"
-
-- word: "máko"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "how"
-      meaning_he: "איך"
-
-- word: "axərta"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "axərt"
-    plural: "axərte"
-  meanings:
-    - meaning_en: "end"
-      meaning_he: "סוף"
-
-- word: "sāta"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "sāt"
-    plural: "šāte"
-  meanings:
-    - meaning_en: "hour"
-      meaning_he: "שעה"
-
-- word: "ya"
-  pos: "conjunction"
-  meanings:
-    - meaning_en: "or"
-      meaning_he: "או"
-
-- word: "at"
-  pos: "pronoun"
-  meanings:
-    - meaning_en: "you (singular)"
-      meaning_he: "אתה, את"
-
-- word: "báqata"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "tomorrow"
-      meaning_he: "מחר"
-
-- word: "agar"
-  pos: "conjunction"
-  meanings:
-    - meaning_en: "if"
-      meaning_he: "אם"
-    - meaning_en: "but"
-      meaning_he: "אבל"
-
-- word: "tə́xya"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "down"
-      meaning_he: "למטה"
-
-- word: "lə́lya"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "up"
-      meaning_he: "למעלה"
-
-- word: "bema"
-  pos: "adverb"
-  meanings:
-    - meaning_en: "why"
-      meaning_he: "למה"
-
-- word: "nāša"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "nāše"
-    construct: "nāš"
-  meanings:
-    - meaning_en: "person"
-      meaning_he: "איש, אדם"
-
-- word: "āna"
-  pos: "pronoun"
-  meanings:
-    - meaning_en: "I"
-      meaning_he: "אני"
-
-- word: "wərxa"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "wərx"
-    plural: "wərxe"
-  meanings:
-    - meaning_en: "way, road, path"
-      meaning_he: "דרך"
-  idioms:
-    - lishan_didan: "reš-wərxət sultāna"
-      meanings:
-        - meaning_en: "on the king's highway"
-          meaning_he: "על דרך המלך"
-
-- word: "sultāna"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "sultān"
-    plural: "sultāne"
-  meanings:
-    - meaning_en: "king, sultan"
-      meaning_he: "מלך"
-
-- word: "rīma"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "rīm"
-    plural: "rīme"
-  meanings:
-    - meaning_en: "pus"
-      meaning_he: "מוגלה"
-
-- word: "marwāna"
-  pos: "noun"
-  gender: "masculine"
-  root: "III m-r-w (ii)"
-  pattern: "CaCCāna"
-  forms:
-    construct: "marwān"
-    plural: "marwāne"
-    feminine_singular: "marwanta"
-  meanings:
-    - meaning_en: "mixer, troublemaker, instigator"
-      meaning_he: "סכסכן"
-
-- word: "ətxun"
-  pos: "pronoun"
-  meanings:
-    - meaning_en: "you (plural)"
-      meaning_he: "אתם"
-
-- word: "darda"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "dard"
-    plural: "darde"
-  meanings:
-    - meaning_en: "trouble"
-      meaning_he: "צרה"
-
-- word: "rəmužna"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "rəmužn"
-    plural: "rəmužne"
-    feminine_singular: "rəmužənta"
-  meanings:
-    - meaning_en: "person from Urmia, Urmian"
-      meaning_he: "מישהו מאורמיה"
-
-- word: "də́ġde"
-  pos: "pronoun"
-  forms:
-    construct: "də́ġd"
-  meanings:
-    - meaning_en: "each other"
-      meaning_he: "אחד את השני"
-  idioms:
-    - lishan_didan: "găl də́ġde-POSS"
-      meanings:
-        - meaning_en: "with one another, with each other"
-          meaning_he: "יחד"
-
-- word: "ahla"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "ahl"
-    plural: "ahle"
-  meanings:
-    - meaning_en: "family"
-      meaning_he: "משפחה"
-
-- word: "dālan"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "dālan"
-    plural: "dālane"
-  meanings:
-    - meaning_en: "neighborhood"
-      meaning_he: "שכונה"
-    - meaning_en: "area"
-      meaning_he: "איזור"
-
-- word: "maajun"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "maajun"
-  meanings:
-    - meaning_en: "tomato paste"
-      meaning_he: "רסק עגבניות"
-
-- word: "zbun"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "zbun"
-    plural: "zbune"
-  meanings:
-    - meaning_en: "slip, petticoat"
-      meaning_he: "תחתונית, קומבניזון"
-
-- word: "gočāna"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "gočāne"
-    construct: "gočān"
-  meanings:
-    - meaning_en: "walking stick"
-      meaning_he: "מקל הליכה"
-
-- word: "kapōre"
-  pos: "adjective"
-  meanings:
-    - meaning_en: "terrible, cruel"
-      meaning_he: "איום, נורא"
-
-- word: "mandare"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "mandar"
-  meanings:
-    - meaning_en: "eyeglasses"
-      meaning_he: "משקפיים"
-
-- word: "qāša"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "qāše"
-    construct: "qāš"
-  meanings:
-    - meaning_en: "eyebrow"
-      meaning_he: "גבה"
-
-- word: "māšita"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "māše"
-    construct: "māšit"
-  meanings:
-    - meaning_en: "bean"
-      meaning_he: "שעועית"
-
-- word: "nasax"
-  pos: "adjective"
-  meanings:
-    - meaning_en: "sick, ill"
-      meaning_he: "חולה"
-
-- word: "pardesol"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "pardesol"
-    plural: "pardesole"
-  meanings:
-    - meaning_en: "sweater"
-      meaning_he: "סוודר"
-
-- word: "axnan"
-  pos: "pronoun"
-  meanings:
-    - meaning_en: "we"
-      meaning_he: "אנחנו"
-
-- word: "o"
-  pos: "pronoun"
-  meanings:
-    - meaning_en: "he, she"
-      meaning_he: "הוא, היא"
-
-- word: "špīra"
-  pos: "adjective"
-  root: "š-p-r"
-  pattern: "CCīCa"
-  forms:
-    plural: "špīre"
-    feminine_singular: "šapərta"
-  meanings:
-    - meaning_en: "good, well, beautiful"
-      meaning_he: "טוב, יפה"
-
-- word: "malax"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "malax"
-    plural: "malaxe"
-  meanings:
-    - meaning_en: "angel"
-      meaning_he: "מלאך"
-
-- word: "šəmša"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    construct: "šəmš"
-    plural: "šəmše"
-  meanings:
-    - meaning_en: "sun"
-      meaning_he: "שמש"
-
-- word: "syot"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "syot"
-  meanings:
-    - meaning_en: "black pepper"
-      meaning_he: "פלפל שחור"
-
-- word: "məlxa"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "məlx"
-  meanings:
-    - meaning_en: "salt"
-      meaning_he: "מלח"
-
-- word: "xamūṣa"
-  pos: "adjective"
-  root: "x-m-ṣ"
-  pattern: "CaCūCa"
-  forms:
-    plural: "xamūṣe"
-    feminine_singular: "xamuṣta"
-  meanings:
-    - meaning_en: "sour"
-      meaning_he: "חמוץ"
-
-- word: "tūma"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "tūm"
-  meanings:
-    - meaning_en: "garlic"
-      meaning_he: "שום"
-
-- word: "bəṣla"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "bəṣle"
-    construct: "bəṣl"
-  meanings:
-    - meaning_en: "onion"
-      meaning_he: "בצל"
-
-- word: "qāšəq"
-  pos: "noun"
-  gender: "feminine"
-  forms:
-    plural: "qašqe"
-    construct: "qašq"
-  meanings:
-    - meaning_en: "spoon, teaspoon"
-      meaning_he: "כף, כפית"
-
-- word: "hāzər"
-  pos: "adjective"
-  meanings:
-    - meaning_en: "ready, prepared"
-      meaning_he: "מוכן"
-
-- word: "təmma"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    plural: "təmme"
-    construct: "təmm"
-  meanings:
-    - meaning_en: "taste, flavor"
-      meaning_he: "טעם"
-
-- word: "jan"
-  pos: "noun"
-  gender: "masculine"
-  forms:
-    construct: "jān"
-    plural: "jāne"
-  meanings:
-    - meaning_en: "dear (term of endearment)"
-      meaning_he: "יקר, נשמה"
-    - meaning_en: "soul"
-      meaning_he: "נשמה"
+    construct: "žāž"
+  meanings:
+    - id: "m0571"
+      meaning_en: "herbed cheese dish (cheese with dill and garlic or onion)"
+      meaning_he: "מאכל גבינה עם שמיר ושום או בצל"

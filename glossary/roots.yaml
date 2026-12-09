@@ -1,34 +1,42 @@
-- root: "∅-b-y"
+- id: "r0001"
+  root: "∅-b-y"
   stems:
-    - class: "I"
+    - id: "s0001"
+      stem: "I"
       bases:
         realis: "aboy"
         irrealis: "abe"
         past: "əbe"
         imperative: "əbi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0001"
+          transitivity: "transitive"
           meaning_en: "to like"
           meaning_he: "לאהוב"
-        - transitivity: "transitive"
+        - id: "m0002"
+          transitivity: "transitive"
           meaning_en: "to want, to desire"
           meaning_he: "לרצות"
 
-- root: "∅-d-y"
+- id: "r0002"
+  root: "∅-d-y"
   stems:
-    - class: "I"
+    - id: "s0002"
+      stem: "I"
       bases:
         realis: "iday"
         irrealis: "ade"
         past: "ədye"
-        imperative: "ud"
+        imperative: "ida"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0003"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to come"
           meaning_he: "לבוא"
 
-    - class: "III"
+    - id: "s0003"
+      stem: "III"
       pretendant: "m-d-y"
       bases:
         realis: "madoy"
@@ -36,46 +44,56 @@
         past: "mde"
         imperative: "mdi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0004"
+          transitivity: "transitive"
           meaning_en: "to bring"
           meaning_he: "להביא"
 
-- root: "∅-mb-l"
+- id: "r0003"
+  root: "∅-mb-l"
   stems:
-    - class: "Q-I"
+    - id: "s0004"
+      stem: "Q-I"
       bases:
         realis: "ambol"
         irrealis: "ambəl"
         past: "əmbil"
         imperative: "əmbul"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0005"
+          transitivity: "transitive"
           meaning_en: "to take something to some place"
           meaning_he: "לשנע, לקחת משהו למקום מסוים"
 
-- root: "∅-m-r"
+- id: "r0004"
+  root: "∅-m-r"
   stems:
-    - class: "I"
+    - id: "s0005"
+      stem: "I"
       bases:
         realis: "imar"
         irrealis: "amər"
         past: "mir"
         imperative: "mur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0006"
+          transitivity: "transitive"
           meaning_en: "to say"
           meaning_he: "לומר, להגיד"
 
-- root: "∅-nt-y"
+- id: "r0005"
+  root: "∅-nt-y"
   stems:
-    - class: "Q-I"
+    - id: "s0006"
+      stem: "Q-I"
       bases:
         realis: "antoy"
         irrealis: "ante"
         past: "ənte"
         imperative: "ənti"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0007"
+          transitivity: "transitive"
           meaning_en: "to take"
           meaning_he: "לקחת"
       phrases:
@@ -83,7 +101,8 @@
           meaning_en: "May God take / May be killed"
           meaning_he: "שאלוהים יקח"
 
-    - class: "Q-III"
+    - id: "s0007"
+      stem: "Q-III"
       pretendant: "m-nt-y"
       bases:
         realis: "mantoy"
@@ -91,7 +110,8 @@
         past: "mənte"
         imperative: "mənti"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0008"
+          transitivity: "transitive"
           meaning_en: "to grant"
           meaning_he: "להעניק"
       phrases:
@@ -99,34 +119,23 @@
           meaning_en: "With God's help / God willing"
           meaning_he: "בעזרת השם"
 
-- root: "∅-š-q"
+- id: "r0006"
+  root: "∅-w-d"
   stems:
-    - class: "I"
-      bases:
-        realis: "ašoq"
-        irrealis: "ašəq"
-        past: "ešiq"
-        imperative: "ešuq"
-      meanings:
-        - transitivity: "intransitive"
-          telicity: "telic"
-          meaning_en: "to fall in love"
-          meaning_he: "להתאהב"
-
-- root: "∅-w-d"
-  stems:
-    - class: "I"
+    - id: "s0008"
+      stem: "I"
       bases:
         realis: "iwad"
         irrealis: "od"
         past: "wid"
         imperative: "wud"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0009"
+          transitivity: "transitive"
           meaning_en: "to do"
           meaning_he: "לעשות"
       idioms:
-        - lishan_didan: "∅wd (sth.)"
+        - lishan_didan: "∅wd_i (sth.)"
           meaning_en: "to do/make (sth.)"
           meaning_he: "לעשות משהו"
       examples:
@@ -134,9 +143,11 @@
           meaning_en: "I started (lit. start I.did)"
           meaning_he: "התחלתי"
 
-- root: "∅-w-r"
+- id: "r0007"
+  root: "∅-w-r"
   stems:
-    - class: "I"
+    - id: "s0009"
+      stem: "I"
       pretendant: "w-y-r"
       bases:
         realis: "wiyar"
@@ -144,24 +155,29 @@
         past: "wir"
         imperative: "wur"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0010"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to enter"
           meaning_he: "להכנס"
 
-- root: "∅-x-l"
+- id: "r0008"
+  root: "∅-x-l"
   stems:
-    - class: "I"
+    - id: "s0010"
+      stem: "I"
       bases:
         realis: "ixal"
         irrealis: "axəl"
         past: "xil"
         imperative: "xul"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0011"
+          transitivity: "transitive"
           meaning_en: "to eat"
           meaning_he: "לאכול"
-        - transitivity: "transitive"
+        - id: "m0012"
+          transitivity: "transitive"
           meaning_en: "to receive (a beating)"
           meaning_he: "לאכול (מכות)"
       examples:
@@ -169,7 +185,8 @@
           meaning_en: "If you don't eat for a long time, you get hungry"
           meaning_he: "אם לא אוכלים הרבה זמן, נהיים רעבים"
 
-    - class: "III"
+    - id: "s0011"
+      stem: "III"
       pretendant: "m-x-l"
       bases:
         realis: "maxol"
@@ -177,24 +194,29 @@
         past: "mxil"
         imperative: "mxul"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0013"
+          transitivity: "transitive"
           meaning_en: "to feed"
           meaning_he: "להאכיל"
 
-- root: "∅-y-l"
+- id: "r0009"
+  root: "∅-y-l"
   stems:
-    - class: "I"
+    - id: "s0012"
+      stem: "I"
       bases:
         realis: "ayol"
         irrealis: "ayəl"
         past: "yil"
         imperative: "yi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0014"
+          transitivity: "transitive"
           meaning_en: "to know"
           meaning_he: "לדעת"
 
-    - class: "III"
+    - id: "s0013"
+      stem: "III"
       pretendant: "m-y-l"
       bases:
         realis: "mayol"
@@ -202,52 +224,47 @@
         past: "myil"
         imperative: "myul"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0015"
+          transitivity: "transitive"
           meaning_en: "to inform, to let know, to make known"
           meaning_he: "ליידע"
 
-- root: "∅-z-l"
+- id: "r0010"
+  root: "∅-z-l"
   stems:
-    - class: "I"
+    - id: "s0014"
+      stem: "I"
       bases:
         realis: "izal"
         irrealis: "ēze"
         past: "zil"
         imperative: "si"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0016"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to go"
           meaning_he: "ללכת"
 
-- root: "∅-z-m"
+- id: "r0011"
+  root: "b-h-l"
   stems:
-    - class: "I"
-      bases:
-        realis: "izam"
-        irrealis: "azəm"
-        past: "ezim"
-        imperative: "ezum"
-      meanings:
-        - transitivity: "transitive"
-          meaning_en: "to invite"
-          meaning_he: "להזמין"
-
-- root: "b-h-l"
-  stems:
-    - class: "I"
+    - id: "s0015"
+      stem: "I"
       bases:
         realis: "bahol"
         irrealis: "bahəl"
         past: "bhil"
         imperative: "bhul"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0017"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to be startled, to get scared"
           meaning_he: "להיבהל"
 
-    - class: "III"
+    - id: "s0016"
+      stem: "III"
       pretendant: "m-bh-l"
       bases:
         realis: "mabhol"
@@ -255,24 +272,30 @@
         past: "məbhil"
         imperative: "məbhul"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0018"
+          transitivity: "transitive"
           meaning_en: "to strale, to scare"
+          meaning_he: "להבהיל"
 
-- root: "b-h-r"
+- id: "r0012"
+  root: "b-h-r"
   stems:
-    - class: "I"
+    - id: "s0017"
+      stem: "I"
       bases:
         realis: "bahor"
         irrealis: "bahər"
         past: "bhir"
         imperative: "bhur"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0019"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to brighten"
           meaning_he: "להתבהר"
 
-    - class: "III"
+    - id: "s0018"
+      stem: "III"
       pretendant: "m-bh-r"
       bases:
         realis: "mabhor"
@@ -280,7 +303,8 @@
         past: "mbhir"
         imperative: "mbhur"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0020"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to illuminate, to light up"
           meaning_he: "להאיר"
@@ -289,106 +313,129 @@
           meaning_en: "The sun is shining"
           meaning_he: "השמש מאירה"
 
-- root: "b-jb-j"
+- id: "r0013"
+  root: "b-jb-j"
   stems:
-    - class: "Q-I"
+    - id: "s0019"
+      stem: "Q-I"
       bases:
         realis: "bajboj"
         irrealis: "bajbəj"
         past: "bəjbij"
         imperative: "bəjbuj"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0021"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to crawl"
           meaning_he: "לזחול"
 
-- root: "b-lb-l"
+- id: "r0014"
+  root: "b-lb-l"
   stems:
-    - class: "Q-I"
+    - id: "s0020"
+      stem: "Q-I"
       bases:
         realis: "balbol"
         irrealis: "balbəl"
         past: "bəlbil"
         imperative: "bəlbul"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0022"
+          transitivity: "transitive"
           meaning_en: "to search, to seek, to look for"
           meaning_he: "לחפש"
 
-- root: "b-l-y"
+- id: "r0015"
+  root: "b-l-y"
   stems:
-    - class: "I"
+    - id: "s0021"
+      stem: "I"
       bases:
         realis: "baloy"
         irrealis: "bale"
         past: "ble"
         imperative: "bli"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0023"
+          transitivity: "transitive"
           meaning_en: "to swallow"
           meaning_he: "לבלוע"
 
-- root: "b-n-y"
+- id: "r0016"
+  root: "b-n-y"
   stems:
-    - class: "I"
+    - id: "s0022"
+      stem: "I"
       bases:
         realis: "banoy"
         irrealis: "bane"
         past: "bne"
         imperative: "bni"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0024"
+          transitivity: "transitive"
           meaning_en: "to build"
           meaning_he: "לבנות"
 
-- root: "b-q-r"
+- id: "r0017"
+  root: "b-q-r"
   stems:
-    - class: "I"
+    - id: "s0023"
+      stem: "I"
       bases:
         realis: "baqor"
         irrealis: "baqər"
         past: "bqir"
         imperative: "bqur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0025"
+          transitivity: "transitive"
           meaning_en: "to ask"
           meaning_he: "לשאול"
-        - transitivity: "transitive"
+        - id: "m0026"
+          transitivity: "transitive"
           meaning_en: "to request"
           meaning_he: "לבקש"
 
-- root: "b-rb-t"
+- id: "r0018"
+  root: "b-rb-t"
   stems:
-    - class: "Q-I"
+    - id: "s0024"
+      stem: "Q-I"
       bases:
         realis: "barbot"
         irrealis: "barbət"
         past: "bərbit"
         imperative: "bərbut"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0027"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to move oneself"
           meaning_he: "לזוז"
-        - transitivity: "transitive"
+        - id: "m0028"
+          transitivity: "transitive"
           meaning_en: "to move something"
           meaning_he: "להזיז"
 
-- root: "b-r-x"
+- id: "r0019"
+  root: "b-r-x"
   stems:
-    - class: "I"
+    - id: "s0025"
+      stem: "I"
       bases:
         realis: "barox"
         irrealis: "barəx"
         past: "brix"
         imperative: "brux"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0029"
+          transitivity: "transitive"
           meaning_en: "to bless"
           meaning_he: "לברך"
       idioms:
-        - lishan_didan: "šalomi- brx"
+        - lishan_didan: "šalomi-POSS_j brx_i"
           meaning_en: "to greet"
           meaning_he: "לברך לשלום"
       examples:
@@ -399,48 +446,58 @@
           meaning_en: "He greeted her"
           meaning_he: "הוא בירך אותה לשלום"
 
-- root: "b-r-y"
+- id: "r0020"
+  root: "b-r-y"
   stems:
-    - class: "I"
+    - id: "s0026"
+      stem: "I"
       bases:
         realis: "baroy"
         irrealis: "bare"
         past: "bre"
         imperative: "bri"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0030"
+          transitivity: "transitive"
           meaning_en: "to create"
           meaning_he: "ליצור, לברוא"
 
-- root: "b-s-m"
+- id: "r0021"
+  root: "b-s-m"
   stems:
-    - class: "I"
+    - id: "s0027"
+      stem: "I"
       bases:
         realis: "basom"
         irrealis: "basəm"
         past: "bsim"
         imperative: "bsum"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0031"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to well, to heal"
           meaning_he: "להבריא, להחלים, להיטיב"
 
-- root: "b-ṣ-r"
+- id: "r0022"
+  root: "b-ṣ-r"
   stems:
-    - class: "I"
+    - id: "s0028"
+      stem: "I"
       bases:
         realis: "baṣor"
         irrealis: "baṣər"
         past: "bṣir"
         imperative: "bṣur"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0032"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to decrease, to diminish"
           meaning_he: "לקטון"
 
-    - class: "III"
+    - id: "s0029"
+      stem: "III"
       pretendant: "m-bṣ-r"
       bases:
         realis: "mabṣor"
@@ -448,36 +505,44 @@
         past: "məbṣir"
         imperative: "məbṣur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0033"
+          transitivity: "transitive"
           meaning_en: "to reduce, to diminish something"
           meaning_he: "להקטין"
 
-- root: "b-š-l"
+- id: "r0023"
+  root: "b-š-l"
   stems:
-    - class: "I"
+    - id: "s0030"
+      stem: "I"
       bases:
         realis: "bašol"
         irrealis: "bašəl"
         past: "bšil"
         imperative: "bšul"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0034"
+          transitivity: "transitive"
           meaning_en: "to cook"
           meaning_he: "לבשל"
 
-- root: "b-x-š"
+- id: "r0024"
+  root: "b-x-š"
   stems:
-    - class: "I"
+    - id: "s0031"
+      stem: "I"
       bases:
         realis: "baxoš"
         irrealis: "baxəš"
         past: "bxiš"
         imperative: "bxuš"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0035"
+          transitivity: "transitive"
           meaning_en: "to forgive"
           meaning_he: "לסלוח"
-        - transitivity: "transitive"
+        - id: "m0036"
+          transitivity: "transitive"
           meaning_en: "to excuse"
           meaning_he: "לסלוח"
       examples:
@@ -485,170 +550,251 @@
           meaning_en: "excuse me"
           meaning_he: "סלחו לי"
 
-- root: "b-x-y"
+- id: "r0025"
+  root: "b-x-y"
   stems:
-    - class: "I"
+    - id: "s0032"
+      stem: "I"
       bases:
         realis: "baxoy"
         irrealis: "baxe"
         past: "bxe"
         imperative: "bxi"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0037"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to cry"
           meaning_he: "לבכות"
 
-- root: "b-y-z"
+- id: "r0026"
+  root: "b-y-z"
   stems:
-    - class: "I"
+    - id: "s0033"
+      stem: "I"
       bases:
         realis: "biyaz"
         irrealis: "bez"
         past: "biz"
         imperative: "buz"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0038"
+          transitivity: "transitive"
           meaning_en: "to spill"
           meaning_he: "לשפוך"
-        - transitivity: "intransitive"
+
+    - id: "s0359"
+      stem: "II"
+      bases:
+        realis: "biyaz"
+        irrealis: "bez"
+        past: "biz"
+        imperative: "buz"
+      meanings:
+        - id: "m0039"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to be spilled"
           meaning_he: "להישפך"
 
-- root: "b-z-y"
+- id: "r0027"
+  root: "b-z-y"
   stems:
-    - class: "I"
+    - id: "s0034"
+      stem: "I"
       bases:
         realis: "bazoy"
         irrealis: "baze"
         past: "bze"
         imperative: "bzi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0040"
+          transitivity: "transitive"
           meaning_en: "to make a hole, to pierce"
           meaning_he: "לחורר"
-        - transitivity: "intransitive"
+
+    - id: "s0360"
+      stem: "II"
+      bases:
+        realis: "bazoy"
+        irrealis: "baze"
+        past: "bze"
+        imperative: "bzi"
+      meanings:
+        - id: "m0041"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to get pierced"
           meaning_he: "להתחורר"
 
-- root: "č-q-y"
+- id: "r0028"
+  root: "č-q-y"
   stems:
-    - class: "I"
+    - id: "s0035"
+      stem: "I"
       bases:
         realis: "čaqoy"
         irrealis: "čaqe"
         past: "čqe"
         imperative: "čqi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0042"
+          transitivity: "transitive"
           meaning_en: "to tear, to rip"
           meaning_he: "לקרוע"
-        - transitivity: "intransitive"
+
+    - id: "s0361"
+      stem: "II"
+      bases:
+        realis: "čaqoy"
+        irrealis: "čaqe"
+        past: "čqe"
+        imperative: "čqi"
+      meanings:
+        - id: "m0043"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to tear, to be torn, to rip"
           meaning_he: "להיקרע"
 
-- root: "č-rč-y"
+- id: "r0029"
+  root: "č-rč-y"
   stems:
-    - class: "Q-I"
+    - id: "s0036"
+      stem: "Q-I"
       bases:
         realis: "čarčoy"
         irrealis: "čarče"
         past: "čərče"
         imperative: "čərči"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0044"
+          transitivity: "transitive"
           meaning_en: "to ruin (food)"
           meaning_he: "להרוס (אוכל)"
 
-- root: "č-y-m"
+- id: "r0030"
+  root: "č-y-m"
   stems:
-    - class: "I"
+    - id: "s0037"
+      stem: "I"
       bases:
         realis: "čiyam"
         irrealis: "čem"
         past: "čim"
         imperative: "čum"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0045"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to close eyes"
           meaning_he: "לעצום עיניים"
 
-- root: "d-f-y"
+- id: "r0031"
+  root: "d-f-y"
   stems:
-    - class: "I"
+    - id: "s0038"
+      stem: "I"
       bases:
         realis: "dafoy"
         irrealis: "dafe"
         past: "dfe"
         imperative: "dfi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0046"
+          transitivity: "transitive"
           meaning_en: "to pay"
           meaning_he: "לשלם"
 
-- root: "d-g-l"
+- id: "r0032"
+  root: "d-g-l"
   stems:
-    - class: "I"
+    - id: "s0039"
+      stem: "I"
       bases:
         realis: "dagol"
         irrealis: "dagəl"
         past: "dgil"
         imperative: "dgul"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0047"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to lie"
           meaning_he: "לשקר"
 
-- root: "d-h-l"
+- id: "r0033"
+  root: "d-h-l"
   stems:
-    - class: "I"
+    - id: "s0040"
+      stem: "I"
       bases:
         realis: "dahol"
         irrealis: "dahəl"
         past: "dhil"
         imperative: "dhul"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0048"
+          transitivity: "transitive"
           meaning_en: "to hit, to beat"
           meaning_he: "להכות, להרביץ"
 
-- root: "d-h-y"
+- id: "r0274"
+  root: "d-h-n"
   stems:
-    - class: "I"
+    - id: "s0385"
+      stem: "I"
+      bases:
+        realis: "dahon"
+        irrealis: "dahən"
+        past: "dhin"
+        imperative: "dhun"
+      meanings:
+        - id: "m0927"
+          transitivity: "transitive"
+          meaning_en: "to oil, to grease"
+          meaning_he: "לשמן"
+
+- id: "r0034"
+  root: "d-h-y"
+  stems:
+    - id: "s0041"
+      stem: "I"
       bases:
         realis: "dahoy"
         irrealis: "dahe"
         past: "dhe"
         imperative: "dhi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0049"
+          transitivity: "transitive"
           meaning_en: "to curse"
           meaning_he: "לקלל"
 
-- root: "d-l-q"
+- id: "r0035"
+  root: "d-l-q"
   stems:
-    - class: "I"
+    - id: "s0042"
+      stem: "I"
       bases:
         realis: "daloq"
         irrealis: "daləq"
         past: "dliq"
         imperative: "dluq"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0050"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to ignite oneself"
           meaning_he: "לדלוק"
-        - transitivity: "intransitive"
+        - id: "m0051"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to turn on (electric device)"
           meaning_he: "להידלק (מכשיר חשמלי)"
 
-    - class: "III"
+    - id: "s0043"
+      stem: "III"
       pretendant: "m-l-q"
       bases:
         realis: "maloq"
@@ -656,29 +802,34 @@
         past: "mliq"
         imperative: "mluq"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0052"
+          transitivity: "transitive"
           meaning_en: "to ignite, to kindle"
           meaning_he: "להדליק"
-        - transitivity: "intransitive"
-          telicity: "telic"
+        - id: "m0053"
+          transitivity: "transitive"
           meaning_en: "to turn on (electric device)"
-          meaning_he: "להידלק (מכשיר חשמלי)"
+          meaning_he: "להדליק (מכשיר חשמלי)"
 
-- root: "d-m-x"
+- id: "r0036"
+  root: "d-m-x"
   stems:
-    - class: "I"
+    - id: "s0044"
+      stem: "I"
       bases:
         realis: "damox"
         irrealis: "daməx"
         past: "dmix"
         imperative: "dmux"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0054"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to fall asleep"
           meaning_he: "להירדם"
 
-    - class: "III"
+    - id: "s0045"
+      stem: "III"
       pretendant: "m-dm-x"
       bases:
         realis: "madmox"
@@ -686,110 +837,135 @@
         past: "mədmix"
         imperative: "mədmux"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0055"
+          transitivity: "transitive"
           meaning_en: "to put to bed, to put to sleep"
           meaning_he: "להשכיב לישון"
 
-- root: "d-r-s"
+- id: "r0037"
+  root: "d-r-s"
   stems:
-    - class: "I"
+    - id: "s0046"
+      stem: "I"
       bases:
         realis: "daros"
         irrealis: "darəs"
         past: "dris"
         imperative: "drus"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0056"
+          transitivity: "transitive"
           meaning_en: "to study"
           meaning_he: "ללמוד"
 
-- root: "d-r-y"
+- id: "r0038"
+  root: "d-r-y"
   stems:
-    - class: "I"
+    - id: "s0047"
+      stem: "I"
       bases:
         realis: "daroy"
         irrealis: "dare"
         past: "dre"
         imperative: "dri"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0057"
+          transitivity: "transitive"
           meaning_en: "to put"
           meaning_he: "לשים"
 
-- root: "d-w-q"
+- id: "r0039"
+  root: "d-w-q"
   stems:
-    - class: "I"
+    - id: "s0048"
+      stem: "I"
       bases:
         realis: "diwaq"
         irrealis: "doq"
         past: "dwiq"
         imperative: "duq"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0058"
+          transitivity: "transitive"
           meaning_en: "to catch, to hold"
           meaning_he: "לתפוס, להחזיק"
 
-- root: "d-w-r"
+- id: "r0040"
+  root: "d-w-r"
   stems:
-    - class: "I"
+    - id: "s0049"
+      stem: "I"
       bases:
         realis: "diwar"
         irrealis: "dor"
         past: "dwir"
         imperative: "dur"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0059"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to spin, to rotate"
           meaning_he: "להסתובב"
-        - transitivity: "transitive"
+        - id: "m0060"
+          transitivity: "transitive"
           meaning_en: "to spin, to rotate"
           meaning_he: "לסובב"
 
-- root: "d-y-p"
+- id: "r0041"
+  root: "d-y-p"
   stems:
-    - class: "I"
+    - id: "s0050"
+      stem: "I"
       bases:
         realis: "diyap"
         irrealis: "dep"
         past: "dip"
         imperative: "dup"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0061"
+          transitivity: "transitive"
           meaning_en: "to fold"
           meaning_he: "לקפל"
 
-- root: "d-y-q"
+- id: "r0042"
+  root: "d-y-q"
   stems:
-    - class: "I"
+    - id: "s0051"
+      stem: "I"
       bases:
         realis: "diyaq"
         irrealis: "deq"
         past: "diq"
         imperative: "duq"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0062"
+          transitivity: "transitive"
           meaning_en: "to knock, to pound"
           meaning_he: "לדפוק, לנקוש, להלום"
-        - transitivity: "transitive"
+        - id: "m0063"
+          transitivity: "transitive"
           meaning_en: "to pound"
           meaning_he: "לכתוש"
 
-- root: "d-y-r"
+- id: "r0043"
+  root: "d-y-r"
   stems:
-    - class: "I"
+    - id: "s0052"
+      stem: "I"
       bases:
         realis: "diyar"
         irrealis: "dar"
         past: "dir"
         imperative: "dur"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0064"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to return"
           meaning_he: "לחזור"
 
-    - class: "III"
+    - id: "s0053"
+      stem: "III"
       pretendant: "m-d-r"
       bases:
         realis: "mador"
@@ -797,27 +973,66 @@
         past: "mdir"
         imperative: "mdur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0065"
+          transitivity: "transitive"
           meaning_en: "to bring back, to return something"
           meaning_he: "להחזיר"
-        - transitivity: "transitive"
+        - id: "m0066"
+          transitivity: "transitive"
           meaning_en: "to close"
           meaning_he: "לסגור"
 
-- root: "f-k-r"
+- id: "r0044"
+  root: "e-š-q"
   stems:
-    - class: "I"
+    - id: "s0054"
+      stem: "I"
+      bases:
+        realis: "ašoq"
+        irrealis: "ašəq"
+        past: "ešiq"
+        imperative: "ešuq"
+      meanings:
+        - id: "m0067"
+          transitivity: "intransitive"
+          telicity: "telic"
+          meaning_en: "to fall in love"
+          meaning_he: "להתאהב"
+
+- id: "r0045"
+  root: "e-z-m"
+  stems:
+    - id: "s0055"
+      stem: "I"
+      bases:
+        realis: "izam"
+        irrealis: "azəm"
+        past: "ezim"
+        imperative: "ezum"
+      meanings:
+        - id: "m0068"
+          transitivity: "transitive"
+          meaning_en: "to invite"
+          meaning_he: "להזמין"
+
+- id: "r0046"
+  root: "f-k-r"
+  stems:
+    - id: "s0056"
+      stem: "I"
       bases:
         realis: "fakor"
         irrealis: "fakər"
         past: "fkir"
         imperative: "fkur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0069"
+          transitivity: "transitive"
           meaning_en: "to understand"
           meaning_he: "להבין"
 
-    - class: "III"
+    - id: "s0057"
+      stem: "III"
       pretendant: "m-fk-r"
       bases:
         realis: "mafkor"
@@ -825,28 +1040,34 @@
         past: "məfkir"
         imperative: "məfkur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0070"
+          transitivity: "transitive"
           meaning_en: "to explain"
           meaning_he: "להסביר"
-        - transitivity: "transitive"
+        - id: "m0071"
+          transitivity: "transitive"
           meaning_en: "to convince"
           meaning_he: "לשכנע"
 
-- root: "f-r-y"
+- id: "r0047"
+  root: "f-r-y"
   stems:
-    - class: "I"
+    - id: "s0058"
+      stem: "I"
       bases:
         realis: "faroy"
         irrealis: "fare"
         past: "fre"
         imperative: "fri"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0072"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to fly"
           meaning_he: "לעוף"
 
-    - class: "III"
+    - id: "s0059"
+      stem: "III"
       pretendant: "m-fr-y"
       bases:
         realis: "mafroy"
@@ -854,13 +1075,16 @@
         past: "məfre"
         imperative: "məfri"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0073"
+          transitivity: "transitive"
           meaning_en: "to cause fly, to let fly"
           meaning_he: "להעיף"
 
-- root: "g-d-l"
+- id: "r0048"
+  root: "g-d-l"
   stems:
-    - class: "III"
+    - id: "s0060"
+      stem: "III"
       pretendant: "m-gd-l"
       bases:
         realis: "magdol"
@@ -868,58 +1092,71 @@
         past: "məgdil"
         imperative: "məgdul"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0074"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to freeze"
           meaning_he: "לקפוא"
-        - transitivity: "transitive"
+        - id: "m0075"
+          transitivity: "transitive"
           meaning_en: "to freeze"
           meaning_he: "להקפיא"
 
-- root: "g-nd-r"
+- id: "r0049"
+  root: "g-nd-r"
   stems:
-    - class: "Q-I"
+    - id: "s0061"
+      stem: "Q-I"
       bases:
         realis: "gandor"
         irrealis: "gandər"
         past: "gəndir"
         imperative: "gəndur"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0076"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to roll"
           meaning_he: "להתגלגל"
-        - transitivity: "transitive"
+        - id: "m0077"
+          transitivity: "transitive"
           meaning_en: "to roll"
           meaning_he: "לגלגל"
 
-- root: "g-n-w"
+- id: "r0050"
+  root: "g-n-w"
   stems:
-    - class: "I"
+    - id: "s0062"
+      stem: "I"
       bases:
         realis: "ganow"
         irrealis: "ganəw"
         past: "gniw"
         imperative: "gnuw"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0078"
+          transitivity: "transitive"
           meaning_en: "to steal"
           meaning_he: "לגנוב"
 
-- root: "g-r-š"
+- id: "r0051"
+  root: "g-r-š"
   stems:
-    - class: "I"
+    - id: "s0063"
+      stem: "I"
       bases:
         realis: "garoš"
         irrealis: "garəš"
         past: "griš"
         imperative: "gruš"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0079"
+          transitivity: "transitive"
           meaning_en: "to pull"
           meaning_he: "למשוך"
 
-    - class: "III"
+    - id: "s0064"
+      stem: "III"
       pretendant: "m-gr-š"
       bases:
         realis: "magroš"
@@ -927,43 +1164,52 @@
         past: "məgriš"
         imperative: "məgruš"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0080"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to prolong"
           meaning_he: "להתמשך"
 
-- root: "g-r-y"
+- id: "r0052"
+  root: "g-r-y"
   stems:
-    - class: "I"
+    - id: "s0065"
+      stem: "I"
       bases:
         realis: "garoy"
         irrealis: "gare"
         past: "gre"
         imperative: "gri"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0081"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to cut hair of oneself"
           meaning_he: "להסתפר, להתגלח"
-        - transitivity: "transitive"
+        - id: "m0082"
+          transitivity: "transitive"
           meaning_en: "to cut hair of someone"
           meaning_he: "לספר, לגלח"
 
-- root: "g-y-s"
+- id: "r0053"
+  root: "g-y-s"
   stems:
-    - class: "I"
+    - id: "s0066"
+      stem: "I"
       bases:
         realis: "giyas"
         irrealis: "ges"
         past: "gis"
         imperative: "gus"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0083"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to tire oneself"
           meaning_he: "להתעייף"
 
-    - class: "III"
+    - id: "s0067"
+      stem: "III"
       pretendant: "m-g-s"
       bases:
         realis: "magos"
@@ -971,25 +1217,30 @@
         past: "mgis"
         imperative: "mgus"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0084"
+          transitivity: "transitive"
           meaning_en: "to tire"
           meaning_he: "לעייף"
 
-- root: "ġ-l-t"
+- id: "r0054"
+  root: "ġ-l-t"
   stems:
-    - class: "I"
+    - id: "s0068"
+      stem: "I"
       bases:
         realis: "ġalot"
         irrealis: "ġalət"
         past: "ġlit"
         imperative: "ġlut"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0085"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to make a mistake, to err"
           meaning_he: "לטעות"
 
-    - class: "III"
+    - id: "s0069"
+      stem: "III"
       pretendant: "m-ġl-t"
       bases:
         realis: "maġlot"
@@ -997,38 +1248,46 @@
         past: "məġlit"
         imperative: "məġlut"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0086"
+          transitivity: "transitive"
           meaning_en: "to make someone make a mistake, to cause someone to err"
           meaning_he: "להטעות"
 
-- root: "ġ-y-b"
+- id: "r0055"
+  root: "ġ-y-b"
   stems:
-    - class: "I"
+    - id: "s0070"
+      stem: "I"
       bases:
         realis: "ġiyab"
         irrealis: "ġeb"
         past: "ġib"
         imperative: "ġub"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0087"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to feel a lack, to feel a shortage"
           meaning_he: "להרגיש חוסר, להרגיש מחסור"
 
-- root: "h-q-y"
+- id: "r0056"
+  root: "h-q-y"
   stems:
-    - class: "I"
+    - id: "s0071"
+      stem: "I"
       bases:
         realis: "haqoy"
         irrealis: "haqe"
         past: "hqe"
         imperative: "hqi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0088"
+          transitivity: "transitive"
           meaning_en: "to speak"
           meaning_he: "לדבר"
 
-    - class: "III"
+    - id: "s0072"
+      stem: "III"
       pretendant: "m-q-y"
       bases:
         realis: "maqoy"
@@ -1036,53 +1295,64 @@
         past: "mqe"
         imperative: "mqi"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0089"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to converse"
           meaning_he: "לשוחח"
 
-- root: "h-w-l"
+- id: "r0057"
+  root: "h-w-l"
   stems:
-    - class: "I"
+    - id: "s0073"
+      stem: "I"
       bases:
         realis: "hiwal"
         irrealis: "hawəl"
         past: "wil"
         imperative: "hol"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0090"
+          transitivity: "transitive"
           meaning_en: "to give"
           meaning_he: "לתת"
 
-- root: "h-w-y"
+- id: "r0058"
+  root: "h-w-y"
   stems:
-    - class: "I"
+    - id: "s0074"
+      stem: "I"
       bases:
         realis: "hawoy"
         irrealis: "hawe"
         past: "we"
         imperative: "wi"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0091"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to be"
           meaning_he: "להיות"
 
-- root: "j-g-r"
+- id: "r0059"
+  root: "j-g-r"
   stems:
-    - class: "I"
+    - id: "s0075"
+      stem: "I"
       bases:
         realis: "jagor"
         irrealis: "jagər"
         past: "jgir"
         imperative: "jgur"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0092"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to be angry"
           meaning_he: "לכעוס"
 
-    - class: "III"
+    - id: "s0076"
+      stem: "III"
       pretendant: "m-jg-r"
       bases:
         realis: "majgor"
@@ -1090,92 +1360,96 @@
         past: "məjgir"
         imperative: "məjgur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0093"
+          transitivity: "transitive"
           meaning_en: "to make angry"
           meaning_he: "להכעיס"
 
-- root: "j-r-y"
+- id: "r0060"
+  root: "j-r-y"
   stems:
-    - class: "I"
+    - id: "s0077"
+      stem: "I"
       bases:
         realis: "jaroy"
         irrealis: "jare"
         past: "jre"
         imperative: "jri"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0094"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to leak"
           meaning_he: "לנזול"
 
-- root: "j-w-b"
+- id: "r0061"
+  root: "j-w-b"
   stems:
-    - class: "I"
+    - id: "s0078"
+      stem: "I"
       bases:
         realis: "jiwab"
         irrealis: "job"
         past: "jwib"
         imperative: "jub"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0095"
+          transitivity: "transitive"
           meaning_en: "to answer"
           meaning_he: "לענות"
 
-- root: "j-y-r"
+- id: "r0062"
+  root: "j-y-r"
   stems:
-    - class: "I"
+    - id: "s0079"
+      stem: "I"
       bases:
         realis: "jiyar"
         irrealis: "jer"
         past: "jir"
         imperative: "jur"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0096"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to pee"
           meaning_he: "להשתין"
 
-- root: "k-l-w"
+- id: "r0063"
+  root: "k-l-w"
   stems:
-    - class: "I"
+    - id: "s0080"
+      stem: "I"
       bases:
         realis: "kalow"
         irrealis: "kaləw"
         past: "kliw"
         imperative: "kluw"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0097"
+          transitivity: "transitive"
           meaning_en: "to write"
           meaning_he: "לכתוב"
 
-- root: "k-l-w"
+- id: "r0064"
+  root: "k-m-y"
   stems:
-    - class: "I"
-      bases:
-        realis: "kalow"
-        irrealis: "kaləw"
-        past: "kliw"
-        imperative: "kluw"
-      meanings:
-        - transitivity: "transitive"
-          meaning_en: "to write"
-          meaning_he: "לכתוב"
-
-- root: "k-m-y"
-  stems:
-    - class: "I"
+    - id: "s0081"
+      stem: "I"
       bases:
         realis: "kamoy"
         irrealis: "kame"
         past: "kme"
         imperative: "kmi"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0098"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to become black"
           meaning_he: "להשתחר"
 
-    - class: "III"
+    - id: "s0082"
+      stem: "III"
       pretendant: "m-km-y"
       bases:
         realis: "makmoy"
@@ -1183,39 +1457,47 @@
         past: "məkme"
         imperative: "məkmi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0099"
+          transitivity: "transitive"
           meaning_en: "to blacken"
           meaning_he: "להשחיר"
 
-- root: "k-p-n"
+- id: "r0065"
+  root: "k-p-n"
   stems:
-    - class: "I"
+    - id: "s0083"
+      stem: "I"
       bases:
         realis: "kapon"
         irrealis: "kapən"
         past: "kpin"
         imperative: "kpun"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0100"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to be hungry"
           meaning_he: "לרעוב"
 
-- root: "k-r-y"
+- id: "r0066"
+  root: "k-r-y"
   stems:
-    - class: "I"
+    - id: "s0084"
+      stem: "I"
       bases:
         realis: "karoy"
         irrealis: "kare"
         past: "kre"
         imperative: "kri"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0101"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to shorten oneself"
           meaning_he: "להתקצר"
 
-    - class: "III"
+    - id: "s0085"
+      stem: "III"
       pretendant: "m-kr-y"
       bases:
         realis: "makroy"
@@ -1223,38 +1505,46 @@
         past: "məkre"
         imperative: "məkri"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0102"
+          transitivity: "transitive"
           meaning_en: "to shorten something"
           meaning_he: "לקצר"
 
-- root: "k-s-y"
+- id: "r0067"
+  root: "k-s-y"
   stems:
-    - class: "I"
+    - id: "s0086"
+      stem: "I"
       bases:
         realis: "kasoy"
         irrealis: "kase"
         past: "kse"
         imperative: "ksi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0103"
+          transitivity: "transitive"
           meaning_en: "to cover"
           meaning_he: "לכסות"
 
-- root: "k-w-š"
+- id: "r0068"
+  root: "k-w-š"
   stems:
-    - class: "I"
+    - id: "s0087"
+      stem: "I"
       bases:
         realis: "kiwaš"
         irrealis: "koš"
         past: "kwiš"
         imperative: "kuš"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0104"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to go down"
           meaning_he: "לרדת"
 
-    - class: "III"
+    - id: "s0088"
+      stem: "III"
       pretendant: "m-kw-š"
       bases:
         realis: "makwoš"
@@ -1262,25 +1552,30 @@
         past: "məkwiš"
         imperative: "məkwuš"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0105"
+          transitivity: "transitive"
           meaning_en: "to take down"
           meaning_he: "להוריד"
 
-- root: "k-x-k"
+- id: "r0069"
+  root: "k-x-k"
   stems:
-    - class: "I"
+    - id: "s0089"
+      stem: "I"
       bases:
         realis: "kaxok"
         irrealis: "kaxək"
         past: "kxik"
         imperative: "kxuk"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0106"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to laugh"
           meaning_he: "לצחוק"
 
-    - class: "III"
+    - id: "s0090"
+      stem: "III"
       pretendant: "m-kx-k"
       bases:
         realis: "makxok"
@@ -1288,25 +1583,30 @@
         past: "məkxik"
         imperative: "məkxuk"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0107"
+          transitivity: "transitive"
           meaning_en: "to make laugh"
           meaning_he: "להצחיק"
 
-- root: "l-t-x"
+- id: "r0070"
+  root: "l-t-x"
   stems:
-    - class: "I"
+    - id: "s0091"
+      stem: "I"
       bases:
         realis: "latox"
         irrealis: "latəx"
         past: "ltix"
         imperative: "ltux"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0108"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to glue oneself"
           meaning_he: "להידבק"
 
-    - class: "III"
+    - id: "s0092"
+      stem: "III"
       pretendant: "m-lt-x"
       bases:
         realis: "maltox"
@@ -1314,41 +1614,50 @@
         past: "məltix"
         imperative: "məltux"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0109"
+          transitivity: "transitive"
           meaning_en: "to stick something"
           meaning_he: "להדביק"
 
-- root: "l-t-y"
+- id: "r0071"
+  root: "l-t-y"
   stems:
-    - class: "I"
+    - id: "s0093"
+      stem: "I"
       bases:
         realis: "latoy"
         irrealis: "late"
         past: "lte"
         imperative: "lti"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0110"
+          transitivity: "transitive"
           meaning_en: "to lick"
           meaning_he: "ללקק"
 
-- root: "l-w-š"
+- id: "r0072"
+  root: "l-w-š"
   stems:
-    - class: "I"
+    - id: "s0094"
+      stem: "I"
       bases:
         realis: "liwaš"
         irrealis: "lawəš"
         past: "lwiš"
         imperative: "lwuš"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0111"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to dress up"
           meaning_he: "להתלבש"
-        - transitivity: "transitive"
+        - id: "m0112"
+          transitivity: "transitive"
           meaning_en: "to wear"
           meaning_he: "ללבוש"
 
-    - class: "III"
+    - id: "s0095"
+      stem: "III"
       pretendant: "m-lb-š"
       bases:
         realis: "malboš"
@@ -1356,249 +1665,320 @@
         past: "məlbiš"
         imperative: "məlbuš"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0113"
+          transitivity: "transitive"
           meaning_en: "to dress someone up"
           meaning_he: "להלביש"
-        - transitivity: "transitive"
+        - id: "m0114"
+          transitivity: "transitive"
           meaning_en: "to put clothes on someone"
           meaning_he: "להלביש"
 
-- root: "l-y-j"
+- id: "r0073"
+  root: "l-y-j"
   stems:
-    - class: "I"
+    - id: "s0096"
+      stem: "I"
       bases:
         realis: "liyaj"
         irrealis: "lej"
         past: "lij"
         imperative: "luj"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0115"
+          transitivity: "transitive"
           meaning_en: "to tread, to step on"
           meaning_he: "לדרוך"
 
-- root: "l-y-š"
+- id: "r0074"
+  root: "l-y-š"
   stems:
-    - class: "I"
+    - id: "s0097"
+      stem: "I"
       bases:
         realis: "liyaš"
         irrealis: "leš"
         past: "liš"
         imperative: "luš"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0116"
+          transitivity: "transitive"
           meaning_en: "to knead"
           meaning_he: "ללוש"
 
-- root: "m-h-n"
+- id: "r0075"
+  root: "m-h-n"
   stems:
-    - class: "I"
+    - id: "s0098"
+      stem: "I"
       bases:
         realis: "mahon"
         irrealis: "mahən"
         past: "mhin"
         imperative: "mhun"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0117"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to give an excuse"
           meaning_he: "לתרץ"
 
-- root: "m-h-y"
+- id: "r0076"
+  root: "m-h-y"
   stems:
-    - class: "I"
+    - id: "s0099"
+      stem: "I"
       bases:
         realis: "mahoy"
         irrealis: "mahe"
         past: "mhe"
         imperative: "mhi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0118"
+          transitivity: "transitive"
           meaning_en: "to erase"
           meaning_he: "למחוק"
-        - transitivity: "intransitive"
+
+    - id: "s0362"
+      stem: "II"
+      bases:
+        realis: "mahoy"
+        irrealis: "mahe"
+        past: "mhe"
+        imperative: "mhi"
+      meanings:
+        - id: "m0119"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to be erased"
           meaning_he: "להימחק"
 
-- root: "m-l-x"
+- id: "r0077"
+  root: "m-l-x"
   stems:
-    - class: "I"
+    - id: "s0100"
+      stem: "I"
       bases:
         realis: "malox"
         irrealis: "maləx"
         past: "mlix"
         imperative: "mlux"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0120"
+          transitivity: "transitive"
           meaning_en: "to salt"
           meaning_he: "להמליח"
 
-- root: "m-l-y"
+- id: "r0078"
+  root: "m-l-y"
   stems:
-    - class: "I"
+    - id: "s0101"
+      stem: "I"
       bases:
         realis: "maloy"
         irrealis: "male"
         past: "mle"
         imperative: "mli"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0121"
+          transitivity: "transitive"
           meaning_en: "to fill"
           meaning_he: "למלא"
 
-- root: "m-nd-y"
+- id: "r0079"
+  root: "m-nd-y"
   stems:
-    - class: "Q-I"
+    - id: "s0102"
+      stem: "Q-I"
       bases:
         realis: "mandoy"
         irrealis: "mande"
         past: "mənde"
         imperative: "məndi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0122"
+          transitivity: "transitive"
           meaning_en: "to make fall"
           meaning_he: "להשליך, להטיל"
 
-- root: "m-n-y"
+- id: "r0080"
+  root: "m-n-y"
   stems:
-    - class: "I"
+    - id: "s0103"
+      stem: "I"
       bases:
         realis: "manoy"
         irrealis: "mane"
         past: "mne"
         imperative: "mni"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0123"
+          transitivity: "transitive"
           meaning_en: "to count"
           meaning_he: "לספור"
-        - transitivity: "intransitive"
+
+    - id: "s0363"
+      stem: "II"
+      bases:
+        realis: "manoy"
+        irrealis: "mane"
+        past: "mne"
+        imperative: "mni"
+      meanings:
+        - id: "m0124"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to be counted"
           meaning_he: "להיספר"
 
-- root: "m-r-y"
+- id: "r0081"
+  root: "m-r-y"
   stems:
-    - class: "I"
+    - id: "s0104"
+      stem: "I"
       bases:
         realis: "maroy"
         irrealis: "mare"
         past: "mre"
         imperative: "mri"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0125"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to feel pain"
           meaning_he: "לכאוב"
-        - transitivity: "intransitive"
+        - id: "m0126"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to suffer"
           meaning_he: "לסבול"
 
-- root: "m-s-y"
+- id: "r0082"
+  root: "m-s-y"
   stems:
-    - class: "I"
+    - id: "s0105"
+      stem: "I"
       bases:
         realis: "masoy"
         irrealis: "mase"
         past: "mse"
         imperative: "msi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0127"
+          transitivity: "transitive"
           meaning_en: "to wash clothes"
           meaning_he: "לכבס"
 
-- root: "m-ṣ-y"
+- id: "r0083"
+  root: "m-ṣ-y"
   stems:
-    - class: "I"
+    - id: "s0106"
+      stem: "I"
       bases:
         realis: "maṣoy"
         irrealis: "maṣe"
         past: "mṣe"
         imperative: "mṣi"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0128"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to be able"
           meaning_he: "ליכול (להיות יכול)"
 
-- root: "m-š-x"
+- id: "r0084"
+  root: "m-š-x"
   stems:
-    - class: "I"
+    - id: "s0107"
+      stem: "I"
       bases:
         realis: "mašox"
         irrealis: "mašəx"
         past: "mšix"
         imperative: "mšux"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0129"
+          transitivity: "transitive"
           meaning_en: "to smear"
           meaning_he: "למרוח"
-        - transitivity: "transitive"
+        - id: "m0130"
+          transitivity: "transitive"
           meaning_en: "to anoint"
           meaning_he: "למשוח"
-        - transitivity: "transitive"
-          meaning_en: "to oil"
-          meaning_he: "לשמן"
 
-- root: "m-š-x"
+- id: "r0085"
+  root: "m-š-x"
   stems:
-    - class: "I"
+    - id: "s0108"
+      stem: "I"
       bases:
         realis: "mašox"
         irrealis: "mašəx"
         past: "mšix"
         imperative: "mšux"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0132"
+          transitivity: "transitive"
           meaning_en: "to pull slightly"
           meaning_he: "למשוך קליל"
 
-- root: "m-š-y"
+- id: "r0086"
+  root: "m-š-y"
   stems:
-    - class: "I"
+    - id: "s0109"
+      stem: "I"
       bases:
         realis: "mašoy"
         irrealis: "maše"
         past: "mše"
         imperative: "mši"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0133"
+          transitivity: "transitive"
           meaning_en: "to wipe"
           meaning_he: "לנגב"
 
-- root: "m-t-y"
+- id: "r0087"
+  root: "m-t-y"
   stems:
-    - class: "I"
+    - id: "s0110"
+      stem: "I"
       bases:
         realis: "matoy"
         irrealis: "mate"
         past: "mte"
         imperative: "mti"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0134"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to arrive"
           meaning_he: "להגיע"
-        - transitivity: "intransitive"
+        - id: "m0135"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to reach"
           meaning_he: "להגיע"
 
-- root: "m-w-y"
+- id: "r0088"
+  root: "m-w-y"
   stems:
-    - class: "I"
+    - id: "s0111"
+      stem: "I"
       bases:
         realis: "mawoy"
         irrealis: "mawe"
         past: "mwe"
         imperative: "mwi"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0136"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to become blue"
           meaning_he: "להכחיל (עצמי)"
 
-    - class: "III"
+    - id: "s0112"
+      stem: "III"
       pretendant: "m-mw-y"
       bases:
         realis: "mamwoy"
@@ -1606,24 +1986,35 @@
         past: "məmwe"
         imperative: "məmwi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0137"
+          transitivity: "transitive"
           meaning_en: "to make blue"
           meaning_he: "לגרום להכחיל"
 
-- root: "m-y-ṣ"
+- id: "r0089"
+  root: "m-y-ṣ"
   stems:
-    - class: "I"
+    - id: "s0113"
+      cf:
+        - id: "s0325"
+          relation: "synonym"
+      stem: "I"
       bases:
         realis: "miyaṣ"
         irrealis: "meṣ"
         past: "miṣ"
         imperative: "muṣ"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0138"
+          transitivity: "transitive"
           meaning_en: "to suckle, to nurse"
           meaning_he: "לינוק"
 
-    - class: "III"
+    - id: "s0114"
+      cf:
+        - id: "s0326"
+          relation: "synonym"
+      stem: "III"
       pretendant: "m-m-ṣ"
       bases:
         realis: "mamoṣ"
@@ -1631,82 +2022,100 @@
         past: "məmiṣ"
         imperative: "məmuṣ"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0139"
+          transitivity: "transitive"
           meaning_en: "to breastfeed, to nurse (a baby)"
           meaning_he: "להיניק"
 
-- root: "n-b-y"
+- id: "r0090"
+  root: "n-b-y"
   stems:
-    - class: "I"
+    - id: "s0115"
+      stem: "I"
       bases:
         realis: "naboy"
         irrealis: "nabe"
-        past: "nbē"
+        past: "nbe"
         imperative: "nbi"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0140"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to swell up, to inflate"
           meaning_he: "להתנפח"
 
-- root: "n-d-y"
+- id: "r0091"
+  root: "n-d-y"
   stems:
-    - class: "I"
+    - id: "s0116"
+      stem: "I"
       bases:
         realis: "nadoy"
         irrealis: "nade"
         past: "nde"
         imperative: "ndi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0141"
+          transitivity: "transitive"
           meaning_en: "to sign"
           meaning_he: "לחתום"
-        - transitivity: "transitive"
+        - id: "m0142"
+          transitivity: "transitive"
           meaning_en: "to seal"
           meaning_he: "לחתום"
 
-- root: "n-f-s"
+- id: "r0092"
+  root: "n-f-s"
   stems:
-    - class: "I"
+    - id: "s0117"
+      stem: "I"
       bases:
         realis: "nafos"
         irrealis: "nafəs"
         past: "nfis"
         imperative: "nfus"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0143"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to breathe"
           meaning_he: "לנשום"
 
-- root: "n-g-z"
+- id: "r0093"
+  root: "n-g-z"
   stems:
-    - class: "I"
+    - id: "s0118"
+      stem: "I"
       bases:
         realis: "nagoz"
         irrealis: "nagəz"
         past: "ngiz"
         imperative: "nguz"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0144"
+          transitivity: "transitive"
           meaning_en: "to take a bite"
           meaning_he: "לנגוס"
 
-- root: "n-h-r"
+- id: "r0094"
+  root: "n-h-r"
   stems:
-    - class: "I"
+    - id: "s0119"
+      stem: "I"
       bases:
         realis: "nahor"
         irrealis: "nahər"
         past: "nhir"
         imperative: "nhur"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0145"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to burn"
           meaning_he: "לבעור"
 
-    - class: "III"
+    - id: "s0120"
+      stem: "III"
       pretendant: "m-nh-r"
       bases:
         realis: "manhor"
@@ -1714,97 +2123,118 @@
         past: "mənhir"
         imperative: "mənhur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0146"
+          transitivity: "transitive"
           meaning_en: "to burn"
           meaning_he: "להבעיר"
 
-- root: "n-mn-m"
+- id: "r0095"
+  root: "n-mn-m"
   stems:
-    - class: "Q-I"
+    - id: "s0121"
+      stem: "Q-I"
       bases:
         realis: "namnom"
         irrealis: "namnəm"
         past: "nəmnim"
         imperative: "nəmnum"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0147"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to nap"
           meaning_he: "לנמנם"
 
-- root: "n-nd-y"
+- id: "r0096"
+  root: "n-nd-y"
   stems:
-    - class: "I"
+    - id: "s0122"
+      stem: "I"
       bases:
         realis: "nandoy"
         irrealis: "nande"
         past: "nənde"
         imperative: "nəndi"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0148"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to jump"
           meaning_he: "לקפוץ"
 
-- root: "n-p-ṣ"
+- id: "r0097"
+  root: "n-p-s"
   stems:
-    - class: "I"
+    - id: "s0123"
+      stem: "I"
       bases:
-        realis: "napoṣ"
-        irrealis: "napəṣ"
-        past: "npiṣ"
-        imperative: "npuṣ"
+        realis: "napos"
+        irrealis: "napəs"
+        past: "npis"
+        imperative: "npus"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0149"
+          transitivity: "transitive"
           meaning_en: "to shake, to dust off"
           meaning_he: "לנער"
 
-- root: "n-p-x"
+- id: "r0098"
+  root: "n-p-x"
   stems:
-    - class: "I"
+    - id: "s0124"
+      stem: "I"
       bases:
         realis: "napox"
         irrealis: "napəx"
         past: "npix"
         imperative: "npux"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0150"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to vomit"
           meaning_he: "להקיא"
 
-- root: "n-p-y"
+- id: "r0099"
+  root: "n-p-y"
   stems:
-    - class: "I"
+    - id: "s0125"
+      stem: "I"
       bases:
         realis: "napoy"
         irrealis: "nape"
         past: "npe"
         imperative: "npi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0151"
+          transitivity: "transitive"
           meaning_en: "to sift, to filter"
           meaning_he: "לנפות, לסנן"
 
-- root: "n-q-l"
+- id: "r0100"
+  root: "n-q-l"
   stems:
-    - class: "I"
+    - id: "s0126"
+      stem: "I"
       bases:
         realis: "naqol"
         irrealis: "naqəl"
         past: "nqil"
         imperative: "nqul"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0152"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to become thin, to become narrow"
           meaning_he: "להדקק, להפוך לצר"
-        - transitivity: "intransitive"
+        - id: "m0153"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to lose weight"
           meaning_he: "להרזות"
 
-    - class: "III"
+    - id: "s0127"
+      stem: "III"
       pretendant: "m-q-l"
       bases:
         realis: "maqol"
@@ -1812,98 +2242,120 @@
         past: "mqil"
         imperative: "mqul"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0154"
+          transitivity: "transitive"
           meaning_en: "to make thin, to make narrow"
           meaning_he: "לדקק, להפוך לצר"
-        - transitivity: "transitive"
+        - id: "m0155"
+          transitivity: "transitive"
           meaning_en: "to make lose weight"
           meaning_he: "להרזות"
 
-- root: "n-q-r"
+- id: "r0101"
+  root: "n-q-r"
   stems:
-    - class: "I"
+    - id: "s0128"
+      stem: "I"
       bases:
         realis: "naqor"
         irrealis: "naqər"
         past: "nqir"
         imperative: "nqur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0156"
+          transitivity: "transitive"
           meaning_en: "to peck"
           meaning_he: "לנקר"
 
-- root: "n-š-l"
+- id: "r0102"
+  root: "n-š-l"
   stems:
-    - class: "III"
+    - id: "s0129"
+      stem: "III"
       bases:
         realis: "manšol"
         irrealis: "manšəl"
         past: "mənšil"
         imperative: "mənšul"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0157"
+          transitivity: "transitive"
           meaning_en: "to catch cold"
           meaning_he: "להצטנן"
 
-- root: "n-š-q"
+- id: "r0103"
+  root: "n-š-q"
   stems:
-    - class: "I"
+    - id: "s0130"
+      stem: "I"
       bases:
         realis: "našoq"
         irrealis: "našəq"
         past: "nšiq"
         imperative: "nšuq"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0158"
+          transitivity: "transitive"
           meaning_en: "to kiss"
           meaning_he: "לנשק"
-        - transitivity: "intransitive"
+        - id: "m0159"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to make out"
           meaning_he: "להתנשק"
 
-- root: "n-š-x"
+- id: "r0104"
+  root: "n-š-x"
   stems:
-    - class: "I"
+    - id: "s0131"
+      stem: "I"
       bases:
         realis: "našox"
         irrealis: "našəx"
         past: "nšix"
         imperative: "nšux"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0160"
+          transitivity: "transitive"
           meaning_en: "to bite (someone)"
           meaning_he: "לנשוך (משיהו)"
 
-- root: "n-w-x"
+- id: "r0105"
+  root: "n-w-x"
   stems:
-    - class: "I"
+    - id: "s0132"
+      stem: "I"
       bases:
         realis: "niwax"
         irrealis: "nawəx"
         past: "nwix"
         imperative: "nwux"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0161"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to bark"
           meaning_he: "לנבוח"
 
-- root: "n-x-p"
+- id: "r0106"
+  root: "n-x-p"
   stems:
-    - class: "I"
+    - id: "s0133"
+      stem: "I"
       bases:
         realis: "naxop"
         irrealis: "naxəp"
         past: "nxip"
         imperative: "nxup"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0162"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to be ashamed"
           meaning_he: "להתבייש"
 
-    - class: "III"
+    - id: "s0134"
+      stem: "III"
       pretendant: "m-nx-p"
       bases:
         realis: "manxop"
@@ -1911,39 +2363,47 @@
         past: "mənxip"
         imperative: "mənxup"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0163"
+          transitivity: "transitive"
           meaning_en: "to shame"
           meaning_he: "לבייש"
 
-- root: "n-x-r"
+- id: "r0107"
+  root: "n-x-r"
   stems:
-    - class: "I"
+    - id: "s0135"
+      stem: "I"
       bases:
         realis: "naxor"
         irrealis: "naxər"
         past: "nxir"
         imperative: "nxur"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0164"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to snore"
           meaning_he: "לנחור"
 
-- root: "n-y-m"
+- id: "r0108"
+  root: "n-y-m"
   stems:
-    - class: "I"
+    - id: "s0136"
+      stem: "I"
       bases:
         realis: "niyam"
         irrealis: "nem"
         past: "nim"
         imperative: "num"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0165"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to sleep"
           meaning_he: "לישון"
 
-    - class: "III"
+    - id: "s0137"
+      stem: "III"
       pretendant: "m-n-m"
       bases:
         realis: "manom"
@@ -1951,29 +2411,35 @@
         past: "mnim"
         imperative: "mnum"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0166"
+          transitivity: "transitive"
           meaning_en: "to anesthetize, to make sleep"
           meaning_he: "להרדים"
 
-- root: "n-y-x"
+- id: "r0109"
+  root: "n-y-x"
   stems:
-    - class: "I"
+    - id: "s0138"
+      stem: "I"
       bases:
         realis: "niyax"
         irrealis: "nex"
         past: "nix"
         imperative: "nux"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0167"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to rest"
           meaning_he: "לנוח"
-        - transitivity: "intransitive"
+        - id: "m0168"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to relax"
           meaning_he: "להירגע"
 
-    - class: "III"
+    - id: "s0139"
+      stem: "III"
       pretendant: "m-n-x"
       bases:
         realis: "manox"
@@ -1981,10 +2447,12 @@
         past: "mnix"
         imperative: "mnux"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0169"
+          transitivity: "transitive"
           meaning_en: "to let go"
           meaning_he: "להניח (למשהו)"
-        - transitivity: "transitive"
+        - id: "m0170"
+          transitivity: "transitive"
           meaning_en: "to relax"
           meaning_he: "להרגיע"
       phrases:
@@ -1992,61 +2460,74 @@
           meaning_en: "R.I.P."
           meaning_he: "ז\\\"ל"
 
-- root: "p-č-y"
+- id: "r0110"
+  root: "p-č-y"
   stems:
-    - class: "I"
+    - id: "s0140"
+      stem: "I"
       bases:
         realis: "pačoy"
         irrealis: "pače"
         past: "pče"
         imperative: "pči"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0171"
+          transitivity: "transitive"
           meaning_en: "to squash"
           meaning_he: "למחוץ, למעוך"
 
-- root: "p-h-r"
+- id: "r0111"
+  root: "p-h-r"
   stems:
-    - class: "I"
+    - id: "s0141"
+      stem: "I"
       bases:
         realis: "pahor"
         irrealis: "pahər"
         past: "phir"
         imperative: "phur"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0172"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to yawn"
           meaning_he: "לפהק"
 
-- root: "p-lp-l"
+- id: "r0112"
+  root: "p-lp-l"
   stems:
-    - class: "Q-I"
+    - id: "s0142"
+      stem: "Q-I"
       bases:
         realis: "palpol"
         irrealis: "palpəl"
         past: "pəlpil"
         imperative: "pəlpul"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0173"
+          transitivity: "transitive"
           meaning_en: "to sprinkle"
           meaning_he: "לבזור, לבזוק, לפזר, לפורר לתוך משהו"
 
-- root: "p-l-t"
+- id: "r0113"
+  root: "p-l-t"
   stems:
-    - class: "I"
+    - id: "s0143"
+      stem: "I"
       bases:
         realis: "palot"
         irrealis: "palət"
         past: "plit"
         imperative: "plut"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0174"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to exit"
           meaning_he: "לצאת"
 
-    - class: "III"
+    - id: "s0144"
+      stem: "III"
       pretendant: "m-pl-t"
       bases:
         realis: "maplot"
@@ -2054,97 +2535,128 @@
         past: "məplit"
         imperative: "məplut"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0175"
+          transitivity: "transitive"
           meaning_en: "to take out"
           meaning_he: "להוציא"
 
-- root: "p-l-x"
+- id: "r0114"
+  root: "p-l-x"
   stems:
-    - class: "I"
+    - id: "s0145"
+      stem: "I"
       bases:
         realis: "palox"
         irrealis: "paləx"
         past: "plix"
         imperative: "plux"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0176"
+          transitivity: "transitive"
           meaning_en: "to open"
           meaning_he: "לפתוח"
 
-- root: "p-l-y"
+- id: "r0115"
+  root: "p-l-y"
   stems:
-    - class: "I"
+    - id: "s0146"
+      stem: "I"
       bases:
         realis: "paloy"
         irrealis: "pale"
         past: "ple"
         imperative: "pli"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0177"
+          transitivity: "transitive"
           meaning_en: "to divide"
           meaning_he: "לחלק"
-        - transitivity: "transitive"
+        - id: "m0178"
+          transitivity: "transitive"
           meaning_en: "to distribute"
           meaning_he: "לחלק"
 
-- root: "p-q-y"
+- id: "r0116"
+  root: "p-q-y"
   stems:
-    - class: "I"
+    - id: "s0147"
+      stem: "I"
       bases:
         realis: "paqoy"
         irrealis: "paqe"
         past: "pqe"
         imperative: "pqi"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0179"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to explode"
           meaning_he: "להתפוצץ"
 
-- root: "p-rč-q"
+- id: "r0117"
+  root: "p-rč-q"
   stems:
-    - class: "Q-I"
+    - id: "s0148"
+      stem: "Q-I"
       bases:
         realis: "parčoq"
         irrealis: "parčəq"
         past: "pərčiq"
         imperative: "pərčuq"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0180"
+          transitivity: "transitive"
           meaning_en: "to break into pieces"
           meaning_he: "להפריד לחתיכות"
 
-- root: "p-rt-f"
+- id: "r0118"
+  root: "p-rt-f"
   stems:
-    - class: "Q-I"
+    - id: "s0149"
+      stem: "Q-I"
       bases:
         realis: "partof"
         irrealis: "partəf"
         past: "pərtif"
         imperative: "pərtuf"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0181"
+          transitivity: "transitive"
           meaning_en: "to throw"
           meaning_he: "לזרוק"
 
-- root: "p-r-q"
+- id: "r0119"
+  root: "p-r-q"
   stems:
-    - class: "I"
+    - id: "s0150"
+      stem: "I"
       bases:
         realis: "paroq"
         irrealis: "parəq"
         past: "priq"
         imperative: "pruq"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0182"
+          transitivity: "transitive"
           meaning_en: "to finish"
           meaning_he: "לסיים"
-        - transitivity: "intransitive"
+
+    - id: "s0364"
+      stem: "II"
+      bases:
+        realis: "paroq"
+        irrealis: "parəq"
+        past: "priq"
+        imperative: "pruq"
+      meanings:
+        - id: "m0183"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to end"
           meaning_he: "להסתיים"
 
-    - class: "III"
+    - id: "s0151"
+      stem: "III"
       pretendant: "m-pr-q"
       bases:
         realis: "maproq"
@@ -2152,25 +2664,30 @@
         past: "məpriq"
         imperative: "məpruq"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0184"
+          transitivity: "transitive"
           meaning_en: "to complete"
           meaning_he: "להשלים"
 
-- root: "p-r-s"
+- id: "r0120"
+  root: "p-r-s"
   stems:
-    - class: "I"
+    - id: "s0152"
+      stem: "I"
       bases:
         realis: "paros"
         irrealis: "parəs"
         past: "pris"
         imperative: "prus"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0185"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to span oneself"
           meaning_he: "להתפרשׂ"
 
-    - class: "III"
+    - id: "s0153"
+      stem: "III"
       pretendant: "m-pr-s"
       bases:
         realis: "mapros"
@@ -2178,68 +2695,92 @@
         past: "məpris"
         imperative: "məprus"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0186"
+          transitivity: "transitive"
           meaning_en: "to spread something out"
           meaning_he: "לפרושׂ"
 
-- root: "p-r-t"
+- id: "r0121"
+  root: "p-r-t"
   stems:
-    - class: "I"
+    - id: "s0154"
+      stem: "I"
       bases:
         realis: "parot"
         irrealis: "parət"
         past: "prit"
         imperative: "prut"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0187"
+          transitivity: "transitive"
           meaning_en: "to untangle, to untie"
           meaning_he: "לפרום"
-        - transitivity: "intransitive"
+
+    - id: "s0365"
+      stem: "II"
+      bases:
+        realis: "parot"
+        irrealis: "parət"
+        past: "prit"
+        imperative: "prut"
+      meanings:
+        - id: "m0188"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to get untangled, to get untied"
           meaning_he: "להיפרם"
 
-- root: "p-r-x"
+- id: "r0122"
+  root: "p-r-x"
   stems:
-    - class: "I"
+    - id: "s0155"
+      stem: "I"
       bases:
         realis: "parox"
         irrealis: "parəx"
         past: "prix"
         imperative: "prux"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0189"
+          transitivity: "transitive"
           meaning_en: "to crush"
           meaning_he: "לפורר לפירורים"
 
-- root: "p-r-y"
+- id: "r0123"
+  root: "p-r-y"
   stems:
-    - class: "I"
+    - id: "s0156"
+      stem: "I"
       bases:
         realis: "paroy"
         irrealis: "pare"
         past: "pre"
         imperative: "pri"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0190"
+          transitivity: "transitive"
           meaning_en: "to split open"
           meaning_he: "לפעור"
 
-- root: "p-ṣ-x"
+- id: "r0124"
+  root: "p-ṣ-x"
   stems:
-    - class: "I"
+    - id: "s0157"
+      stem: "I"
       bases:
         realis: "paṣox"
         irrealis: "paṣəx"
         past: "pṣix"
         imperative: "pṣux"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0191"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to be happy"
           meaning_he: "לשמוח"
 
-    - class: "III"
+    - id: "s0158"
+      stem: "III"
       pretendant: "m-pṣ-x"
       bases:
         realis: "mapṣox"
@@ -2247,56 +2788,68 @@
         past: "məpṣix"
         imperative: "məpṣux"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0192"
+          transitivity: "transitive"
           meaning_en: "to cheer up"
           meaning_he: "לשמח"
 
-- root: "p-šp-š"
+- id: "r0125"
+  root: "p-šp-š"
   stems:
-    - class: "Q-I"
+    - id: "s0159"
+      stem: "Q-I"
       bases:
         realis: "pašpaš"
         irrealis: "pašpəš"
         past: "pəšpiš"
         imperative: "pəšpuš"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0193"
+          transitivity: "transitive"
           meaning_en: "to mash"
           meaning_he: "למעוך שוב ושוב"
 
-- root: "p-š-m"
+- id: "r0126"
+  root: "p-š-m"
   stems:
-    - class: "I"
+    - id: "s0160"
+      stem: "I"
       bases:
         realis: "pašom"
         irrealis: "pašəm"
         past: "pšim"
         imperative: "pšum"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0194"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to regret"
           meaning_he: "להתחרט"
 
-- root: "p-š-r"
+- id: "r0127"
+  root: "p-š-r"
   stems:
-    - class: "I"
+    - id: "s0161"
+      stem: "I"
       bases:
         realis: "pašor"
         irrealis: "pašər"
         past: "pšir"
         imperative: "pšur"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0195"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to thaw oneself"
           meaning_he: "לפשור"
-        - transitivity: "intransitive"
+        - id: "m0196"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to melt oneself"
           meaning_he: "להמס"
 
-    - class: "III"
+    - id: "s0162"
+      stem: "III"
       pretendant: "m-pš-r"
       bases:
         realis: "mapšor"
@@ -2304,28 +2857,34 @@
         past: "məpšir"
         imperative: "məpšur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0197"
+          transitivity: "transitive"
           meaning_en: "to thaw"
           meaning_he: "להפשיר"
-        - transitivity: "transitive"
+        - id: "m0198"
+          transitivity: "transitive"
           meaning_en: "to melt down"
           meaning_he: "להמיס"
 
-- root: "p-š-t"
+- id: "r0128"
+  root: "p-š-t"
   stems:
-    - class: "I"
+    - id: "s0163"
+      stem: "I"
       bases:
         realis: "pašot"
         irrealis: "pašət"
         past: "pšit"
         imperative: "pšut"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0199"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to undress oneself"
           meaning_he: "להתפשט"
 
-    - class: "III"
+    - id: "s0164"
+      stem: "III"
       pretendant: "m-pš-t"
       bases:
         realis: "mapšot"
@@ -2333,70 +2892,94 @@
         past: "məpšit"
         imperative: "məpšut"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0200"
+          transitivity: "transitive"
           meaning_en: "to undress someone"
           meaning_he: "להפשיט"
 
-- root: "p-š-x"
+- id: "r0129"
+  root: "p-š-x"
   stems:
-    - class: "I"
+    - id: "s0165"
+      stem: "I"
       bases:
         realis: "pašox"
         irrealis: "pašəx"
         past: "pšix"
         imperative: "pšux"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0201"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to stretch your body"
           meaning_he: "להתמתח"
 
-- root: "p-š-y"
+- id: "r0130"
+  root: "p-š-y"
   stems:
-    - class: "I"
+    - id: "s0166"
+      stem: "I"
       bases:
         realis: "pašoy"
         irrealis: "paše"
         past: "pše"
         imperative: "pši"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0202"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to blow softly"
           meaning_he: "לנפוח חרישית"
 
-- root: "p-t-x"
+- id: "r0131"
+  root: "p-t-x"
   stems:
-    - class: "I"
+    - id: "s0167"
+      stem: "I"
       bases:
         realis: "patox"
         irrealis: "patəx"
         past: "ptix"
         imperative: "ptux"
       meanings:
-        - transitivity: "intransitive"
-          telicity: "telic"
-          meaning_en: "to widen"
-          meaning_he: "להתחרב"
-        - transitivity: "transitive"
+        - id: "m0204"
+          transitivity: "transitive"
           meaning_en: "to widen"
           meaning_he: "להרחיב"
 
-- root: "p-y-l"
+    - id: "s0366"
+      stem: "II"
+      bases:
+        realis: "patox"
+        irrealis: "patəx"
+        past: "ptix"
+        imperative: "ptux"
+      meanings:
+        - id: "m0203"
+          transitivity: "intransitive"
+          telicity: "telic"
+          meaning_en: "to widen"
+          meaning_he: "להתחרב"
+
+- id: "r0132"
+  root: "p-y-l"
   stems:
-    - class: "I"
+    - id: "s0168"
+      stem: "I"
       bases:
         realis: "piyal"
         irrealis: "pel"
         past: "pil"
         imperative: "pul"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0205"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to fall"
           meaning_he: "ליפול"
 
-    - class: "III"
+    - id: "s0169"
+      stem: "III"
       pretendant: "m-p-l"
       bases:
         realis: "mapol"
@@ -2404,29 +2987,35 @@
         past: "mpil"
         imperative: "mpul"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0206"
+          transitivity: "transitive"
           meaning_en: "to make fall"
           meaning_he: "להפיל"
 
-- root: "p-y-r"
+- id: "r0133"
+  root: "p-y-r"
   stems:
-    - class: "I"
+    - id: "s0170"
+      stem: "I"
       bases:
         realis: "piyar"
         irrealis: "per"
         past: "pir"
         imperative: "pur"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0207"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to pass"
           meaning_he: "לעבור"
-        - transitivity: "intransitive"
+        - id: "m0208"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to cross"
           meaning_he: "לחצות"
 
-    - class: "III"
+    - id: "s0171"
+      stem: "III"
       pretendant: "m-p-r"
       bases:
         realis: "mapor"
@@ -2434,76 +3023,93 @@
         past: "mpir"
         imperative: "mpur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0209"
+          transitivity: "transitive"
           meaning_en: "to transfer"
           meaning_he: "להעביר"
 
-- root: "p-y-ṣ"
+- id: "r0134"
+  root: "p-y-ṣ"
   stems:
-    - class: "I"
+    - id: "s0172"
+      stem: "I"
       bases:
         realis: "piyaṣ"
         irrealis: "peṣ"
         past: "piṣ"
         imperative: "puṣ"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0210"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to become stricken with leprosy"
           meaning_he: "להצטרע"
 
-- root: "p-y-š"
+- id: "r0135"
+  root: "p-y-š"
   stems:
-    - class: "I"
+    - id: "s0173"
+      stem: "I"
       bases:
         realis: "piyaš"
         irrealis: "peš"
         past: "piš"
         imperative: "puš"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0211"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to stay"
           meaning_he: "להישאר"
-        - transitivity: "transitive"
+        - id: "m0212"
+          transitivity: "transitive"
           meaning_en: "to leave behind"
           meaning_he: "להשאיר"
 
-- root: "q-b-l"
+- id: "r0136"
+  root: "q-b-l"
   stems:
-    - class: "I"
+    - id: "s0174"
+      stem: "I"
       bases:
         realis: "qabol"
         irrealis: "qabəl"
         past: "qbil"
         imperative: "qbul"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0213"
+          transitivity: "transitive"
           meaning_en: "to receive"
           meaning_he: "לקבל"
-        - transitivity: "transitive"
+        - id: "m0214"
+          transitivity: "transitive"
           meaning_en: "to accept, to agree"
           meaning_he: "להסכים"
 
-- root: "q-l-l"
+- id: "r0137"
+  root: "q-l-l"
   stems:
-    - class: "I"
+    - id: "s0175"
+      stem: "I"
       bases:
         realis: "qalol"
         irrealis: "qaləl"
         past: "qlil"
         imperative: "qlul"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0215"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to become light (weight)"
           meaning_he: "להפוך לקל (משקל, עצמי)"
-        - transitivity: "intransitive"
+        - id: "m0216"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to become easy (not weight, to handle)"
           meaning_he: "להפוך לקל להתמודדות (עצמי)"
 
-    - class: "III"
+    - id: "s0176"
+      stem: "III"
       pretendant: "m-ql-l"
       bases:
         realis: "maqlol"
@@ -2511,81 +3117,99 @@
         past: "məqlil"
         imperative: "məqlul"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0217"
+          transitivity: "transitive"
           meaning_en: "to lighten (weight)"
           meaning_he: "להפוך משהו לקל (משקל)"
-        - transitivity: "transitive"
+        - id: "m0218"
+          transitivity: "transitive"
           meaning_en: "to make easy (not weight, to handle)"
           meaning_he: "להפוך משהו לקל (לא משקל, להתמודדות)"
 
-- root: "q-l-p"
+- id: "r0138"
+  root: "q-l-p"
   stems:
-    - class: "I"
+    - id: "s0177"
+      stem: "I"
       bases:
         realis: "qalop"
         irrealis: "qaləp"
         past: "qlip"
         imperative: "qlup"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0219"
+          transitivity: "transitive"
           meaning_en: "to peel"
           meaning_he: "לקלף"
 
-- root: "q-l-w"
+- id: "r0139"
+  root: "q-l-w"
   stems:
-    - class: "I"
+    - id: "s0178"
+      stem: "I"
       bases:
         realis: "qalow"
         irrealis: "qaləw"
         past: "qliw"
         imperative: "qluw"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0220"
+          transitivity: "transitive"
           meaning_en: "to clean"
           meaning_he: "לנקות"
 
-- root: "q-l-w"
+- id: "r0270"
+  root: "q-l-y"
   stems:
-    - class: "I"
+    - id: "s0378"
+      stem: "I"
       bases:
-        realis: "qalow"
-        irrealis: "qaləw"
-        past: "qliw"
-        imperative: "qluw"
+        realis: "qaloy"
+        irrealis: "qale"
+        past: "qle"
+        imperative: "qli"
       meanings:
-        - transitivity: "transitive"
-          meaning_en: "to clean"
-          meaning_he: "לנקות"
+        - id: "m0914"
+          transitivity: "transitive"
+          meaning_en: "to fry"
+          meaning_he: "לטגן"
 
-- root: "q-mṣ-n"
+- id: "r0140"
+  root: "q-mṣ-n"
   stems:
-    - class: "Q-I"
+    - id: "s0179"
+      stem: "Q-I"
       bases:
         realis: "qamṣon"
         irrealis: "qamṣən"
         past: "qmṣin"
         imperative: "qəmṣun"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0221"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to be stingy"
           meaning_he: "להתקמצן"
 
-- root: "q-m-y"
+- id: "r0141"
+  root: "q-m-y"
   stems:
-    - class: "I"
+    - id: "s0180"
+      stem: "I"
       bases:
         realis: "qamoy"
         irrealis: "qame"
         past: "qme"
         imperative: "qmi"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0222"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to high"
           meaning_he: "לגבוה"
 
-    - class: "III"
+    - id: "s0181"
+      stem: "III"
       pretendant: "m-qm-y"
       bases:
         realis: "maqmoy"
@@ -2593,38 +3217,46 @@
         past: "məqme"
         imperative: "məqmi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0223"
+          transitivity: "transitive"
           meaning_en: "to heighten"
           meaning_he: "להגביה"
 
-- root: "q-n-š"
+- id: "r0142"
+  root: "q-n-š"
   stems:
-    - class: "I"
+    - id: "s0182"
+      stem: "I"
       bases:
         realis: "qanoš"
         irrealis: "qanəš"
         past: "qniš"
         imperative: "qnuš"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0224"
+          transitivity: "transitive"
           meaning_en: "to sweep"
           meaning_he: "לטאטא"
 
-- root: "q-n-y"
+- id: "r0143"
+  root: "q-n-y"
   stems:
-    - class: "I"
+    - id: "s0183"
+      stem: "I"
       bases:
         realis: "qanoy"
         irrealis: "qane"
         past: "qne"
         imperative: "qni"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0225"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to become green"
           meaning_he: "להתיירק"
 
-    - class: "III"
+    - id: "s0184"
+      stem: "III"
       pretendant: "m-qn-y"
       bases:
         realis: "maqnoy"
@@ -2632,25 +3264,30 @@
         past: "məqne"
         imperative: "məqni"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0226"
+          transitivity: "transitive"
           meaning_en: "to make green"
           meaning_he: "להפוך (משהו) לירוק"
 
-- root: "q-r-x"
+- id: "r0144"
+  root: "q-r-x"
   stems:
-    - class: "I"
+    - id: "s0185"
+      stem: "I"
       bases:
         realis: "qarox"
         irrealis: "qarəx"
         past: "qrix"
         imperative: "qrux"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0227"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to fade"
           meaning_he: "לדהות"
 
-    - class: "III"
+    - id: "s0186"
+      stem: "III"
       pretendant: "m-qr-x"
       bases:
         realis: "maqrox"
@@ -2658,105 +3295,148 @@
         past: "məqrix"
         imperative: "məqruḫ"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0228"
+          transitivity: "transitive"
           meaning_en: "to fade"
           meaning_he: "להדהות"
-        - transitivity: "transitive"
+        - id: "m0229"
+          transitivity: "transitive"
           meaning_en: "to rub clean"
           meaning_he: "לנקות כליל"
 
-- root: "q-r-y"
+- id: "r0145"
+  root: "q-r-y"
   stems:
-    - class: "I"
+    - id: "s0187"
+      stem: "I"
       bases:
         realis: "qaroy"
         irrealis: "qare"
         past: "qre"
         imperative: "qri"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0230"
+          transitivity: "transitive"
           meaning_en: "to read"
           meaning_he: "לקרוא"
 
-- root: "q-t-r"
+- id: "r0146"
+  root: "q-t-r"
   stems:
-    - class: "I"
+    - id: "s0188"
+      stem: "I"
       bases:
         realis: "qator"
         irrealis: "qatər"
         past: "qtir"
         imperative: "qtur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0231"
+          transitivity: "transitive"
           meaning_en: "to tie"
           meaning_he: "לקשור"
 
-- root: "q-t-y"
+- id: "r0147"
+  root: "q-t-y"
   stems:
-    - class: "I"
+    - id: "s0189"
+      stem: "I"
       bases:
         realis: "qatoy"
         irrealis: "qate"
         past: "qte"
         imperative: "qti"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0232"
+          transitivity: "transitive"
           meaning_en: "to amputate"
           meaning_he: "לקטוע"
-        - transitivity: "intransitive"
+        - id: "m0234"
+          transitivity: "transitive"
+          meaning_en: "to cut"
+          meaning_he: "לחתוך"
+        - id: "m0236"
+          transitivity: "transitive"
+          meaning_en: "to slice"
+          meaning_he: "לפרוס"
+        - id: "m0237"
+          transitivity: "transitive"
+          meaning_en: "to pick, to pluck"
+          meaning_he: "לקטוף"
+
+    - id: "s0367"
+      stem: "II"
+      bases:
+        realis: "qatoy"
+        irrealis: "qate"
+        past: "qte"
+        imperative: "qti"
+      meanings:
+        - id: "m0233"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to get amputated"
           meaning_he: "להקטע"
-        - transitivity: "transitive"
-          meaning_en: "to cut"
-          meaning_he: "לחתוך"
-        - transitivity: "intransitive"
+        - id: "m0235"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to get cut"
           meaning_he: "להיחתך"
-        - transitivity: "transitive"
-          meaning_en: "to slice"
-          meaning_he: "לפרוס"
-        - transitivity: "transitive"
-          meaning_en: "to pick, to pluck"
-          meaning_he: "לקטוף"
-        - transitivity: "intransitive"
+        - id: "m0238"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to get sliced"
           meaning_he: "להיפרס"
 
-- root: "q-w-r"
+- id: "r0148"
+  root: "q-w-r"
   stems:
-    - class: "I"
+    - id: "s0190"
+      stem: "I"
       bases:
         realis: "qawor"
         irrealis: "qawər"
         past: "qwir"
         imperative: "qwur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0239"
+          transitivity: "transitive"
           meaning_en: "to bury"
           meaning_he: "לקבור"
-        - transitivity: "intransitive"
+
+    - id: "s0368"
+      stem: "II"
+      bases:
+        realis: "qawor"
+        irrealis: "qawər"
+        past: "qwir"
+        imperative: "qwur"
+      meanings:
+        - id: "m0240"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to get buried"
           meaning_he: "להיקבר"
 
-- root: "q-w-y"
+- id: "r0149"
+  root: "q-w-y"
   stems:
-    - class: "I"
+    - id: "s0191"
+      stem: "I"
       bases:
         realis: "qawoy"
         irrealis: "qawe"
         past: "qwe"
         imperative: "qwi"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0241"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to strengthen oneself"
           meaning_he: "להתחזק"
 
-    - class: "III"
+    - id: "s0192"
+      stem: "III"
       pretendant: "m-qw-y"
       bases:
         realis: "maqwoy"
@@ -2764,32 +3444,39 @@
         past: "məqwe"
         imperative: "məqwi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0242"
+          transitivity: "transitive"
           meaning_en: "to strengthen"
           meaning_he: "לחזק"
-        - transitivity: "transitive"
+        - id: "m0243"
+          transitivity: "transitive"
           meaning_en: "to make strong"
           meaning_he: "לחזק"
 
-- root: "q-y-m"
+- id: "r0150"
+  root: "q-y-m"
   stems:
-    - class: "I"
+    - id: "s0193"
+      stem: "I"
       bases:
         realis: "qiyam"
         irrealis: "qem"
         past: "qim"
         imperative: "qum"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0244"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to stand up"
           meaning_he: "לקום"
-        - transitivity: "intransitive"
+        - id: "m0245"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to become established"
           meaning_he: "להתווסד"
 
-    - class: "III"
+    - id: "s0194"
+      stem: "III"
       pretendant: "m-q-m"
       bases:
         realis: "maqom"
@@ -2797,44 +3484,54 @@
         past: "mqim"
         imperative: "mqum"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0246"
+          transitivity: "transitive"
           meaning_en: "to make stand"
           meaning_he: "להקים, להעמיד"
-        - transitivity: "transitive"
+        - id: "m0247"
+          transitivity: "transitive"
           meaning_en: "to establish"
           meaning_he: "להקים, לייסד"
 
-- root: "q-y-p"
+- id: "r0151"
+  root: "q-y-p"
   stems:
-    - class: "I"
+    - id: "s0195"
+      stem: "I"
       bases:
         realis: "qiyap"
         irrealis: "qep"
         past: "qip"
         imperative: "qup"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0248"
+          transitivity: "transitive"
           meaning_en: "to hit"
           meaning_he: "לפגוע"
-        - transitivity: "transitive"
+        - id: "m0249"
+          transitivity: "transitive"
           meaning_en: "to offend"
           meaning_he: "להעליב"
 
-- root: "q-y-r"
+- id: "r0152"
+  root: "q-y-r"
   stems:
-    - class: "I"
+    - id: "s0196"
+      stem: "I"
       bases:
         realis: "qiyar"
         irrealis: "qer"
         past: "qir"
         imperative: "qur"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0250"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to cool down"
           meaning_he: "להתקרר"
 
-    - class: "III"
+    - id: "s0197"
+      stem: "III"
       pretendant: "m-q-r"
       bases:
         realis: "maqor"
@@ -2842,38 +3539,46 @@
         past: "mqir"
         imperative: "mqur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0251"
+          transitivity: "transitive"
           meaning_en: "to cool"
           meaning_he: "לקרר"
 
-- root: "q-y-ṣ"
+- id: "r0153"
+  root: "q-y-ṣ"
   stems:
-    - class: "I"
+    - id: "s0198"
+      stem: "I"
       bases:
         realis: "qiyaṣ"
         irrealis: "qeṣ"
         past: "qiṣ"
         imperative: "quṣ"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0252"
+          transitivity: "transitive"
           meaning_en: "to cut short, to trim"
           meaning_he: "לקצוץ, לגזום"
 
-- root: "r-b-y"
+- id: "r0154"
+  root: "r-b-y"
   stems:
-    - class: "I"
+    - id: "s0199"
+      stem: "I"
       bases:
         realis: "raboy"
         irrealis: "rabe"
         past: "rbe"
         imperative: "rbi"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0253"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to multiply oneself, to increase oneself"
           meaning_he: "להתרבות"
 
-    - class: "III"
+    - id: "s0200"
+      stem: "III"
       pretendant: "m-rb-y"
       bases:
         realis: "marboy"
@@ -2881,25 +3586,30 @@
         past: "mərbe"
         imperative: "mərbi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0254"
+          transitivity: "transitive"
           meaning_en: "to multiply something, to increase something"
           meaning_he: "להרבות"
 
-- root: "r-d-x"
+- id: "r0155"
+  root: "r-d-x"
   stems:
-    - class: "I"
+    - id: "s0201"
+      stem: "I"
       bases:
         realis: "radox"
         irrealis: "radəx"
         past: "rdix"
         imperative: "rdux"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0255"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to become boiled"
           meaning_he: "לרתוח"
 
-    - class: "III"
+    - id: "s0202"
+      stem: "III"
       pretendant: "m-rd-x"
       bases:
         realis: "mardox"
@@ -2907,25 +3617,30 @@
         past: "mərdix"
         imperative: "mərdux"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0256"
+          transitivity: "transitive"
           meaning_en: "to boil"
           meaning_he: "להרתיח"
 
-- root: "r-h-t"
+- id: "r0156"
+  root: "r-h-t"
   stems:
-    - class: "I"
+    - id: "s0203"
+      stem: "I"
       bases:
         realis: "rahot"
         irrealis: "rahət"
         past: "rhit"
         imperative: "rhut"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0257"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to ease"
           meaning_he: "להרגיש הקלה"
 
-    - class: "III"
+    - id: "s0204"
+      stem: "III"
       pretendant: "m-rh-t"
       bases:
         realis: "marhot"
@@ -2933,52 +3648,63 @@
         past: "mərhit"
         imperative: "mərhut"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0258"
+          transitivity: "transitive"
           meaning_en: "to ease"
           meaning_he: "לגרום להרגשת הקלה"
 
-- root: "r-k-w"
+- id: "r0157"
+  root: "r-k-w"
   stems:
-    - class: "I"
+    - id: "s0205"
+      stem: "I"
       bases:
         realis: "rakow"
         irrealis: "rakəw"
         past: "rkiw"
         imperative: "rkuw"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0259"
+          transitivity: "transitive"
           meaning_en: "to ride"
           meaning_he: "לרכב"
 
-- root: "r-m-z"
+- id: "r0158"
+  root: "r-m-z"
   stems:
-    - class: "I"
+    - id: "s0206"
+      stem: "I"
       bases:
         realis: "ramoz"
         irrealis: "raməz"
         past: "rmiz"
         imperative: "rmuz"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0260"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to wink (with an eye)"
           meaning_he: "לקרוץ (עם העין)"
 
-- root: "r-p-y"
+- id: "r0159"
+  root: "r-p-y"
   stems:
-    - class: "I"
+    - id: "s0207"
+      stem: "I"
       bases:
         realis: "rapoy"
         irrealis: "rape"
         past: "rpe"
         imperative: "rpi"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0261"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to get bigger"
           meaning_he: "לגדול (להגדיל ממדים)"
 
-    - class: "III"
+    - id: "s0208"
+      stem: "III"
       pretendant: "m-rp-y"
       bases:
         realis: "marpoy"
@@ -2986,25 +3712,30 @@
         past: "mərpe"
         imperative: "mərpi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0262"
+          transitivity: "transitive"
           meaning_en: "to make big"
           meaning_he: "להגדיל"
 
-- root: "r-q-l"
+- id: "r0160"
+  root: "r-q-l"
   stems:
-    - class: "I"
+    - id: "s0209"
+      stem: "I"
       bases:
         realis: "raqol"
         irrealis: "raqəl"
         past: "rqil"
         imperative: "rqul"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0263"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to dance"
           meaning_he: "לרקוד"
 
-    - class: "III"
+    - id: "s0210"
+      stem: "III"
       pretendant: "m-rq-l"
       bases:
         realis: "marqol"
@@ -3012,42 +3743,66 @@
         past: "mərqil"
         imperative: "mərqul"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0264"
+          transitivity: "transitive"
           meaning_en: "to make dance"
           meaning_he: "להרקיד"
 
-- root: "r-t-w"
+- id: "r0161"
+  root: "r-t-w"
   stems:
-    - class: "I"
+    - id: "s0211"
+      cf:
+        - id: "s0276"
+          relation: "synonym"
+      stem: "I"
       bases:
         realis: "ratow"
         irrealis: "ratəw"
         past: "rtiw"
         imperative: "rtuw"
       meanings:
-        - transitivity: "intransitive"
-          telicity: "telic"
-          meaning_en: "to get wet"
-          meaning_he: "להרטב"
-        - transitivity: "transitive"
+        - id: "m0266"
+          transitivity: "transitive"
           meaning_en: "to wet, to make wet"
           meaning_he: "להרטיב"
 
-- root: "r-w-y"
+    - id: "s0369"
+      cf:
+        - id: "s0371"
+          relation: "synonym"
+      stem: "II"
+      bases:
+        realis: "ratow"
+        irrealis: "ratəw"
+        past: "rtiw"
+        imperative: "rtuw"
+      meanings:
+        - id: "m0265"
+          transitivity: "intransitive"
+          telicity: "telic"
+          meaning_en: "to get wet"
+          meaning_he: "להרטב"
+
+- id: "r0162"
+  root: "r-w-y"
   stems:
-    - class: "I"
+    - id: "s0212"
+      stem: "I"
       bases:
         realis: "rawoy"
         irrealis: "rawe"
         past: "rwe"
         imperative: "rwi"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0267"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to grow up"
           meaning_he: "להתבגר"
 
-    - class: "III"
+    - id: "s0213"
+      stem: "III"
       pretendant: "m-rw-y"
       bases:
         realis: "marwoy"
@@ -3055,43 +3810,53 @@
         past: "mərwe"
         imperative: "mərwi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0268"
+          transitivity: "transitive"
           meaning_en: "to make grow"
           meaning_he: "לבגר"
-        - transitivity: "transitive"
+        - id: "m0269"
+          transitivity: "transitive"
           meaning_en: "to raise"
           meaning_he: "לגדל"
 
-- root: "r-y-q"
+- id: "r0163"
+  root: "r-y-q"
   stems:
-    - class: "I"
+    - id: "s0214"
+      stem: "I"
       bases:
         realis: "riyaq"
         irrealis: "req"
         past: "riq"
         imperative: "ruq"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0270"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to spit"
           meaning_he: "לירוק"
 
-- root: "r-y-s"
+- id: "r0164"
+  root: "r-y-s"
   stems:
-    - class: "I"
+    - id: "s0215"
+      stem: "I"
       bases:
         realis: "riyas"
         irrealis: "res"
         past: "ris"
         imperative: "rus"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0271"
+          transitivity: "transitive"
           meaning_en: "to press, to squeeze"
           meaning_he: "ללחוץ, לסחוט"
 
-- root: "r-y-s"
+- id: "r0165"
+  root: "r-y-s"
   stems:
-    - class: "III"
+    - id: "s0216"
+      stem: "III"
       pretendant: "m-r-s"
       bases:
         realis: "maros"
@@ -3099,25 +3864,30 @@
         past: "mris"
         imperative: "mrus"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0272"
+          transitivity: "transitive"
           meaning_en: "to spray, to sprinkle"
           meaning_he: "לרסס, להתיז"
 
-- root: "r-y-š"
+- id: "r0166"
+  root: "r-y-š"
   stems:
-    - class: "I"
+    - id: "s0217"
+      stem: "I"
       bases:
         realis: "riyaš"
         irrealis: "reš"
         past: "riš"
         imperative: "ruš"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0273"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to wake up"
           meaning_he: "להתעורר"
 
-    - class: "III"
+    - id: "s0218"
+      stem: "III"
       pretendant: "m-r-š"
       bases:
         realis: "maroš"
@@ -3125,39 +3895,47 @@
         past: "mriš"
         imperative: "mruš"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0274"
+          transitivity: "transitive"
           meaning_en: "to wake someone up"
           meaning_he: "להעיר"
 
-- root: "r-y-t"
+- id: "r0167"
+  root: "r-y-t"
   stems:
-    - class: "I"
+    - id: "s0219"
+      stem: "I"
       bases:
         realis: "riyat"
         irrealis: "ret"
         past: "rit"
         imperative: "rut"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0275"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to tremble, to shiver, to vibrate"
           meaning_he: "לרעוד, לרטוט"
 
-- root: "r-y-x"
+- id: "r0168"
+  root: "r-y-x"
   stems:
-    - class: "I"
+    - id: "s0220"
+      stem: "I"
       bases:
         realis: "riyax"
         irrealis: "rex"
         past: "rix"
         imperative: "rux"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0276"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to smell"
           meaning_he: "להפיץ ריח, להריח"
 
-    - class: "III"
+    - id: "s0221"
+      stem: "III"
       pretendant: "m-r-x"
       bases:
         realis: "marox"
@@ -3165,25 +3943,30 @@
         past: "mrix"
         imperative: "mrux"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0277"
+          transitivity: "transitive"
           meaning_en: "to smell, to sniff"
           meaning_he: "להריח, להסניף"
 
-- root: "r-y-y"
+- id: "r0169"
+  root: "r-y-y"
   stems:
-    - class: "I"
+    - id: "s0222"
+      stem: "I"
       bases:
         realis: "rayoy"
         irrealis: "raye"
         past: "rye"
         imperative: "ryi"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0278"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to graze"
           meaning_he: "לרעות (עצמי)"
 
-    - class: "III"
+    - id: "s0223"
+      stem: "III"
       pretendant: "m-ry-y"
       bases:
         realis: "maryoy"
@@ -3191,25 +3974,30 @@
         past: "mərye"
         imperative: "məryi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0279"
+          transitivity: "transitive"
           meaning_en: "to herd"
           meaning_he: "לרעות (צאן)"
 
-- root: "s-k-r"
+- id: "r0170"
+  root: "s-k-r"
   stems:
-    - class: "I"
+    - id: "s0224"
+      stem: "I"
       bases:
         realis: "sakor"
         irrealis: "sakər"
         past: "skir"
         imperative: "skur"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0280"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to get drunk, to become intoxicated"
           meaning_he: "להשתכר"
 
-    - class: "III"
+    - id: "s0225"
+      stem: "III"
       pretendant: "m-sk-r"
       bases:
         realis: "maskor"
@@ -3217,13 +4005,16 @@
         past: "məskir"
         imperative: "məskur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0281"
+          transitivity: "transitive"
           meaning_en: "to make drunk, to intoxicate"
           meaning_he: "לשכר"
 
-- root: "s-k-r"
+- id: "r0171"
+  root: "s-k-r"
   stems:
-    - class: "III"
+    - id: "s0226"
+      stem: "III"
       pretendant: "m-sk-r"
       bases:
         realis: "maskor"
@@ -3231,33 +4022,40 @@
         past: "məskir"
         imperative: "məskur"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0282"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to get lost"
           meaning_he: "ללכת לאיבוד"
-        - transitivity: "transitive"
+        - id: "m0283"
+          transitivity: "transitive"
           meaning_en: "to lose (something/someone)"
           meaning_he: "לאבד"
 
-- root: "s-m-q"
+- id: "r0172"
+  root: "s-m-q"
   stems:
-    - class: "I"
+    - id: "s0227"
+      stem: "I"
       bases:
         realis: "samoq"
         irrealis: "saməq"
         past: "smiq"
         imperative: "smuq"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0284"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to blush"
           meaning_he: "להסמיק"
-        - transitivity: "intransitive"
+        - id: "m0285"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to get red"
           meaning_he: "להאדים (עצמי)"
 
-    - class: "III"
+    - id: "s0228"
+      stem: "III"
       pretendant: "m-sm-q"
       bases:
         realis: "masmoq"
@@ -3265,50 +4063,61 @@
         past: "məsmik"
         imperative: "məsmuq"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0286"
+          transitivity: "transitive"
           meaning_en: "to make blush"
           meaning_he: "להסמיק"
-        - transitivity: "transitive"
+        - id: "m0287"
+          transitivity: "transitive"
           meaning_en: "to make red"
           meaning_he: "לגרום להאדים"
 
-- root: "s-m-x"
+- id: "r0173"
+  root: "s-m-x"
   stems:
-    - class: "I"
+    - id: "s0229"
+      stem: "I"
       bases:
         realis: "samox"
         irrealis: "saməx"
         past: "smix"
         imperative: "smux"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0288"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to wait"
           meaning_he: "לחכות"
-        - transitivity: "intransitive"
+        - id: "m0289"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to stand"
           meaning_he: "לעמוד"
-        - transitivity: "intransitive"
+        - id: "m0290"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to stop"
           meaning_he: "לעצור"
 
-- root: "s-n-q"
+- id: "r0174"
+  root: "s-n-q"
   stems:
-    - class: "I"
+    - id: "s0230"
+      stem: "I"
       bases:
         realis: "sanəq"
         irrealis: "sanəq"
         past: "sniq"
         imperative: "snuq"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0291"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to need"
           meaning_he: "להזדקק, להצטרך"
 
-    - class: "III"
+    - id: "s0231"
+      stem: "III"
       pretendant: "m-sn-q"
       bases:
         realis: "masnoq"
@@ -3316,65 +4125,67 @@
         past: "məsmiq"
         imperative: "məsmuq"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0292"
+          transitivity: "transitive"
           meaning_en: "to necessitate"
           meaning_he: "להצריך"
 
-- root: "s-rs-t"
+- id: "r0176"
+  root: "s-r-d"
   stems:
-    - class: "I"
-      bases:
-        realis: "sarsot"
-        irrealis: "sarsət"
-        past: "srsit"
-        imperative: "srsut"
-      meanings:
-        - transitivity: "transitive"
-          meaning_en: "to jolt"
-          meaning_he: "לטלטל"
-
-- root: "s-r-d"
-  stems:
-    - class: "I"
+    - id: "s0233"
+      stem: "I"
       bases:
         realis: "sarod"
         irrealis: "sarəd"
         past: "srid"
         imperative: "srud"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0294"
+          transitivity: "transitive"
           meaning_en: "to sway"
           meaning_he: "לנענע"
 
-- root: "s-r-g"
+- id: "r0177"
+  root: "s-r-g"
   stems:
-    - class: "I"
+    - id: "s0234"
+      cf:
+        - id: "s0349"
+          relation: "synonym"
+      stem: "I"
       bases:
         realis: "sarog"
         irrealis: "sarəg"
         past: "srig"
         imperative: "srug"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0295"
+          transitivity: "transitive"
           meaning_en: "to knit"
           meaning_he: "לסרוג"
 
-- root: "s-r-q"
+- id: "r0178"
+  root: "s-r-q"
   stems:
-    - class: "I"
+    - id: "s0235"
+      stem: "I"
       bases:
         realis: "saroq"
         irrealis: "sarəq"
         past: "sriq"
         imperative: "sruq"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0296"
+          transitivity: "transitive"
           meaning_en: "to comb"
           meaning_he: "לסרק"
 
-- root: "s-r-y"
+- id: "r0179"
+  root: "s-r-y"
   stems:
-    - class: "III"
+    - id: "s0236"
+      stem: "III"
       pretendant: "m-sr-y"
       bases:
         realis: "masroy"
@@ -3382,14 +4193,17 @@
         past: "məsre"
         imperative: "məsri"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0297"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to stink"
           meaning_he: "להסריח"
 
-- root: "s-t-r"
+- id: "r0180"
+  root: "s-t-r"
   stems:
-    - class: "III"
+    - id: "s0237"
+      stem: "III"
       pretendant: "m-st-r"
       bases:
         realis: "mastor"
@@ -3397,31 +4211,38 @@
         past: "məstir"
         imperative: "məstur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0298"
+          transitivity: "transitive"
           meaning_en: "to slap"
           meaning_he: "לסטור"
 
-- root: "s-w-y"
+- id: "r0181"
+  root: "s-w-y"
   stems:
-    - class: "I"
+    - id: "s0238"
+      stem: "I"
       bases:
         realis: "sawoy"
         irrealis: "sawe"
         past: "swe"
         imperative: "swi"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0299"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to be full (from food)"
           meaning_he: "לשבוע"
-        - transitivity: "intransitive"
+        - id: "m0300"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to get full of something"
           meaning_he: "להמאס"
 
-- root: "s-y-y"
+- id: "r0182"
+  root: "s-y-y"
   stems:
-    - class: "III"
+    - id: "s0239"
+      stem: "III"
       pretendant: "m-sy-y"
       bases:
         realis: "masyoy"
@@ -3429,134 +4250,162 @@
         past: "məsye"
         imperative: "məsyi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0301"
+          transitivity: "transitive"
           meaning_en: "to help"
           meaning_he: "לעזור, לסייע"
 
-- root: "ṣ-l-y"
+- id: "r0183"
+  root: "ṣ-l-y"
   stems:
-    - class: "I"
+    - id: "s0240"
+      stem: "I"
       bases:
         realis: "ṣaloy"
         irrealis: "ṣale"
         past: "ṣle"
         imperative: "ṣli"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0302"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to pray"
           meaning_he: "להתפלל"
 
-- root: "ṣ-m-y"
+- id: "r0184"
+  root: "ṣ-m-y"
   stems:
-    - class: "I"
+    - id: "s0241"
+      stem: "I"
       bases:
         realis: "ṣamoy"
         irrealis: "ṣame"
         past: "ṣme"
         imperative: "ṣmi"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0303"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to be thirsty"
           meaning_he: "להיות צמא"
 
-- root: "ṣ-p-y"
+- id: "r0185"
+  root: "ṣ-p-y"
   stems:
-    - class: "I"
+    - id: "s0242"
+      stem: "I"
       bases:
         realis: "ṣapoy"
         irrealis: "ṣape"
         past: "ṣpe"
         imperative: "ṣpi"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0304"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to become filtered (liquid), to become strained (liquid)"
           meaning_he: "להפוך למסונן (נוזל)"
 
-    - class: "III"
+    - id: "s0243"
+      stem: "III"
       bases:
         realis: "maṣpoy"
         irrealis: "maṣpe"
         past: "məṣpe"
         imperative: "məṣpi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0305"
+          transitivity: "transitive"
           meaning_en: "to strain (liquid), to filter (liquid)"
           meaning_he: "לסנן (נוזל)"
 
-- root: "ṣ-r-x"
+- id: "r0186"
+  root: "ṣ-r-x"
   stems:
-    - class: "I"
+    - id: "s0244"
+      stem: "I"
       bases:
         realis: "ṣarox"
         irrealis: "ṣarəx"
         past: "ṣrix"
         imperative: "ṣrux"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0306"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to scream"
           meaning_he: "לצעוק"
 
-- root: "ṣ-r-y"
+- id: "r0187"
+  root: "ṣ-r-y"
   stems:
-    - class: "I"
+    - id: "s0245"
+      stem: "I"
       bases:
         realis: "ṣaroy"
         irrealis: "ṣare"
         past: "ṣre"
         imperative: "ṣri"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0307"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to do evil"
           meaning_he: "להרע"
 
-- root: "ṣ-y-m"
+- id: "r0188"
+  root: "ṣ-y-m"
   stems:
-    - class: "I"
+    - id: "s0246"
+      stem: "I"
       bases:
         realis: "ṣiyam"
         irrealis: "ṣem"
         past: "ṣim"
         imperative: "ṣum"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0308"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to fast"
           meaning_he: "לצום"
 
-- root: "š-k-r"
+- id: "r0189"
+  root: "š-k-r"
   stems:
-    - class: "I"
+    - id: "s0247"
+      stem: "I"
       bases:
         realis: "šakor"
         irrealis: "šakər"
         past: "škir"
         imperative: "škur"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0309"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to thank"
           meaning_he: "להביע תודה"
 
-- root: "š-l-p"
+- id: "r0190"
+  root: "š-l-p"
   stems:
-    - class: "I"
+    - id: "s0248"
+      stem: "I"
       bases:
         realis: "šalop"
         irrealis: "šaləp"
         past: "šlip"
         imperative: "šlup"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0310"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to be fooled, to get deceived"
           meaning_he: "להיות מרומה, להיות שעבדו עליך"
 
-    - class: "III"
+    - id: "s0249"
+      stem: "III"
       pretendant: "m-šl-p"
       bases:
         realis: "mašlop"
@@ -3564,42 +4413,60 @@
         past: "məšlip"
         imperative: "məšlup"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0311"
+          transitivity: "transitive"
           meaning_en: "to fool, to deceive"
           meaning_he: "לרמות, לעבוד על"
 
-- root: "š-l-q"
+- id: "r0191"
+  root: "š-l-q"
   stems:
-    - class: "I"
+    - id: "s0250"
+      stem: "I"
       bases:
         realis: "šaloq"
         irrealis: "šaləq"
         past: "šliq"
         imperative: "šluq"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0312"
+          transitivity: "transitive"
           meaning_en: "to burn"
           meaning_he: "לשרוף"
-        - transitivity: "intransitive"
+
+    - id: "s0370"
+      stem: "II"
+      bases:
+        realis: "šaloq"
+        irrealis: "šaləq"
+        past: "šliq"
+        imperative: "šluq"
+      meanings:
+        - id: "m0313"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to burn"
           meaning_he: "להישרף"
 
-- root: "š-l-t"
+- id: "r0192"
+  root: "š-l-t"
   stems:
-    - class: "I"
+    - id: "s0251"
+      stem: "I"
       bases:
         realis: "šalot"
         irrealis: "šalət"
         past: "šlit"
         imperative: "šlut"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0314"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to reign"
           meaning_he: "למלוך"
 
-    - class: "III"
+    - id: "s0252"
+      stem: "III"
       pretendant: "m-šl-t"
       bases:
         realis: "mašlot"
@@ -3607,24 +4474,29 @@
         past: "məšlit"
         imperative: "məšlut"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0315"
+          transitivity: "transitive"
           meaning_en: "to crown"
           meaning_he: "להמליך"
 
-- root: "š-l-x"
+- id: "r0193"
+  root: "š-l-x"
   stems:
-    - class: "I"
+    - id: "s0253"
+      stem: "I"
       bases:
         realis: "šalox"
         irrealis: "šaləx"
         past: "šlix"
         imperative: "šlux"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0316"
+          transitivity: "transitive"
           meaning_en: "to take off (a piece of clothing) from yourself"
           meaning_he: "להוריד (פריט לבוש) מעצמך"
 
-    - class: "III"
+    - id: "s0254"
+      stem: "III"
       pretendant: "m-šl-x"
       bases:
         realis: "mašlox"
@@ -3632,25 +4504,30 @@
         past: "məšlix"
         imperative: "məšlux"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0317"
+          transitivity: "transitive"
           meaning_en: "to take off (a piece of clothing) from someone else"
           meaning_he: "להוריד (פריט לבוש) ממישהו"
 
-- root: "š-m-n"
+- id: "r0194"
+  root: "š-m-n"
   stems:
-    - class: "I"
+    - id: "s0255"
+      stem: "I"
       bases:
         realis: "šamon"
         irrealis: "šamən"
         past: "šmin"
         imperative: "šmun"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0318"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to fatten"
           meaning_he: "להשמין"
 
-    - class: "III"
+    - id: "s0256"
+      stem: "III"
       pretendant: "m-šm-n"
       bases:
         realis: "mašmon"
@@ -3658,24 +4535,29 @@
         past: "məšmin"
         imperative: "məšmun"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0319"
+          transitivity: "transitive"
           meaning_en: "to fatten"
           meaning_he: "להשמין"
 
-- root: "š-m-y"
+- id: "r0195"
+  root: "š-m-y"
   stems:
-    - class: "I"
+    - id: "s0257"
+      stem: "I"
       bases:
         realis: "šamoy"
         irrealis: "šame"
         past: "šme"
         imperative: "šmi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0320"
+          transitivity: "transitive"
           meaning_en: "to hear"
           meaning_he: "לשמוע"
 
-    - class: "III"
+    - id: "s0258"
+      stem: "III"
       pretendant: "m-šm-y"
       bases:
         realis: "mašmoy"
@@ -3683,67 +4565,85 @@
         past: "məšme"
         imperative: "məšmi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0321"
+          transitivity: "transitive"
           meaning_en: "to play audio"
           meaning_he: "להשמיע"
 
-- root: "š-nd-l"
+- id: "r0196"
+  root: "š-nd-l"
   stems:
-    - class: "Q-I"
+    - id: "s0259"
+      stem: "Q-I"
       bases:
         realis: "šandol"
         irrealis: "šandəl"
         past: "šəndil"
         imperative: "šəndul"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0322"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to become disoriented, to become confused"
           meaning_he: "להיות בהלם רגעי, להיות מבולבל"
 
-- root: "š-pš-p"
+- id: "r0197"
+  root: "š-pš-p"
   stems:
-    - class: "Q-I"
+    - id: "s0260"
+      stem: "Q-I"
       bases:
         realis: "šapšop"
         irrealis: "šapšəp"
         past: "šəpšip"
         imperative: "šəpšup"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0323"
+          transitivity: "transitive"
           meaning_en: "to rub (repeatedly)"
           meaning_he: "לשפשף שוב ושוב"
 
-- root: "š-q-l"
+- id: "r0198"
+  root: "š-q-l"
   stems:
-    - class: "I"
+    - id: "s0261"
+      stem: "I"
       bases:
         realis: "šaqol"
         irrealis: "šaqəl"
         past: "šqil"
         imperative: "šqul"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0324"
+          transitivity: "transitive"
           meaning_en: "to buy"
           meaning_he: "לקנות"
 
-- root: "š-r-q"
+- id: "r0199"
+  root: "š-r-q"
   stems:
-    - class: "I"
+    - id: "s0262"
+      stem: "I"
       bases:
         realis: "šaroq"
         irrealis: "šarəq"
         past: "šriq"
         imperative: "šruq"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0325"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to whistle"
           meaning_he: "לשרוק"
 
-- root: "š-t-x"
+- id: "r0200"
+  root: "š-t-x"
   stems:
-    - class: "III"
+    - id: "s0263"
+      cf:
+        - id: "s0226"
+          relation: "antonym"
+      stem: "III"
       pretendant: "m-št-x"
       bases:
         realis: "šatox"
@@ -3751,25 +4651,30 @@
         past: "štix"
         imperative: "štux"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0326"
+          transitivity: "transitive"
           meaning_en: "to find"
           meaning_he: "למצוא"
 
-- root: "š-t-y"
+- id: "r0201"
+  root: "š-t-y"
   stems:
-    - class: "I"
+    - id: "s0264"
+      stem: "I"
       bases:
         realis: "šatoy"
         irrealis: "šate"
         past: "šte"
         imperative: "šti"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0327"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to lie down"
           meaning_he: "לשכב"
 
-    - class: "III"
+    - id: "s0265"
+      stem: "III"
       pretendant: "m-št-y"
       bases:
         realis: "maštoy"
@@ -3777,72 +4682,89 @@
         past: "məšte"
         imperative: "məšti"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0328"
+          transitivity: "transitive"
           meaning_en: "to lay down"
           meaning_he: "להשכיב"
 
-- root: "š-t-y"
+- id: "r0202"
+  root: "š-t-y"
   stems:
-    - class: "I"
+    - id: "s0266"
+      stem: "I"
       bases:
         realis: "šatoy"
         irrealis: "šate"
         past: "šte"
         imperative: "šti"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0329"
+          transitivity: "transitive"
           meaning_en: "to drink"
           meaning_he: "לשתות"
 
-- root: "š-w-q"
+- id: "r0203"
+  root: "š-w-q"
   stems:
-    - class: "I"
+    - id: "s0267"
+      stem: "I"
       bases:
         realis: "šawoq"
         irrealis: "šoq"
         past: "šwiq"
         imperative: "šuq"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0330"
+          transitivity: "transitive"
           meaning_en: "to leave something"
           meaning_he: "להשאיר"
-        - transitivity: "transitive"
+        - id: "m0331"
+          transitivity: "transitive"
           meaning_en: "to make remain, to preserve"
           meaning_he: "להשאיר, לשמר"
 
-- root: "š-w-y"
+- id: "r0204"
+  root: "š-w-y"
   stems:
-    - class: "I"
+    - id: "s0268"
+      stem: "I"
       bases:
         realis: "šawoy"
         irrealis: "šawe"
         past: "šwe"
         imperative: "šwi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0332"
+          transitivity: "transitive"
           meaning_en: "to equalize"
           meaning_he: "לשוות, לאזן"
 
-- root: "š-xt-n"
+- id: "r0205"
+  root: "š-xt-n"
   stems:
-    - class: "Q-I"
+    - id: "s0269"
+      stem: "Q-I"
       bases:
         realis: "šaxton"
         irrealis: "šaxtən"
         past: "šəxtin"
         imperative: "šəxtun"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0333"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to get dirty"
           meaning_he: "להתלכלך"
-        - transitivity: "transitive"
+        - id: "m0334"
+          transitivity: "transitive"
           meaning_en: "to make dirty"
           meaning_he: "ללכלך"
 
-- root: "š-x-n"
+- id: "r0206"
+  root: "š-x-n"
   stems:
-    - class: "III"
+    - id: "s0270"
+      stem: "III"
       pretendant: "m-šx-n"
       bases:
         realis: "mašxon"
@@ -3850,55 +4772,67 @@
         past: "məšnix"
         imperative: "məšnux"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0335"
+          transitivity: "transitive"
           meaning_en: "to warm, to heat"
           meaning_he: "לחמם"
-        - transitivity: "intransitive"
+        - id: "m0336"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to get warm, to get heated"
           meaning_he: "להתחמם"
 
-- root: "š-y-p"
+- id: "r0207"
+  root: "š-y-p"
   stems:
-    - class: "I"
+    - id: "s0271"
+      stem: "I"
       bases:
         realis: "šiyap"
         irrealis: "šep"
         past: "šip"
         imperative: "šup"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0337"
+          transitivity: "transitive"
           meaning_en: "to rub"
           meaning_he: "לחכך"
 
-- root: "š-y-š"
+- id: "r0208"
+  root: "š-y-š"
   stems:
-    - class: "I"
+    - id: "s0272"
+      stem: "I"
       bases:
         realis: "šiyaš"
         irrealis: "šeš"
         past: "šiš"
         imperative: "šuš"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0338"
+          transitivity: "transitive"
           meaning_en: "to swing"
           meaning_he: "לנדנד"
 
-- root: "š-y-y"
+- id: "r0209"
+  root: "š-y-y"
   stems:
-    - class: "I"
+    - id: "s0273"
+      stem: "I"
       bases:
         realis: "šayoy"
         irrealis: "šaye"
         past: "šye"
         imperative: "šyi"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0339"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to go crazy, to lose oneself's mind"
           meaning_he: "להשתגע"
 
-    - class: "III"
+    - id: "s0274"
+      stem: "III"
       pretendant: "m-šy-y"
       bases:
         realis: "mašyoy"
@@ -3906,221 +4840,397 @@
         past: "məšye"
         imperative: "məšyi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0340"
+          transitivity: "transitive"
           meaning_en: "to drive someone crazy, to make someone lose their mind"
           meaning_he: "לשגע"
 
-- root: "t-lp-n"
+- id: "r0210"
+  root: "t-lp-n"
   stems:
-    - class: "Q-I"
+    - id: "s0275"
+      stem: "Q-I"
       bases:
         realis: "talpon"
         irrealis: "talpən"
         past: "təlpin"
         imperative: "təlpun"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0341"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to call (by phone)"
           meaning_he: "להתקשר"
 
-- root: "t-l-l"
+- id: "r0276"
+  root: "t-lt-l"
   stems:
-    - class: "I"
+    - id: "s0387"
+      stem: "Q-I"
+      bases:
+        realis: "taltol"
+        irrealis: "taltəl"
+        past: "təltil"
+        imperative: "təltul"
+      meanings:
+        - id: "m0929"
+          transitivity: "transitive"
+          meaning_en: "to shake, to jostle"
+          meaning_he: "לטלטל"
+
+    - id: "s0388"
+      stem: "Q-II"
+      bases:
+        realis: "taltol"
+        irrealis: "taltəl"
+        past: "təltil"
+        imperative: "təltul"
+      meanings:
+        - id: "m0930"
+          transitivity: "intransitive"
+          telicity: "atelic"
+          meaning_en: "to be shaken, to be jostled"
+          meaning_he: "להיות מטולטל"
+
+- id: "r0277"
+  root: "t-lt-y"
+  stems:
+    - id: "s0389"
+      stem: "Q-I"
+      bases:
+        realis: "taltoy"
+        irrealis: "talte"
+        past: "təlte"
+        imperative: "təlti"
+      meanings:
+        - id: "m0931"
+          transitivity: "intransitive"
+          telicity: "atelic"
+          meaning_en: "to dangle, to swing"
+          meaning_he: "להיטלטל"
+
+- id: "r0211"
+  root: "t-l-l"
+  stems:
+    - id: "s0276"
+      stem: "I"
       bases:
         realis: "talol"
         irrealis: "taləl"
         past: "tlil"
         imperative: "tlul"
       meanings:
-        - transitivity: "intransitive"
-          telicity: "telic"
-          meaning_en: "to get wet"
-          meaning_he: "להרטב"
-        - transitivity: "transitive"
+        - id: "m0343"
+          transitivity: "transitive"
           meaning_en: "to wet, to make wet"
           meaning_he: "להרטיב"
 
-- root: "t-l-š"
+    - id: "s0371"
+      stem: "II"
+      bases:
+        realis: "talol"
+        irrealis: "taləl"
+        past: "tlil"
+        imperative: "tlul"
+      meanings:
+        - id: "m0342"
+          transitivity: "intransitive"
+          telicity: "telic"
+          meaning_en: "to get wet"
+          meaning_he: "להרטב"
+
+- id: "r0212"
+  root: "t-l-š"
   stems:
-    - class: "I"
+    - id: "s0277"
+      stem: "I"
       bases:
         realis: "taloš"
         irrealis: "taləš"
         past: "tliš"
         imperative: "tluš"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0344"
+          transitivity: "transitive"
           meaning_en: "to pluck, to uproot"
           meaning_he: "לתלוש, לעקור"
-        - transitivity: "intransitive"
+
+    - id: "s0372"
+      stem: "II"
+      bases:
+        realis: "taloš"
+        irrealis: "taləš"
+        past: "tliš"
+        imperative: "tluš"
+      meanings:
+        - id: "m0345"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to be plucked, to be uprooted"
           meaning_he: "להתלש, להיעקר"
 
-- root: "t-m-y"
+- id: "r0278"
+  root: "t-l-y"
   stems:
-    - class: "I"
+    - id: "s0390"
+      stem: "I"
+      bases:
+        realis: "taloy"
+        irrealis: "tale"
+        past: "tle"
+        imperative: "tli"
+      meanings:
+        - id: "m0932"
+          transitivity: "transitive"
+          meaning_en: "to hang"
+          meaning_he: "לתלות"
+
+    - id: "s0391"
+      stem: "II"
+      bases:
+        realis: "taloy"
+        irrealis: "tale"
+        past: "tle"
+        imperative: "tli"
+      meanings:
+        - id: "m0933"
+          transitivity: "intransitive"
+          telicity: "telic"
+          meaning_en: "to hang, to be hung"
+          meaning_he: "להיתלות"
+
+- id: "r0271"
+  root: "t-m-š"
+  stems:
+    - id: "s0379"
+      stem: "I"
+      bases:
+        realis: "tamoš"
+        irrealis: "taməš"
+        past: "tmiš"
+        imperative: "tmuš"
+      meanings:
+        - id: "m0915"
+          transitivity: "transitive"
+          meaning_en: "to dip, to immerse"
+          meaning_he: "לטבול"
+
+    - id: "s0380"
+      stem: "II"
+      bases:
+        realis: "tamoš"
+        irrealis: "taməš"
+        past: "tmiš"
+        imperative: "tmuš"
+      meanings:
+        - id: "m0916"
+          transitivity: "intransitive"
+          telicity: "telic"
+          meaning_en: "to dip, to be dipped, to immerse oneself"
+          meaning_he: "לטבול"
+
+- id: "r0213"
+  root: "t-m-y"
+  stems:
+    - id: "s0278"
+      stem: "I"
       bases:
         realis: "tamoy"
         irrealis: "tame"
         past: "tme"
         imperative: "tmi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0346"
+          transitivity: "transitive"
           meaning_en: "to taste"
           meaning_he: "לטעום"
 
-- root: "t-nt-l"
+- id: "r0214"
+  root: "t-nt-l"
   stems:
-    - class: "Q-I"
+    - id: "s0279"
+      stem: "Q-I"
       bases:
         realis: "tantol"
         irrealis: "tantəl"
         past: "təntil"
         imperative: "təntul"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0347"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to get delayed"
           meaning_he: "להתעקב"
-        - transitivity: "transitive"
+        - id: "m0348"
+          transitivity: "transitive"
           meaning_en: "to delay, to make wait"
           meaning_he: "לעכב, לגרום למישהו לחכות"
 
-- root: "t-n-x"
+- id: "r0215"
+  root: "t-n-x"
   stems:
-    - class: "I"
+    - id: "s0280"
+      stem: "I"
       bases:
         realis: "tanox"
         irrealis: "tanəx"
         past: "tnix"
         imperative: "tnux"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0349"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to feel good, to enjoy"
           meaning_he: "להרגיש טוב, ליהנות"
 
-- root: "t-p-y"
+- id: "r0216"
+  root: "t-p-y"
   stems:
-    - class: "I"
+    - id: "s0281"
+      stem: "I"
       bases:
         realis: "tapoy"
         irrealis: "tape"
         past: "tpe"
         imperative: "tpi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0350"
+          transitivity: "transitive"
           meaning_en: "to bite (snake)"
           meaning_he: "להכיש (נחש)"
-        - transitivity: "transitive"
+        - id: "m0351"
+          transitivity: "transitive"
           meaning_en: "to sting (insect)"
           meaning_he: "לעקוץ (חרק)"
-        - transitivity: "transitive"
-          meaning_en: "to ruthlessly bother, to ruthlessly annoy"
-          meaning_he: "לשגע, להציק"
+        - id: "m0352"
+          transitivity: "transitive"
+          meaning_en: "to pick on, to ruthlessly bother, to ruthlessly annoy"
+          meaning_he: "להיטפל, לשגע, להציק"
 
-- root: "t-q-l"
+- id: "r0217"
+  root: "t-q-l"
   stems:
-    - class: "I"
+    - id: "s0282"
+      stem: "I"
       bases:
         realis: "taqol"
         irrealis: "taqəl"
         past: "tqil"
         imperative: "tqul"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0353"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to weigh"
           meaning_he: "לשקול"
-        - transitivity: "transitive"
+        - id: "m0354"
+          transitivity: "transitive"
           meaning_en: "to weigh"
           meaning_he: "לשקול"
 
-- root: "t-q-r"
+- id: "r0218"
+  root: "t-q-r"
   stems:
-    - class: "I"
+    - id: "s0283"
+      stem: "I"
       bases:
         realis: "taqor"
         irrealis: "taqər"
         past: "tqir"
         imperative: "tqur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0355"
+          transitivity: "transitive"
           meaning_en: "to touch"
           meaning_he: "לגעת"
 
-- root: "t-q-y"
+- id: "r0219"
+  root: "t-q-y"
   stems:
-    - class: "I"
+    - id: "s0284"
+      stem: "I"
       bases:
         realis: "taqoy"
         irrealis: "taqe"
         past: "tqe"
         imperative: "tqi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0356"
+          transitivity: "transitive"
           meaning_en: "to bother, to annoy"
           meaning_he: "להציק"
 
-- root: "t-r-s"
+- id: "r0220"
+  root: "t-r-s"
   stems:
-    - class: "I"
+    - id: "s0285"
+      stem: "I"
       bases:
         realis: "taros"
         irrealis: "tarəs"
         past: "tris"
         imperative: "trus"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0357"
+          transitivity: "transitive"
           meaning_en: "to fix"
           meaning_he: "לתקן"
-        - transitivity: "intransitive"
+        - id: "m0358"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to fix oneself"
           meaning_he: "להפוך למתוקן"
 
-- root: "t-r-y"
+- id: "r0221"
+  root: "t-r-y"
   stems:
-    - class: "I"
+    - id: "s0286"
+      stem: "I"
       bases:
         realis: "taroy"
         irrealis: "tare"
         past: "tre"
         imperative: "tri"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0359"
+          transitivity: "transitive"
           meaning_en: "to drive"
           meaning_he: "לנהוג (ברכב)"
 
-- root: "t-x-n"
+- id: "r0222"
+  root: "t-x-n"
   stems:
-    - class: "I"
+    - id: "s0287"
+      stem: "I"
       bases:
         realis: "taxon"
         irrealis: "taxən"
         past: "txin"
         imperative: "txun"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0360"
+          transitivity: "transitive"
           meaning_en: "to grind, to mill"
           meaning_he: "לטחון"
 
-- root: "t-y-l"
+- id: "r0223"
+  root: "t-y-l"
   stems:
-    - class: "I"
+    - id: "s0288"
+      stem: "I"
       bases:
         realis: "tiyal"
         irrealis: "tal"
         past: "til"
         imperative: "tul"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0361"
+          transitivity: "transitive"
           meaning_en: "to play"
           meaning_he: "לשחק"
 
-    - class: "III"
+    - id: "s0289"
+      stem: "III"
       pretendant: "m-t-l"
       bases:
         realis: "matol"
@@ -4128,55 +5238,67 @@
         past: "mtil"
         imperative: "mtul"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0362"
+          transitivity: "transitive"
           meaning_en: "to make play"
           meaning_he: "להביא לכדי משחק"
-        - transitivity: "transitive"
+        - id: "m0363"
+          transitivity: "transitive"
           meaning_en: "to make a game"
           meaning_he: "לעשות משחק"
 
-- root: "w-r-t"
+- id: "r0224"
+  root: "w-r-t"
   stems:
-    - class: "I"
+    - id: "s0290"
+      stem: "I"
       bases:
         realis: "warot"
         irrealis: "warət"
         past: "writ"
         imperative: "wrut"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0364"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to fart"
           meaning_he: "להפליץ"
 
-- root: "w-r-x"
+- id: "r0225"
+  root: "w-r-x"
   stems:
-    - class: "I"
+    - id: "s0291"
+      stem: "I"
       bases:
         realis: "warox"
         irrealis: "warəx"
         past: "wrix"
         imperative: "wrux"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0365"
+          transitivity: "transitive"
           meaning_en: "to pave"
           meaning_he: "לסלול"
 
-- root: "w-y-š"
+- id: "r0226"
+  root: "w-y-š"
   stems:
-    - class: "I"
+    - id: "s0292"
+      stem: "I"
       bases:
         realis: "wiyaš"
         irrealis: "weš"
         past: "wiš"
         imperative: "wuš"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0366"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to dry"
           meaning_he: "להתייבש"
 
-    - class: "III"
+    - id: "s0293"
+      stem: "III"
       pretendant: "m-b-š"
       bases:
         realis: "maboš"
@@ -4184,37 +5306,61 @@
         past: "mbiš"
         imperative: "mbuš"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0367"
+          transitivity: "transitive"
           meaning_en: "to dry"
           meaning_he: "לייבש"
 
-- root: "x-d-r"
+- id: "r0275"
+  root: "x-b-q"
   stems:
-    - class: "I"
+    - id: "s0386"
+      stem: "I"
+      bases:
+        realis: "xaboq"
+        irrealis: "xabəq"
+        past: "xbiq"
+        imperative: "xbuq"
+      meanings:
+        - id: "m0928"
+          transitivity: "transitive"
+          meaning_en: "to hug"
+          meaning_he: "לחבק"
+
+- id: "r0227"
+  root: "x-d-r"
+  stems:
+    - id: "s0294"
+      stem: "I"
       bases:
         realis: "xador"
         irrealis: "xadər"
         past: "xdir"
         imperative: "xdur"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0368"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to become"
           meaning_he: "להפוך, להיות"
-        - transitivity: "intransitive"
+        - id: "m0369"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to be present, to exist"
           meaning_he: "להיות נוכח, להתקיים"
-        - transitivity: "intransitive"
+        - id: "m0370"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to happen"
           meaning_he: "לקרות"
-        - transitivity: "intransitive"
+        - id: "m0371"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to go about"
           meaning_he: "לשוטט"
 
-    - class: "III"
+    - id: "s0295"
+      stem: "III"
       pretendant: "m-xd-r"
       bases:
         realis: "maxdor"
@@ -4222,27 +5368,36 @@
         past: "məxdir"
         imperative: "məxdur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0372"
+          transitivity: "transitive"
           meaning_en: "to take to a walk, to lead around"
           meaning_he: "לקחת להליכה, שיטוט, סיבוב, טיול קצר"
 
-- root: "x-l-b"
+- id: "r0228"
+  root: "x-l-b"
   stems:
-    - class: "I"
+    - id: "s0296"
+      stem: "I"
       bases:
         realis: "xalob"
         irrealis: "xaləb"
         past: "xlib"
         imperative: "xlub"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0373"
+          transitivity: "transitive"
           meaning_en: "to gain, to profit"
           meaning_he: "להרוויח"
-        - transitivity: "transitive"
+        - id: "m0374"
+          transitivity: "transitive"
           meaning_en: "to win"
           meaning_he: "לנצח"
 
-    - class: "III"
+    - id: "s0297"
+      cf:
+        - id: "s0296"
+          relation: "antonym"
+      stem: "III"
       pretendant: "m-xl-b"
       bases:
         realis: "maxlob"
@@ -4250,42 +5405,64 @@
         past: "məxlib"
         imperative: "məxlub"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0375"
+          transitivity: "transitive"
+          meaning_en: "to lose, to get defeated"
+          meaning_he: "להפסיד"
+        - id: "m0891"
+          transitivity: "transitive"
           meaning_en: "to lose"
           meaning_he: "להפסיד"
 
-- root: "x-l-l"
+- id: "r0229"
+  root: "x-l-l"
   stems:
-    - class: "I"
+    - id: "s0298"
+      stem: "I"
       bases:
         realis: "xalol"
         irrealis: "xaləl"
         past: "xlil"
         imperative: "xlul"
       meanings:
-        - transitivity: "intransitive"
-          telicity: "telic"
-          meaning_en: "to get washed"
-          meaning_he: "להישטף"
-        - transitivity: "transitive"
+        - id: "m0377"
+          transitivity: "transitive"
           meaning_en: "to wash"
           meaning_he: "לשטוף"
 
-- root: "x-l-m"
+    - id: "s0373"
+      stem: "II"
+      bases:
+        realis: "xalol"
+        irrealis: "xaləl"
+        past: "xlil"
+        imperative: "xlul"
+      meanings:
+        - id: "m0376"
+          transitivity: "intransitive"
+          telicity: "telic"
+          meaning_en: "to get washed"
+          meaning_he: "להישטף"
+
+- id: "r0230"
+  root: "x-l-m"
   stems:
-    - class: "I"
+    - id: "s0299"
+      stem: "I"
       bases:
         realis: "xalom"
         irrealis: "xaləm"
         past: "xləm"
         imperative: "xlum"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0378"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to get embarrassed"
           meaning_he: "להפוך נבוך"
 
-    - class: "III"
+    - id: "s0300"
+      stem: "III"
       pretendant: "m-xl-m"
       bases:
         realis: "maxlom"
@@ -4293,59 +5470,81 @@
         past: "məxlim"
         imperative: "məxlum"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0379"
+          transitivity: "transitive"
           meaning_en: "to embarrass"
           meaning_he: "להביך"
 
-- root: "x-l-ṣ"
+- id: "r0231"
+  root: "x-l-ṣ"
   stems:
-    - class: "I"
+    - id: "s0301"
+      stem: "I"
       bases:
         realis: "xaloṣ"
         irrealis: "xaləṣ"
         past: "xliṣ"
         imperative: "xluṣ"
       meanings:
-        - transitivity: "intransitive"
-          telicity: "telic"
-          meaning_en: "to get rescued"
-          meaning_he: "להינצל"
-        - transitivity: "intransitive"
-          telicity: "telic"
-          meaning_en: "to escape"
-          meaning_he: "לברוח, להיחלץ"
-        - transitivity: "transitive"
+        - id: "m0382"
+          transitivity: "transitive"
           meaning_en: "to rescue, to save"
           meaning_he: "להציל, לחלץ"
 
-- root: "x-l-w"
+    - id: "s0374"
+      stem: "II"
+      bases:
+        realis: "xaloṣ"
+        irrealis: "xaləṣ"
+        past: "xliṣ"
+        imperative: "xluṣ"
+      meanings:
+        - id: "m0380"
+          transitivity: "intransitive"
+          telicity: "telic"
+          meaning_en: "to get rescued"
+          meaning_he: "להינצל"
+        - id: "m0381"
+          transitivity: "intransitive"
+          telicity: "telic"
+          meaning_en: "to escape"
+          meaning_he: "לברוח, להיחלץ"
+
+- id: "r0232"
+  root: "x-l-w"
   stems:
-    - class: "I"
+    - id: "s0302"
+      stem: "I"
       bases:
         realis: "xalow"
         irrealis: "xaləw"
         past: "xliw"
         imperative: "xluw"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0383"
+          transitivity: "transitive"
           meaning_en: "to milk"
           meaning_he: "לחלוב"
 
-- root: "x-l-y"
+- id: "r0233"
+  root: "x-l-y"
   stems:
-    - class: "I"
+    - id: "s0303"
+      stem: "I"
       bases:
         realis: "xaloy"
         irrealis: "xale"
         past: "xle"
         imperative: "xli"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0384"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to become sweet"
           meaning_he: "להתמתק"
 
-    - class: "III"
+    - id: "s0304"
+      stem: "III"
       pretendant: "m-xl-y"
       bases:
         realis: "maxloy"
@@ -4353,68 +5552,123 @@
         past: "məxle"
         imperative: "məxli"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0385"
+          transitivity: "transitive"
           meaning_en: "to sweeten"
           meaning_he: "להמתיק"
 
-- root: "x-m-j"
+- id: "r0234"
+  root: "x-m-j"
   stems:
-    - class: "I"
+    - id: "s0305"
+      stem: "I"
       bases:
         realis: "xamoj"
         irrealis: "xaməj"
         past: "xmij"
         imperative: "xmuj"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0386"
+          transitivity: "transitive"
           meaning_en: "to cast the five, to thrust the five"
           meaning_he: "להטיל חמש, לזרוק חמסה"
 
-- root: "x-n-q"
+- id: "r0272"
+  root: "x-m-y"
   stems:
-    - class: "I"
+    - id: "s0381"
+      stem: "I"
+      bases:
+        realis: "xamoy"
+        irrealis: "xame"
+        past: "xme"
+        imperative: "xmi"
+      meanings:
+        - id: "m0917"
+          transitivity: "intransitive"
+          telicity: "telic"
+          meaning_en: "to rise (dough), to ferment"
+          meaning_he: "לתפוח"
+
+    - id: "s0382"
+      stem: "III"
+      pretendant: "m-xm-y"
+      bases:
+        realis: "maxmoy"
+        irrealis: "maxme"
+        past: "məxme"
+        imperative: "məxmi"
+      meanings:
+        - id: "m0918"
+          transitivity: "transitive"
+          meaning_en: "to leaven, to make (dough) rise"
+          meaning_he: "להתפיח"
+
+- id: "r0235"
+  root: "x-n-q"
+  stems:
+    - id: "s0306"
+      stem: "I"
       bases:
         realis: "xanoq"
         irrealis: "xanəq"
         past: "xniq"
         imperative: "xnuq"
       meanings:
-        - transitivity: "intransitive"
-          telicity: "telic"
-          meaning_en: "to suffocate"
-          meaning_he: "להיחנק"
-        - transitivity: "transitive"
+        - id: "m0388"
+          transitivity: "transitive"
           meaning_en: "to suffocate someone"
           meaning_he: "לחנוק"
 
-- root: "x-p-r"
+    - id: "s0375"
+      stem: "II"
+      bases:
+        realis: "xanoq"
+        irrealis: "xanəq"
+        past: "xniq"
+        imperative: "xnuq"
+      meanings:
+        - id: "m0387"
+          transitivity: "intransitive"
+          telicity: "telic"
+          meaning_en: "to suffocate"
+          meaning_he: "להיחנק"
+
+- id: "r0236"
+  root: "x-p-r"
   stems:
-    - class: "I"
+    - id: "s0307"
+      stem: "I"
       bases:
         realis: "xapor"
         irrealis: "xapər"
         past: "xpir"
         imperative: "xpur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0389"
+          transitivity: "transitive"
           meaning_en: "to dig"
           meaning_he: "לחפור"
 
-- root: "x-r-w"
+- id: "r0237"
+  root: "x-r-w"
   stems:
-    - class: "I"
+    - id: "s0308"
+      stem: "I"
       bases:
         realis: "xarow"
         irrealis: "xarəw"
         past: "xriw"
         imperative: "xruw"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0390"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to be ruined"
           meaning_he: "להיהרס, להיחרב"
 
-    - class: "III"
+    - id: "s0309"
+      stem: "III"
       pretendant: "m-xr-w"
       bases:
         realis: "maxrow"
@@ -4422,52 +5676,63 @@
         past: "məxriw"
         imperative: "məxruw"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0391"
+          transitivity: "transitive"
           meaning_en: "to ruin"
           meaning_he: "להרוס, להחריב"
 
-- root: "x-r-y"
+- id: "r0238"
+  root: "x-r-y"
   stems:
-    - class: "I"
+    - id: "s0310"
+      stem: "I"
       bases:
         realis: "xaroy"
         irrealis: "xare"
         past: "xre"
         imperative: "xri"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0392"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to poop"
           meaning_he: "לחרבן"
 
-- root: "x-š-w"
+- id: "r0239"
+  root: "x-š-w"
   stems:
-    - class: "I"
+    - id: "s0311"
+      stem: "I"
       bases:
         realis: "xašow"
         irrealis: "xašəw"
         past: "xšiw"
         imperative: "xšuw"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0393"
+          transitivity: "transitive"
           meaning_en: "to think, to consider"
           meaning_he: "לחשוב"
 
-- root: "x-š-x"
+- id: "r0240"
+  root: "x-š-x"
   stems:
-    - class: "I"
+    - id: "s0312"
+      stem: "I"
       bases:
         realis: "xašox"
         irrealis: "xašəx"
         past: "xšix"
         imperative: "xšux"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0394"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to become dark"
           meaning_he: "להחשיך"
 
-    - class: "III"
+    - id: "s0313"
+      stem: "III"
       pretendant: "m-xš-x"
       bases:
         realis: "maxšox"
@@ -4475,29 +5740,35 @@
         past: "məxšix"
         imperative: "məxšux"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0395"
+          transitivity: "transitive"
           meaning_en: "to darken, to make dark"
           meaning_he: "להחשיך, להכהות"
 
-- root: "x-w-r"
+- id: "r0241"
+  root: "x-w-r"
   stems:
-    - class: "I"
+    - id: "s0314"
+      stem: "I"
       bases:
         realis: "xiwar"
         irrealis: "xawər"
         past: "xwir"
         imperative: "xwur"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0396"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to become pale"
           meaning_he: "להחוויר"
-        - transitivity: "intransitive"
+        - id: "m0397"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to become white"
           meaning_he: "להלבין (עצמי)"
 
-    - class: "III"
+    - id: "s0315"
+      stem: "III"
       pretendant: "m-xw-r"
       bases:
         realis: "maxwor"
@@ -4505,13 +5776,16 @@
         past: "məxwir"
         imperative: "məxwur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0398"
+          transitivity: "transitive"
           meaning_en: "to make white"
           meaning_he: "לגרום להלבין"
 
-- root: "x-w-y"
+- id: "r0242"
+  root: "x-w-y"
   stems:
-    - class: "III"
+    - id: "s0316"
+      stem: "III"
       pretendant: "m-xw-y"
       bases:
         realis: "maxwoy"
@@ -4519,73 +5793,125 @@
         past: "məxwe"
         imperative: "məxwi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0399"
+          transitivity: "transitive"
           meaning_en: "to show"
           meaning_he: "להראות"
+        - id: "m0948"
+          transitivity: "intransitive"
+          telicity: "atelic"
+          meaning_en: "to be seen, to look"
+          meaning_he: "להיראות"
 
-- root: "x-y-k"
+- id: "r0243"
+  root: "x-y-k"
   stems:
-    - class: "I"
+    - id: "s0317"
+      stem: "I"
       bases:
         realis: "xiyak"
         irrealis: "xek"
         past: "xik"
         imperative: "xuk"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0400"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to itch"
           meaning_he: "להתגרד"
-        - transitivity: "transitive"
+        - id: "m0401"
+          transitivity: "transitive"
           meaning_en: "to scratch"
           meaning_he: "לגרד"
 
-- root: "x-y-p"
+- id: "r0244"
+  root: "x-y-p"
   stems:
-    - class: "I"
+    - id: "s0318"
+      stem: "I"
       bases:
         realis: "xiyap"
         irrealis: "xep"
         past: "xip"
         imperative: "xup"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0402"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to shower"
           meaning_he: "להתקלח"
 
-- root: "x-y-t"
+- id: "r0279"
+  root: "x-y-r"
   stems:
-    - class: "I"
+    - id: "s0392"
+      stem: "I"
+      bases:
+        realis: "xiyar"
+        irrealis: "xer"
+        past: "xir"
+        imperative: "xur"
+      meanings:
+        - id: "m0949"
+          transitivity: "intransitive"
+          telicity: "atelic"
+          meaning_en: "to look"
+          meaning_he: "להסתכל"
+
+- id: "r0245"
+  root: "x-y-t"
+  stems:
+    - id: "s0319"
+      stem: "I"
       bases:
         realis: "xiyat"
         irrealis: "xet"
         past: "xit"
         imperative: "xut"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0403"
+          transitivity: "transitive"
           meaning_en: "to sew"
           meaning_he: "לתפור"
-        - transitivity: "intransitive"
+
+    - id: "s0376"
+      stem: "II"
+      bases:
+        realis: "xiyat"
+        irrealis: "xet"
+        past: "xit"
+        imperative: "xut"
+      meanings:
+        - id: "m0404"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to get sewn"
           meaning_he: "להיתפר"
 
-- root: "x-y-y"
+- id: "r0246"
+  root: "x-y-y"
   stems:
-    - class: "I"
+    - id: "s0320"
+      stem: "I"
       bases:
         realis: "xayoy"
         irrealis: "xaye"
         past: "xye"
         imperative: "xyi"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0405"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to live"
           meaning_he: "לחיות"
+        - id: "m0935"
+          transitivity: "intransitive"
+          telicity: "atelic"
+          meaning_en: "to live, to dwell, to reside"
+          meaning_he: "לגור, להתגורר"
 
-    - class: "III"
+    - id: "s0321"
+      stem: "III"
       pretendant: "m-xy-y"
       bases:
         realis: "maxyoy"
@@ -4593,37 +5919,45 @@
         past: "məxye"
         imperative: "məxyi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0406"
+          transitivity: "transitive"
           meaning_en: "to revive, to bring back to life"
           meaning_he: "להחיות, להחזיר לחיים"
 
-- root: "x-z-y"
+- id: "r0247"
+  root: "x-z-y"
   stems:
-    - class: "I"
+    - id: "s0322"
+      stem: "I"
       bases:
         realis: "xazoy"
         irrealis: "xaze"
         past: "xze"
         imperative: "xzi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0407"
+          transitivity: "transitive"
           meaning_en: "to see"
           meaning_he: "לראות"
 
-- root: "y-l-p"
+- id: "r0248"
+  root: "y-l-p"
   stems:
-    - class: "I"
+    - id: "s0323"
+      stem: "I"
       bases:
         realis: "yalop"
         irrealis: "yaləp"
         past: "ylip"
         imperative: "ylup"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0408"
+          transitivity: "transitive"
           meaning_en: "to learn"
           meaning_he: "ללמוד"
 
-    - class: "III"
+    - id: "s0324"
+      stem: "III"
       pretendant: "m-l-p"
       bases:
         realis: "malop"
@@ -4631,65 +5965,119 @@
         past: "mlip"
         imperative: "mlup"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0409"
+          transitivity: "transitive"
           meaning_en: "to teach"
           meaning_he: "ללמד"
 
-- root: "y-n-q"
+- id: "r0273"
+  root: "y-m-y"
   stems:
-    - class: "I"
+    - id: "s0383"
+      stem: "I"
+      bases:
+        realis: "yamoy"
+        irrealis: "yame"
+        past: "yme"
+        imperative: "ymi"
+      meanings:
+        - id: "m0925"
+          transitivity: "intransitive"
+          telicity: "telic"
+          meaning_en: "to swear an oath"
+          meaning_he: "להישבע"
+
+    - id: "s0384"
+      stem: "III"
+      pretendant: "m-ym-y"
+      bases:
+        realis: "maymoy"
+        irrealis: "mayme"
+        past: "məyme"
+        imperative: "məymi"
+      meanings:
+        - id: "m0926"
+          transitivity: "transitive"
+          meaning_en: "to make someone swear an oath"
+          meaning_he: "להשביע"
+
+- id: "r0249"
+  root: "y-n-q"
+  stems:
+    - id: "s0325"
+      stem: "I"
       bases:
         realis: "yanoq"
         irrealis: "yanəq"
         past: "yniq"
         imperative: "ynuq"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0410"
+          transitivity: "transitive"
           meaning_en: "to suckle, to nurse"
           meaning_he: "לינוק"
 
-    - class: "III"
+    - id: "s0326"
+      stem: "III"
       bases:
         realis: "manoq"
         irrealis: "manəq"
         past: "mniq"
         imperative: "mnuq"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0411"
+          transitivity: "transitive"
           meaning_en: "to breastfeed, to nurse (a baby)"
           meaning_he: "להיניק"
 
-- root: "y-p-y"
+- id: "r0250"
+  root: "y-p-y"
   stems:
-    - class: "I"
+    - id: "s0327"
+      stem: "I"
       bases:
         realis: "yapoy"
         irrealis: "yape"
         past: "ype"
         imperative: "ypi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0412"
+          transitivity: "transitive"
           meaning_en: "to bake"
           meaning_he: "לאפות"
 
-- root: "y-q-r"
+- id: "r0251"
+  root: "y-q-r"
   stems:
-    - class: "I"
+    - id: "s0328"
+      stem: "I"
       bases:
         realis: "yaqor"
         irrealis: "yaqər"
         past: "yqir"
         imperative: "yqur"
       meanings:
-        - transitivity: "intransitive"
-          telicity: "telic"
-          meaning_en: "to become heavy"
-          meaning_he: "להפוך לכבד"
-        - transitivity: "transitive"
+        - id: "m0414"
+          transitivity: "transitive"
           meaning_en: "to burden"
           meaning_he: "להכביד"
 
-    - class: "III"
+    - id: "s0377"
+      stem: "II"
+      bases:
+        realis: "yaqor"
+        irrealis: "yaqər"
+        past: "yqir"
+        imperative: "yqur"
+      meanings:
+        - id: "m0413"
+          transitivity: "intransitive"
+          telicity: "telic"
+          meaning_en: "to become heavy"
+          meaning_he: "להפוך לכבד"
+
+    - id: "s0329"
+      stem: "III"
       pretendant: "m-q-r"
       bases:
         realis: "maqor"
@@ -4697,28 +6085,34 @@
         past: "mqir"
         imperative: "mqur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0415"
+          transitivity: "transitive"
           meaning_en: "to make heavy"
           meaning_he: "להפוך לכבד"
-        - transitivity: "transitive"
+        - id: "m0416"
+          transitivity: "transitive"
           meaning_en: "to make difficult"
           meaning_he: "לקשות"
 
-- root: "y-r-m"
+- id: "r0252"
+  root: "y-r-m"
   stems:
-    - class: "I"
+    - id: "s0330"
+      stem: "I"
       bases:
         realis: "yarom"
         irrealis: "yarəm"
         past: "yrim"
         imperative: "yrum"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0417"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to rise"
           meaning_he: "להתרומם"
 
-    - class: "III"
+    - id: "s0331"
+      stem: "III"
       pretendant: "m-r-m"
       bases:
         realis: "marom"
@@ -4726,25 +6120,30 @@
         past: "mrim"
         imperative: "mrum"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0418"
+          transitivity: "transitive"
           meaning_en: "to lift"
           meaning_he: "להרים"
 
-- root: "y-r-q"
+- id: "r0253"
+  root: "y-r-q"
   stems:
-    - class: "I"
+    - id: "s0332"
+      stem: "I"
       bases:
         realis: "yaroq"
         irrealis: "yarəq"
         past: "yriq"
         imperative: "yruq"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0419"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to run"
           meaning_he: "לרוץ"
 
-    - class: "III"
+    - id: "s0333"
+      stem: "III"
       pretendant: "m-r-q"
       bases:
         realis: "maroq"
@@ -4752,29 +6151,35 @@
         past: "mriq"
         imperative: "mruq"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0420"
+          transitivity: "transitive"
           meaning_en: "to make run"
           meaning_he: "להריץ"
 
-- root: "y-r-w"
+- id: "r0254"
+  root: "y-r-w"
   stems:
-    - class: "I"
+    - id: "s0334"
+      stem: "I"
       bases:
         realis: "yarow"
         irrealis: "yarəw"
         past: "yriw"
         imperative: "yruw"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0421"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to become mixed"
           meaning_he: "להתערבב"
-        - transitivity: "intransitive"
+        - id: "m0422"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to be sick in the stomach"
           meaning_he: "להרגיש בבחילה"
 
-    - class: "III"
+    - id: "s0335"
+      stem: "III"
       pretendant: "m-r-w"
       bases:
         realis: "marow"
@@ -4782,25 +6187,30 @@
         past: "mriw"
         imperative: "mruw"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0423"
+          transitivity: "transitive"
           meaning_en: "to mix"
           meaning_he: "לערבב"
 
-- root: "y-r-w"
+- id: "r0255"
+  root: "y-r-w"
   stems:
-    - class: "I"
+    - id: "s0336"
+      stem: "I"
       bases:
         realis: "yarow"
         irrealis: "yarəw"
         past: "yriw"
         imperative: "yruw"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0424"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to interfere"
           meaning_he: "להתערב"
 
-    - class: "III"
+    - id: "s0337"
+      stem: "III"
       pretendant: "m-r-w"
       bases:
         realis: "marow"
@@ -4808,25 +6218,30 @@
         past: "mriw"
         imperative: "mruw"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0425"
+          transitivity: "transitive"
           meaning_en: "to make interfere"
           meaning_he: "לערב"
 
-- root: "y-r-x"
+- id: "r0256"
+  root: "y-r-x"
   stems:
-    - class: "I"
+    - id: "s0338"
+      stem: "I"
       bases:
         realis: "yarox"
         irrealis: "yarəx"
         past: "yrix"
         imperative: "yrux"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0426"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to lengthen"
           meaning_he: "להתארך"
 
-    - class: "III"
+    - id: "s0339"
+      stem: "III"
       pretendant: "m-r-x"
       bases:
         realis: "marox"
@@ -4834,25 +6249,30 @@
         past: "mrix"
         imperative: "mrux"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0427"
+          transitivity: "transitive"
           meaning_en: "to make longer"
           meaning_he: "להאריך"
 
-- root: "y-s-q"
+- id: "r0257"
+  root: "y-s-q"
   stems:
-    - class: "I"
+    - id: "s0340"
+      stem: "I"
       bases:
         realis: "yasoq"
         irrealis: "yasəq"
         past: "ysiq"
         imperative: "ysuq"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0428"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to go up"
           meaning_he: "לעלות"
 
-    - class: "III"
+    - id: "s0341"
+      stem: "III"
       pretendant: "m-s-q"
       bases:
         realis: "masoq"
@@ -4860,38 +6280,46 @@
         past: "msiq"
         imperative: "msuq"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0429"
+          transitivity: "transitive"
           meaning_en: "to raise"
           meaning_he: "להעלות"
 
-- root: "y-s-r"
+- id: "r0258"
+  root: "y-s-r"
   stems:
-    - class: "I"
+    - id: "s0342"
+      stem: "I"
       bases:
         realis: "yasor"
         irrealis: "yasər"
         past: "ysir"
         imperative: "ysur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0430"
+          transitivity: "transitive"
           meaning_en: "to tie up"
           meaning_he: "לכבול"
 
-- root: "y-t-w"
+- id: "r0259"
+  root: "y-t-w"
   stems:
-    - class: "I"
+    - id: "s0343"
+      stem: "I"
       bases:
         realis: "yatow"
         irrealis: "yatəw"
         past: "ytiw"
         imperative: "ytuw"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0431"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to sit"
           meaning_he: "לשבת"
 
-    - class: "III"
+    - id: "s0344"
+      stem: "III"
       pretendant: "m-t-w"
       bases:
         realis: "matow"
@@ -4899,38 +6327,46 @@
         past: "mtiw"
         imperative: "mtuw"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0432"
+          transitivity: "transitive"
           meaning_en: "to make sit"
           meaning_he: "להושיב"
 
-- root: "z-b-n"
+- id: "r0260"
+  root: "z-b-n"
   stems:
-    - class: "I"
+    - id: "s0345"
+      stem: "I"
       bases:
         realis: "zabon"
         irrealis: "zabən"
         past: "zbin"
         imperative: "zbun"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0433"
+          transitivity: "transitive"
           meaning_en: "to sell"
           meaning_he: "למכור"
 
-- root: "z-d-y"
+- id: "r0261"
+  root: "z-d-y"
   stems:
-    - class: "I"
+    - id: "s0346"
+      stem: "I"
       bases:
         realis: "zadoy"
         irrealis: "zade"
         past: "zde"
         imperative: "zdi"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0434"
+          transitivity: "intransitive"
           telicity: "atelic"
           meaning_en: "to fear"
           meaning_he: "לפחד"
 
-    - class: "III"
+    - id: "s0347"
+      stem: "III"
       pretendant: "m-zd-y"
       bases:
         realis: "mazdoy"
@@ -4938,50 +6374,61 @@
         past: "məzde"
         imperative: "məzdi"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0435"
+          transitivity: "transitive"
           meaning_en: "to scare, to frighten"
           meaning_he: "להפחיד"
 
-- root: "z-m-r"
+- id: "r0262"
+  root: "z-m-r"
   stems:
-    - class: "I"
+    - id: "s0348"
+      stem: "I"
       bases:
         realis: "zamor"
         irrealis: "zamər"
         past: "zmir"
         imperative: "zmur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0436"
+          transitivity: "transitive"
           meaning_en: "to sing"
           meaning_he: "לשיר"
 
-- root: "z-q-r"
+- id: "r0263"
+  root: "z-q-r"
   stems:
-    - class: "I"
+    - id: "s0349"
+      stem: "I"
       bases:
         realis: "zaqor"
         irrealis: "zaqər"
         past: "zqir"
         imperative: "zqur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0437"
+          transitivity: "transitive"
           meaning_en: "to knit"
           meaning_he: "לסרוג"
 
-- root: "z-q-r"
+- id: "r0264"
+  root: "z-q-r"
   stems:
-    - class: "I"
+    - id: "s0350"
+      stem: "I"
       bases:
         realis: "zaqor"
         irrealis: "zaqər"
         past: "zqir"
         imperative: "zqur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0438"
+          transitivity: "transitive"
           meaning_en: "to remember"
           meaning_he: "לזכור"
 
-    - class: "III"
+    - id: "s0351"
+      stem: "III"
       pretendant: "m-zq-r"
       bases:
         realis: "mazqor"
@@ -4989,51 +6436,62 @@
         past: "məzqir"
         imperative: "məzqur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0439"
+          transitivity: "transitive"
           meaning_en: "to make remember"
           meaning_he: "להזכיר"
 
-- root: "z-r-p"
+- id: "r0265"
+  root: "z-r-p"
   stems:
-    - class: "I"
+    - id: "s0352"
+      stem: "I"
       bases:
         realis: "zarop"
         irrealis: "zarəp"
         past: "zrip"
         imperative: "zrup"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0440"
+          transitivity: "transitive"
           meaning_en: "to push"
           meaning_he: "לדחוף"
 
-- root: "z-r-y"
+- id: "r0266"
+  root: "z-r-y"
   stems:
-    - class: "I"
+    - id: "s0353"
+      stem: "I"
       bases:
         realis: "zaroy"
         irrealis: "zare"
         past: "zre"
         imperative: "zri"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0441"
+          transitivity: "transitive"
           meaning_en: "to sow"
           meaning_he: "לזרוע"
 
-- root: "z-y-d"
+- id: "r0267"
+  root: "z-y-d"
   stems:
-    - class: "I"
+    - id: "s0354"
+      stem: "I"
       bases:
         realis: "ziyad"
         irrealis: "zed"
         past: "zid"
         imperative: "zud"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0442"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to be added"
           meaning_he: "להווסף"
 
-    - class: "III"
+    - id: "s0355"
+      stem: "III"
       pretendant: "m-z-d"
       bases:
         realis: "mazod"
@@ -5041,25 +6499,30 @@
         past: "mzid"
         imperative: "mzud"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0443"
+          transitivity: "transitive"
           meaning_en: "to add"
           meaning_he: "להוסיף"
 
-- root: "z-y-r"
+- id: "r0268"
+  root: "z-y-r"
   stems:
-    - class: "I"
+    - id: "s0356"
+      stem: "I"
       bases:
         realis: "ziyar"
         irrealis: "zer"
         past: "zir"
         imperative: "zur"
       meanings:
-        - transitivity: "intransitive"
+        - id: "m0444"
+          transitivity: "intransitive"
           telicity: "telic"
           meaning_en: "to small oneself"
           meaning_he: "לקטון"
 
-    - class: "III"
+    - id: "s0357"
+      stem: "III"
       pretendant: "m-z-r"
       bases:
         realis: "mazor"
@@ -5067,19 +6530,23 @@
         past: "mzir"
         imperative: "mzur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0445"
+          transitivity: "transitive"
           meaning_en: "to make small"
           meaning_he: "להקטין"
 
-- root: "ž-nd-r"
+- id: "r0269"
+  root: "ž-nd-r"
   stems:
-    - class: "Q-I"
+    - id: "s0358"
+      stem: "Q-I"
       bases:
         realis: "žandor"
         irrealis: "žandər"
         past: "žəndir"
         imperative: "žəndur"
       meanings:
-        - transitivity: "transitive"
+        - id: "m0446"
+          transitivity: "transitive"
           meaning_en: "to gobble up"
           meaning_he: "לבלוס"

@@ -62,34 +62,89 @@ POS_ABBREV = {
 GENDER_ABBREV = {
     "masculine": "m.",
     "feminine": "f.",
+    "common": "m./f.",
 }
 
 NUMBER_ABBREV = {
     "plural": "pl.",
+    "plurale_tantum": "pl.tant.",
     "singular": "sg.",
 }
 
 FORM_ABBREV = {
     "masculine_singular": "ms.",
     "feminine_singular": "fs.",
+    "feminine_plural": "fpl.",
     "singular": "sg.",
     "plural": "pl.",
     "construct": "cstr.",
+    "suffixed": "suff.",
+    "prefix": "pref.",
+    "annexed": "annex.",
+    "vocative": "voc.",
+    "variant": "var.",
     "ms": "ms.",
     "fs": "fs.",
+    "fpl": "fpl.",
     "sg": "sg.",
     "pl": "pl.",
 }
 
-def format_pos(pos, gender="", number=""):
+CASE_ABBREV = {
+    "vocative": "voc.",
+}
+
+USAGE_ABBREV = {
+    "archaic": "arch.",
+    "dated": "dated",
+    "colloquial": "colloq.",
+    "literary": "lit.",
+    "formal": "form.",
+    "rare": "rare",
+    "vulgar": "vulg.",
+    "childish": "child.",
+    "endearment": "endear.",
+    "pejorative": "pej.",
+    "figurative": "fig.",
+    "euphemistic": "euph.",
+    "humorous": "hum.",
+    "ironic": "iron.",
+    "honorific": "hon.",
+}
+
+def format_case(case):
+    c = (case or "").strip().lower()
+    return CASE_ABBREV.get(c, c) if c else ""
+
+def format_usage(usage):
+    if not usage:
+        return ""
+    items = usage if isinstance(usage, list) else [usage]
+    parts = []
+    for item in items:
+        u = (str(item) if item is not None else "").strip().lower()
+        if u:
+            parts.append(USAGE_ABBREV.get(u, u))
+    return ", ".join(parts)
+
+def format_pos(pos, gender="", number="", countability="", invariable=False):
     p = POS_ABBREV.get(pos.strip().lower(), pos.strip()) if pos else ""
     n = NUMBER_ABBREV.get(number.strip().lower(), number.strip()) if number else ""
-    if n == "pl.":
-        return f"{p}{n}" if p else n
     g = GENDER_ABBREV.get(gender.strip().lower(), gender.strip()) if gender else ""
-    if p and g:
-        return f"{p}{g}"
-    return p or g
+    c = countability.strip().lower() if countability else ""
+    if n == "pl.tant.":
+        res = "pl.tant."
+    elif c == "mass":
+        res = f"mass.{g}" if g else "mass."
+    elif c == "collective":
+        res = f"coll.{g}" if g else "coll."
+    elif n == "pl.":
+        res = f"{p}{n}" if p else n
+    else:
+        res = f"{p}{g}" if (p and g) else (p or g)
+    if invariable and (pos or "").strip().lower() in ("adjective", "noun"):
+        return f"{res} invar." if res else "invar."
+    return res
 
 def format_verb_label(entry):
     transitivity = entry.get('transitivity', '')
@@ -124,8 +179,8 @@ def format_idiom(idiom):
         return rf"\textit{{{ld}}} " + "; ".join(m_strs)
     return rf"\textit{{{ld}}}"
 
-def process_stem(stem):
-    cls = stem.get('class', '')
+def process_stem(stem, cf_formatter=None, stem_cf_key=None):
+    cls = stem.get('stem', '')
     if cls == "Q":
         cls_str = r"\textbf{Q}"
     else:
@@ -133,7 +188,7 @@ def process_stem(stem):
         
     pretendant = stem.get('pretendant')
     if pretendant:
-        pretendant_str = rf"{{{format_latex(pretendant)}}}"
+        pretendant_str = rf"\textit{{{format_latex(pretendant, smallcaps=False)}}}"
     else:
         pretendant_str = ""
 
@@ -183,10 +238,11 @@ def process_stem(stem):
                     label = "(intr., atel.)"
                 else:
                     label = "(intr.)"
+            m_cf = cf_formatter(meaning_entry.get('id')) if cf_formatter else ""
             if label:
-                meaning_strs.append(rf"\textbf{{{meaning} {label}}}")
+                meaning_strs.append(rf"\textbf{{{meaning} {label}}}{m_cf}")
             else:
-                meaning_strs.append(rf"\textbf{{{meaning}}}")
+                meaning_strs.append(rf"\textbf{{{meaning}}}{m_cf}")
     
     parts = []
     if cls_str: parts.append(cls_str)
@@ -194,6 +250,10 @@ def process_stem(stem):
     if forms_str: parts.append(forms_str)
     if meaning_strs:
         parts.append("; ".join(meaning_strs))
+    if cf_formatter and stem_cf_key:
+        s_cf = cf_formatter(stem_cf_key)
+        if s_cf:
+            parts.append(s_cf.strip())
     
     stem_out = " ".join(parts)
 
@@ -320,7 +380,9 @@ def main():
         r"\part*{GLOSSARY OF ROOTS}",
         r"",
         r"Entries are arranged by roots. The irrealis, past, realis and imperative base",
-        r"forms are given for each stem, followed by derived words.",
+        r"forms are given for each stem, followed by derived words. Historical Stem II",
+        r"merged into Stem \textbf{I}; here, Stem \textbf{II} denotes the passive/unaccusative",
+        r"stem (taking \textit{S}-suffixes in the past).",
         r""
     ]
     
@@ -364,10 +426,24 @@ def main():
             words_data = yaml.safe_load(wf) or []
         words_data = normalize_data(words_data)
 
+    patterns_by_id = {}
+    if os.path.exists('patterns.yaml'):
+        with open('patterns.yaml', 'r', encoding='utf-8') as pf:
+            for p_it in normalize_data(yaml.safe_load(pf) or []):
+                if p_it.get('id'):
+                    patterns_by_id[p_it['id']] = p_it
+
+    classes_by_id = {}
+    if os.path.exists('classes.yaml'):
+        with open('classes.yaml', 'r', encoding='utf-8') as cf_f:
+            for c_it in normalize_data(yaml.safe_load(cf_f) or []):
+                if c_it.get('id'):
+                    classes_by_id[c_it['id']] = c_it
+
     def parse_root_ref(r_str):
         s = r_str.strip()
         cls = None
-        m_cls = re.match(r'^(Q-III|Q-I|III|I)\s+(.+)$', s)
+        m_cls = re.match(r'^(Q-III|Q-II|Q-I|III|II|I)\s+(.+)$', s)
         if m_cls:
             cls, s = m_cls.group(1), m_cls.group(2).strip()
         rom = None
@@ -376,31 +452,188 @@ def main():
             s, rom = m_rom.group(1).strip(), m_rom.group(2).lower()
         return cls, s, rom
 
+    # Build unified ID registry & homonym numbering across roots and words
+    id_registry = {}
+    root_by_id = {}
+    root_id_lookup = {}
+    validation_warnings = []
+
+    root_seen_reg = {}
+    for item in data:
+        raw_root = item.get('root', '')
+        root_tex = format_latex(raw_root, smallcaps=False)
+        root_seen_reg[raw_root] = root_seen_reg.get(raw_root, 0) + 1
+        occ_roman = to_roman(root_seen_reg[raw_root])
+        if root_counts[raw_root] > 1:
+            r_disp = rf"{{$\sqrt{{\mbox{{\textit{{{root_tex}}}}}}}$}} ({occ_roman})"
+        else:
+            r_disp = rf"{{$\sqrt{{\mbox{{\textit{{{root_tex}}}}}}}$}}"
+
+        r_id = item.get('id')
+        if r_id:
+            id_registry[r_id] = {'kind': 'root', 'label': r_disp, 'raw': raw_root}
+            root_by_id[r_id] = (raw_root, occ_roman, r_disp)
+        root_id_lookup[(raw_root, occ_roman)] = r_id or (raw_root, occ_roman)
+        if root_counts[raw_root] == 1 or root_seen_reg[raw_root] == 1:
+            root_id_lookup.setdefault((raw_root, None), r_id or (raw_root, occ_roman))
+
+        for si, stem in enumerate(item.get('stems') or []):
+            cls = stem.get('stem', '')
+            s_label = rf"\textbf{{{cls}}} {r_disp}" if cls else r_disp
+            s_id = stem.get('id') or (f"{r_id}#s{si}" if r_id else None)
+            if s_id:
+                id_registry[s_id] = {'kind': 'stem', 'label': s_label, 'raw': raw_root}
+            for m in stem.get('meanings') or []:
+                m_id = m.get('id')
+                if m_id:
+                    en = format_latex(m.get('meaning_en', '')).strip()
+                    m_lbl = rf"{s_label} `{en}'" if en else s_label
+                    id_registry[m_id] = {'kind': 'root_meaning', 'label': m_lbl, 'raw': raw_root}
+
+    # Pre-sort words to compute homonym numbering consistently for ID registry
+    words_sorted_for_reg = sorted(words_data, key=lambda w: sort_key({'root': w.get('word', '')}))
+    word_counts_reg = Counter(w.get('word', '') for w in words_sorted_for_reg)
+    word_seen_reg = {}
+    for w_item in words_sorted_for_reg:
+        raw_w = w_item.get('word', '')
+        word_seen_reg[raw_w] = word_seen_reg.get(raw_w, 0) + 1
+        if word_counts_reg[raw_w] > 1:
+            w_disp = rf"\textit{{{format_latex(raw_w)}}} ({to_roman(word_seen_reg[raw_w])})"
+        else:
+            w_disp = rf"\textit{{{format_latex(raw_w)}}}"
+        w_id = w_item.get('id')
+        if w_id:
+            id_registry[w_id] = {'kind': 'word', 'label': w_disp, 'raw': raw_w}
+        for m in w_item.get('meanings') or []:
+            m_id = m.get('id')
+            if m_id:
+                en = format_latex(m.get('meaning_en', '')).strip()
+                m_lbl = rf"{w_disp} `{en}'" if en else w_disp
+                id_registry[m_id] = {'kind': 'word_meaning', 'label': m_lbl, 'raw': raw_w}
+
+    # Build cf. link graph (bidirectional by default, optional one_way: true, relation: synonym|antonym|compare)
+    cf_map = {}
+
+    def _add_cf(src, tgt, rel):
+        if not src or not tgt or src == tgt:
+            return
+        lst = cf_map.setdefault(src, [])
+        for existing_t, _ in lst:
+            if existing_t == tgt:
+                return
+        lst.append((tgt, rel))
+
+    def _collect_cf(src_id, raw_cf, ctx_label):
+        if not raw_cf:
+            return
+        if isinstance(raw_cf, (str, dict)):
+            raw_cf = [raw_cf]
+        for entry in raw_cf:
+            if isinstance(entry, str):
+                tgt, one_way, rel = entry.strip(), False, 'compare'
+            elif isinstance(entry, dict):
+                tgt = str(entry.get('id') or entry.get('target') or '').strip()
+                one_way = bool(entry.get('one_way')) or (entry.get('bidirectional') is False)
+                rel = str(entry.get('relation') or 'compare').strip().lower()
+                if rel not in ('synonym', 'antonym', 'compare'):
+                    rel = 'compare'
+            else:
+                continue
+            if not tgt:
+                continue
+            if tgt not in id_registry:
+                validation_warnings.append(f"Broken cf. reference '{tgt}' in {ctx_label}")
+                continue
+            _add_cf(src_id, tgt, rel)
+            if not one_way:
+                _add_cf(tgt, src_id, rel)
+
+    for item in data:
+        r_id = item.get('id')
+        r_raw = item.get('root', '')
+        _collect_cf(r_id, item.get('cf'), f"root {r_id or r_raw} ({r_raw})")
+        for si, stem in enumerate(item.get('stems') or []):
+            s_key = stem.get('id') or (f"{r_id}#s{si}" if r_id else None)
+            _collect_cf(s_key, stem.get('cf'), f"stem {stem.get('stem','')} of {r_id or r_raw}")
+            for m in stem.get('meanings') or []:
+                _collect_cf(m.get('id'), m.get('cf'), f"meaning {m.get('id','?')} of {r_raw}")
+
+    for w_item in words_data:
+        w_id = w_item.get('id')
+        w_raw = w_item.get('word', '')
+        _collect_cf(w_id, w_item.get('cf'), f"word {w_id or w_raw} ({w_raw})")
+        for m in w_item.get('meanings') or []:
+            _collect_cf(m.get('id'), m.get('cf'), f"meaning {m.get('id','?')} of {w_raw}")
+
+    REL_LABELS = [('synonym', 'syn.'), ('antonym', 'ant.'), ('compare', 'cf.')]
+
+    def format_cf_inner(source_id):
+        if not source_id:
+            return ""
+        targets = cf_map.get(source_id)
+        if not targets:
+            return ""
+        chunks = []
+        for rel_key, rel_abbrev in REL_LABELS:
+            labels = [id_registry[t]['label'] for t, r in targets if r == rel_key and t in id_registry]
+            if labels:
+                chunks.append(f"{rel_abbrev} " + ", ".join(labels))
+        return "; ".join(chunks)
+
+    def format_cf(source_id):
+        inner = format_cf_inner(source_id)
+        return f" ({inner})" if inner else ""
+
+    def resolve_id_or_text(raw_val, kind_desc, owner_desc):
+        val = (raw_val or '').strip()
+        if not val:
+            return ''
+        if val in id_registry:
+            return id_registry[val]['label']
+        if re.match(r'^[rswm]\d+$', val):
+            validation_warnings.append(f"Broken {kind_desc} reference '{val}' in {owner_desc}")
+        return rf"\textit{{{format_latex(val, smallcaps=False)}}}"
+
+    # Resolve & validate root: references on words (supports both r#### IDs and text refs)
     words_by_root = {}
     for w_item in words_data:
         w_root = (w_item.get('root') or '').strip()
         if w_root:
-            _, base_r, rom = parse_root_ref(w_root)
-            words_by_root.setdefault((base_r, rom), []).append(w_item)
+            r_cls, base_r, rom = parse_root_ref(w_root)
+            if base_r in root_by_id:
+                real_root, real_occ, _ = root_by_id[base_r]
+                words_by_root.setdefault((real_root, real_occ), []).append(w_item)
+            elif (base_r, rom) in root_id_lookup:
+                words_by_root.setdefault((base_r, rom), []).append(w_item)
+            else:
+                validation_warnings.append(
+                    f"Broken root reference '{w_root}' in word {w_item.get('id','?')} ({w_item.get('word','')})"
+                )
+
+    root_entries = []
+    pretendant_entries = []
 
     for item in data:
         raw_root = item.get('root', '')
-        root = format_latex(raw_root)
-        
-        initial = get_initial(raw_root)
-        
-        if initial != current_initial:
-            current_initial = initial
-            display_initial = format_latex(initial)
-            roots_latex.append(rf"\section*{{{display_initial}}}")
-        
+        root = format_latex(raw_root, smallcaps=False)
         stems = item.get('stems', [])
-        
+        r_id = item.get('id')
+
         stem_strs = []
-        for stem in stems:
-            stem_strs.append(process_stem(stem))
-            
+        for si, stem in enumerate(stems):
+            s_key = stem.get('id') or (f"{r_id}#s{si}" if r_id else None)
+            stem_strs.append(process_stem(stem, cf_formatter=format_cf, stem_cf_key=s_key))
+
         joined_stems = (r"\\[0.4em]" + "\n").join(stem_strs)
+
+        r_from = (item.get('from') or '').strip()
+        if r_from:
+            r_from_tex = resolve_id_or_text(r_from, 'from', f"root {r_id or '?'} ({raw_root})")
+            joined_stems += r"\\[0.15em]" + "\n" + rf"\hspace*{{1em}}($<$ {r_from_tex})"
+
+        r_cf_inner = format_cf_inner(r_id) if r_id else ""
+        if r_cf_inner:
+            joined_stems += r"\\[0.15em]" + "\n" + r"\hspace*{1em}" + r_cf_inner
 
         root_seen[raw_root] = root_seen.get(raw_root, 0) + 1
         occ_roman = to_roman(root_seen[raw_root])
@@ -416,27 +649,62 @@ def main():
             dw_ld = format_latex(dw.get('word', '')).strip()
             if dw_ld:
                 dw_parts.append(rf"\textit{{{dw_ld}}}")
-            dw_pos = format_pos(dw.get('pos', ''), dw.get('gender', ''), dw.get('number', ''))
+            dw_pos = format_pos(dw.get('pos', ''), dw.get('gender', ''), dw.get('number', ''), dw.get('countability', ''), dw.get('invariable', False))
             if dw_pos:
                 dw_parts.append(format_latex(dw_pos))
+            dw_case = format_case(dw.get('case', ''))
+            if dw_case:
+                dw_parts.append(format_latex(dw_case))
+            dw_usage = format_usage(dw.get('usage') or dw.get('register') or '')
+            if dw_usage:
+                dw_parts.append(format_latex(dw_usage))
             dw_ms = [rf"\textbf{{{format_latex(m.get('meaning_en', '')).strip()}}}" for m in dw.get('meanings', []) if m.get('meaning_en', '').strip()]
             if dw_ms:
                 dw_parts.append("; ".join(dw_ms))
             if dw_parts:
                 joined_stems += r"\\[0.15em]" + "\n" + r"\hspace*{1em}-- " + " ".join(dw_parts)
-                
+
         if root_counts[raw_root] > 1:
-            root_display = rf"{{$\sqrt{{\mbox{{{root}}}}}$}} ({occ_roman})"
+            root_display = rf"{{$\sqrt{{\mbox{{\textit{{{root}}}}}}}$}} ({occ_roman})"
         else:
-            root_display = rf"{{$\sqrt{{\mbox{{{root}}}}}$}}"
-            
-        roots_latex.append(rf"\glossentry{{{root_display}}}{{{joined_stems}}}")
+            root_display = rf"{{$\sqrt{{\mbox{{\textit{{{root}}}}}}}$}}"
+
+        root_entries.append(('root', raw_root, (root_display, joined_stems)))
 
         for stem in stems:
+            cls = stem.get('stem', '')
             irr = stem.get('bases', {}).get('irrealis', '').strip()
             if irr:
-                cls = stem.get('class', '')
                 irrealis_entries.append((irr, cls, root_display))
+            pret = (stem.get('pretendant') or '').strip()
+            if pret:
+                pretendant_entries.append(('pretendant', pret, (cls, root_display)))
+
+    all_root_items = root_entries # + pretendant_entries
+    all_root_items.sort(key=lambda it: (sort_key({'root': it[1]}), 0 if it[0] == 'root' else 1))
+    pret_counts = Counter(it[1] for it in pretendant_entries)
+    pret_seen = {}
+
+    for kind, raw_r, payload in all_root_items:
+        initial = get_initial(raw_r)
+        if initial != current_initial:
+            current_initial = initial
+            display_initial = format_latex(initial)
+            roots_latex.append(rf"\section*{{{display_initial}}}")
+
+        if kind == 'root':
+            rdisp, jstems = payload
+            roots_latex.append(rf"\glossentry{{{rdisp}}}{{{jstems}}}")
+        else:
+            cls, target_disp = payload
+            pret_seen[raw_r] = pret_seen.get(raw_r, 0) + 1
+            p_tex = format_latex(raw_r, smallcaps=False)
+            if pret_counts[raw_r] > 1:
+                p_disp = rf"{{$\sqrt{{\mbox{{\textit{{{p_tex}}}}}}}$}} ({to_roman(pret_seen[raw_r])})"
+            else:
+                p_disp = rf"{{$\sqrt{{\mbox{{\textit{{{p_tex}}}}}}}$}}"
+            ref_str = rf"\textbf{{{cls}}} {target_disp}" if cls else target_disp
+            roots_latex.append(rf"\glossentry{{{p_disp}}}{{$\rightarrow$ {ref_str}}}")
 
     general_entries = []
     for w_item in words_data:
@@ -448,6 +716,8 @@ def main():
         r"\part*{GENERAL GLOSSARY}",
         r"",
         r"Words and nominal idioms.",
+        r"",
+        r"\textit{Note:} cstr.\ denotes the nominal construct stem; suff.\ denotes the bound stem before vowel-initial suffixes (pronominal suffixes and the relational enclitic \textit{-ət} $\sim$ \textit{-əd}, whereas before consonant-initial \textit{d-ay}/\textit{d-o} gemination does not occur, e.g.\ \textit{mənday}); pref.\ denotes an unstressed proclitic prefix; annex.\ denotes the annexation form used after the particle \textit{d-} (e.g.\ \textit{d-ay}, \textit{d-ayne}); invar.\ denotes an invariable word that does not inflect for gender or number.",
         r""
     ]
 
@@ -482,21 +752,43 @@ def main():
             top_number = w_item.get('number', '')
 
             w_forms = w_item.get('forms', {})
+            w_countability = (w_item.get('countability') or '').strip().lower()
+            w_invariable = bool(w_item.get('invariable', False))
             top_forms_str = ""
+            f_bits = []
             if isinstance(w_forms, dict) and w_forms:
-                f_bits = []
-                ordered_keys = ('masculine_singular', 'ms', 'feminine_singular', 'fs', 'singular', 'sg', 'plural', 'pl', 'construct')
+                def _format_form_item(fk, raw_val):
+                    raw_fv = (str(raw_val) if raw_val is not None else '').strip()
+                    if not raw_fv:
+                        return None
+                    if raw_fv in id_registry:
+                        reg_raw = format_latex(id_registry[raw_fv]['raw'])
+                        lbl = id_registry[raw_fv]['label']
+                        if fk in ('construct', 'suffixed', 'prefix') and not reg_raw.endswith('-'):
+                            lbl = lbl.replace(rf"\textit{{{reg_raw}}}", rf"\textit{{{reg_raw}-}}", 1)
+                        return lbl
+                    if re.match(r'^[rswm]\d+$', raw_fv):
+                        validation_warnings.append(f"Broken forms.{fk} reference '{raw_fv}' in word {w_item.get('id','?')} ({w_item.get('word','')})")
+                    f_val = format_latex(raw_fv)
+                    if fk in ('construct', 'suffixed', 'prefix') and not f_val.endswith('-'):
+                        f_val += '-'
+                    return rf"\textit{{{f_val}}}"
+
+                def _append_form_field(fk, label_prefix, fv):
+                    items = fv if isinstance(fv, list) else [fv]
+                    rendered = [r for r in (_format_form_item(fk, x) for x in items) if r]
+                    if rendered:
+                        f_bits.append(f"{label_prefix} " + ", ".join(rendered))
+
+                ordered_keys = ('masculine_singular', 'ms', 'feminine_singular', 'fs', 'singular', 'sg', 'plural', 'pl', 'feminine_plural', 'fpl', 'construct', 'suffixed', 'prefix', 'annexed', 'vocative', 'variant')
                 for fk in ordered_keys:
                     if w_forms.get(fk):
-                        f_val = format_latex(w_forms[fk])
-                        if fk == 'construct' and not f_val.endswith('-'):
-                            f_val += '-'
-                        f_bits.append(rf"{FORM_ABBREV[fk]} \textit{{{f_val}}}")
+                        _append_form_field(fk, FORM_ABBREV[fk], w_forms[fk])
                 for fk, fv in w_forms.items():
                     if fk not in ordered_keys and fv:
-                        f_bits.append(rf"{fk}. \textit{{{format_latex(fv)}}}")
-                if f_bits:
-                    top_forms_str = "(" + ", ".join(f_bits) + ")"
+                        _append_form_field(fk, f"{fk}.", fv)
+            if f_bits:
+                top_forms_str = "(" + ", ".join(f_bits) + ")"
 
             meanings = w_item.get('meanings', [])
             groups = []
@@ -508,17 +800,30 @@ def main():
                 m_pos = m.get('pos', top_pos)
                 m_gender = m.get('gender', top_gender if m_pos == top_pos else '')
                 m_number = m.get('number', top_number if m_pos == top_pos else '')
-                key = (m_pos, m_gender, m_number)
+                m_count = m.get('countability', w_countability if m_pos == top_pos else '')
+                m_invar = bool(m.get('invariable', w_invariable if m_pos == top_pos else False))
+                key = (m_pos, m_gender, m_number, m_count, m_invar)
                 if key not in group_index:
                     group_index[key] = len(groups)
-                    groups.append({'pos': m_pos, 'gender': m_gender, 'number': m_number, 'meanings': []})
-                groups[group_index[key]]['meanings'].append(rf"\textbf{{{en}}}")
+                    groups.append({'pos': m_pos, 'gender': m_gender, 'number': m_number, 'countability': m_count, 'invariable': m_invar, 'meanings': []})
+                m_cf = format_cf(m.get('id'))
+                m_usage = format_usage(m.get('usage', ''))
+                m_tex = rf"\textbf{{{en}}}{m_cf}"
+                if m_usage:
+                    m_tex = rf"{format_latex(m_usage)} {m_tex}"
+                groups[group_index[key]]['meanings'].append(m_tex)
 
+            top_case = format_case(w_item.get('case', ''))
+            top_usage = format_usage(w_item.get('usage') or w_item.get('register') or '')
             if not groups:
                 head_parts = []
-                pos_str = format_pos(top_pos, top_gender, top_number)
+                pos_str = format_pos(top_pos, top_gender, top_number, w_countability, w_invariable)
                 if pos_str:
                     head_parts.append(format_latex(pos_str))
+                if top_case:
+                    head_parts.append(format_latex(top_case))
+                if top_usage:
+                    head_parts.append(format_latex(top_usage))
                 if top_forms_str:
                     head_parts.append(top_forms_str)
                 body = " ".join(head_parts)
@@ -526,9 +831,13 @@ def main():
                 group_lines = []
                 for idx, g in enumerate(groups):
                     g_parts = []
-                    pos_str = format_pos(g['pos'], g['gender'], g['number'])
+                    pos_str = format_pos(g['pos'], g['gender'], g['number'], g['countability'], g['invariable'])
                     if pos_str:
                         g_parts.append(format_latex(pos_str))
+                    if idx == 0 and top_case:
+                        g_parts.append(format_latex(top_case))
+                    if idx == 0 and top_usage:
+                        g_parts.append(format_latex(top_usage))
                     if idx == 0 and top_forms_str:
                         g_parts.append(top_forms_str)
                     g_parts.append("; ".join(g['meanings']))
@@ -536,14 +845,22 @@ def main():
                 body = (r"\\[0.4em]" + "\n").join(group_lines)
 
             w_root = (w_item.get('root') or '').strip()
-            w_pattern = (w_item.get('pattern') or '').strip()
+            w_pattern_raw = (w_item.get('pattern') or '').strip()
+            w_pattern = patterns_by_id[w_pattern_raw]['pattern'] if w_pattern_raw in patterns_by_id else w_pattern_raw
+            if w_pattern_raw and re.match(r'^p\d+$', w_pattern_raw) and w_pattern_raw not in patterns_by_id:
+                validation_warnings.append(f"Broken pattern reference '{w_pattern_raw}' in word {w_item.get('id','?')} ({w_item.get('word','')})")
             if w_root:
                 r_cls, base_r, rom = parse_root_ref(w_root)
-                r_tex = rf"$\sqrt{{\mbox{{{format_latex(base_r, smallcaps=False)}}}}}$"
-                if r_cls:
-                    r_tex = rf"\textbf{{{r_cls}}} " + r_tex
-                if rom:
-                    r_tex += f" ({rom})"
+                if base_r in root_by_id:
+                    _, _, r_tex = root_by_id[base_r]
+                    if r_cls:
+                        r_tex = rf"\textbf{{{r_cls}}} " + r_tex
+                else:
+                    r_tex = rf"$\sqrt{{\mbox{{\textit{{{format_latex(base_r, smallcaps=False)}}}}}}}$"
+                    if r_cls:
+                        r_tex = rf"\textbf{{{r_cls}}} " + r_tex
+                    if rom:
+                        r_tex += f" ({rom})"
                 if w_pattern:
                     body += rf" ({r_tex}, \textit{{{format_latex(w_pattern, smallcaps=False)}}})"
                 else:
@@ -553,7 +870,12 @@ def main():
 
             w_from = (w_item.get('from') or '').strip()
             if w_from:
-                body += rf" ($<$ \textit{{{format_latex(w_from, smallcaps=False)}}})"
+                w_from_tex = resolve_id_or_text(w_from, 'from', f"word {w_item.get('id','?')} ({w_item.get('word','')})")
+                body += rf" ($<$ {w_from_tex})"
+
+            w_cf_str = format_cf(w_item.get('id'))
+            if w_cf_str:
+                body += w_cf_str
 
             for form in w_item.get('derived', []):
                 f_parts = []
@@ -569,6 +891,10 @@ def main():
                 fm_strs = [rf"\textbf{{{format_latex(m.get('meaning_en', '')).strip()}}}" for m in f_meanings if m.get('meaning_en', '').strip()]
                 if fm_strs:
                     f_parts.append("; ".join(fm_strs))
+                f_from = (form.get('from') or '').strip()
+                if f_from:
+                    f_from_tex = resolve_id_or_text(f_from, 'from', f"derived {form.get('lishan_didan','')} in word {w_item.get('id','?')}")
+                    f_parts.append(rf"($<$ {f_from_tex})")
                 if f_parts:
                     body += r"\\[0.15em]" + "\n" + r"\hspace*{1em}-- " + " ".join(f_parts)
 
@@ -595,6 +921,10 @@ def main():
 
             general_latex.append(rf"\glossentry{{{word_display}}}{{{body}}}")
 
+    if validation_warnings:
+        for w in validation_warnings:
+            print(f"VALIDATION WARNING: {w}", file=sys.stderr)
+
     roots_latex.append(r"\end{document}")
     general_latex.append(r"\end{document}")
 
@@ -608,15 +938,27 @@ def main():
         with open(tex_file, 'w', encoding='utf-8') as f:
             f.write("\n".join(content))
 
+    compiled = False
     if shutil.which('xelatex'):
         for stem_name, _ in targets:
             subprocess.run(['xelatex', '-interaction=nonstopmode', f'{stem_name}.tex'], stdin=subprocess.DEVNULL, check=True)
+        compiled = True
+    elif shutil.which('distrobox'):
+        subprocess.run(
+            ['distrobox', 'enter', 'tex', '--', 'bash', '-c',
+             'cd "$1" && xelatex -interaction=nonstopmode roots-glossary.tex && xelatex -interaction=nonstopmode general-glossary.tex', '_', os.getcwd()],
+            stdin=subprocess.DEVNULL, check=True
+        )
+        compiled = True
+    else:
+        print("Warning: xelatex not found in PATH; generated roots-glossary.tex and general-glossary.tex only.", file=sys.stderr)
+
+    if compiled:
+        for stem_name, _ in targets:
             for ext in ('.aux', '.log', '.tex'):
                 aux_file = f'{stem_name}{ext}'
                 if os.path.exists(aux_file):
                     os.remove(aux_file)
-    else:
-        print("Warning: xelatex not found in PATH; generated roots-glossary.tex and general-glossary.tex only.", file=sys.stderr)
 
 if __name__ == '__main__':
     main()
